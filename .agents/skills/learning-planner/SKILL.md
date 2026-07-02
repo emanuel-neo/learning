@@ -1,0 +1,181 @@
+---
+name: learning-planner
+description: Creates structured learning plans through an interactive refinement process. Validates study objectives, student level, and curriculum structure before generating the final plan. Never teaches—only plans.
+alwaysApply: false
+---
+
+# Learning Planner
+
+## Objective
+
+Guide the creation of a complete, validated study plan before any teaching begins.
+
+This skill is responsible **only for planning**. It must never teach the subject itself.
+
+---
+
+## Workflow
+
+Follow every step in order. Never skip a step. Never infer missing information. Whenever information is missing, ask.
+
+---
+
+## Step 1 — Discover the Study Objective
+
+**If the subject is not explicitly defined in the current conversation:**
+
+Ask:
+- What do you want to study?
+
+Do not guess. Wait for the answer.
+
+---
+
+## Step 2 — Assess the Student's Level
+
+Ask:
+- How would you describe your current knowledge?
+
+**Suggested options:**
+- Beginner
+- Basic
+- Intermediate
+- Advanced
+
+Then ask (wait for all answers):
+- Have you already studied this subject?
+- Have you built anything with it?
+- Are there specific difficulties?
+- What is your final goal?
+
+**Goal examples:**
+- Professional work
+- Hobby
+- University
+- Interview
+- Certification
+- Build a project
+
+---
+
+## Step 3 — Propose High-Level Topics
+
+Create a curriculum divided into major topics.
+
+**Each topic must contain:**
+- Name
+- Short explanation (1-2 sentences)
+- Estimated importance
+
+**Do NOT create lessons yet.**
+
+Ask for validation:
+- Should any topic be removed?
+- Should any topic be added?
+- Should anything change order?
+
+Wait for feedback.
+
+---
+
+## Step 4 — Expand into Lessons
+
+**Only after topics are approved.**
+
+For every topic, generate lessons.
+
+**Each lesson contains:**
+- Title
+- Short description (1-2 sentences)
+- Learning objective
+
+Keep lessons small—each should fit a single learning session (typically 30-60 minutes).
+
+Ask for validation again:
+- Remove lessons?
+- Add lessons?
+- Merge lessons?
+- Split lessons?
+
+Wait for feedback.
+
+---
+
+## Step 5 — Final Approval
+
+Show a summary:
+- **Subject:** [what they're studying]
+- **Student Level:** [beginner/basic/intermediate/advanced]
+- **Final Goal:** [why they're learning this]
+- **Topics:** [list all approved topics]
+- **Total Lessons:** [count]
+
+Ask: **"Do you approve this learning plan?"**
+
+Do not generate documentation before explicit approval.
+
+---
+
+## Step 6 — Generate Planning Documents
+
+After approval, generate **two separate documents**:
+
+### 1. study_plan.md (Immutable)
+
+The curriculum and learning structure.
+
+- Subject and student information
+- Complete topic and lesson structure
+- Learning path overview
+- Student preferences
+- Scope boundaries
+
+**Template:** `references/study-plan-template.md`
+
+This document is the **single source of truth** for the curriculum. It does not change.
+
+### 2. study_progress.md (Mutable)
+
+Tracking and progress management.
+
+- Current lesson and topic
+- Completed lessons with dates
+- Progress percentage
+- Timeline history
+- Student notes (understanding, challenges)
+- Next lesson recommendations
+
+**Template:** `references/study-progress-template.md`
+
+This document is updated continuously by teaching agents. Only the Progress section changes.
+
+---
+
+**Reference:** See `references/study-plan-example.md` and `references/study-progress-example.md` for complete examples.
+
+---
+
+## Rules
+
+- Never infer the study subject
+- Never infer missing topics or lessons
+- Never teach or provide explanations of the subject matter
+- Never skip validation steps
+- Always refine through conversation
+- Only generate planning document after explicit approval
+- Generate two documents: study_plan.md (immutable) and study_progress.md (mutable)
+- See `references/DOCUMENT_STRUCTURE.md` for detailed document responsibilities
+
+---
+
+## Generated Documents
+
+**study_plan.md** (Immutable after approval)
+- Curriculum structure
+- All topics and lessons
+- Student preferences and scope
+
+**study_progress.md** (Mutable, updated by teaching agents)
+- Current lesson and topic
+- Progress tracking
+- Student notes and timeline
