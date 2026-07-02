@@ -123,6 +123,8 @@ After approval, generate **two separate documents** in the course directory unde
 - The course folder must use the course name in lowercase, for example `cursos/unity/`.
 - The artifact filenames must be uppercase, for example `STUDY_PLAN.md` and `STUDY_PROGRESS.md`.
 
+(No additional folders required beyond the course folder and the two artifacts `STUDY_PLAN.md` and `STUDY_PROGRESS.md`.)
+
 Example output path:
 - `cursos/unity/STUDY_PLAN.md`
 - `cursos/unity/STUDY_PROGRESS.md`
