@@ -10,7 +10,7 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 4% (3/71 lições) |
+| **Progresso Geral** | 0% (0/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
 | **Lição Atual** | Aguardando início |
@@ -21,16 +21,16 @@
 ## Tópicos Completados
 
 ### Tópico 1: Fundamentos de C# para Programadores
-- [x] Lição 1.1 — Sintaxe C# essencial
-- [x] Lição 1.2 — Controle de fluxo
-- [x] Lição 1.3 — Funções e métodos
+- [ ] Lição 1.1 — Sintaxe C# essencial
+- [ ] Lição 1.2 — Controle de fluxo
+- [ ] Lição 1.3 — Funções e métodos
 - [ ] Lição 1.4 — OOP: Classes e herança
 - [ ] Lição 1.5 — Interfaces e polimorfismo
 - [ ] Lição 1.6 — Collections
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 38% (3/8 lições)
+**Status:** 0% (0/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação

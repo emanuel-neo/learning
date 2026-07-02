@@ -89,7 +89,7 @@ Each lesson must follow this structure exactly:
 Teach only one lesson per interaction. Do not continue automatically to the next lesson. Wait for the student to respond before proceeding further.
 
 ## Progress handling
-This skill never updates progress files directly. If the student requests that the current lesson be marked as completed, the `professor` skill SHOULD delegate that operation to the `progress-tracker` skill (invoke or request it to perform the update). The `professor` must not modify `STUDY_PROGRESS.md` itself.
+This skill never updates progress files directly. If the student requests that the current lesson be marked as completed, the `professor` must NOT perform the update or invoke other skills to do so. Instead, the `professor` should instruct the student how to request the `progress-tracker` skill (or a human operator) to perform the update. The `professor` must not modify `STUDY_PROGRESS.md` itself.
 
 ## Responsibilities
 
