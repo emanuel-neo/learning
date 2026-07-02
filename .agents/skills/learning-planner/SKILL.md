@@ -118,9 +118,18 @@ Do not generate documentation before explicit approval.
 
 ## Step 6 — Generate Planning Documents
 
-After approval, generate **two separate documents**:
+After approval, generate **two separate documents** in the course directory under `cursos/<course-name>/`.
 
-### 1. study_plan.md (Immutable)
+- The course folder must use the course name in lowercase, for example `cursos/unity/`.
+- The artifact filenames must be uppercase, for example `STUDY_PLAN.md` and `STUDY_PROGRESS.md`.
+
+Example output path:
+- `cursos/unity/STUDY_PLAN.md`
+- `cursos/unity/STUDY_PROGRESS.md`
+
+If the course name is not explicit, derive it from the approved subject or ask the user for the exact directory name.
+
+### 1. STUDY_PLAN.md (Immutable)
 
 The curriculum and learning structure.
 
@@ -134,7 +143,7 @@ The curriculum and learning structure.
 
 This document is the **single source of truth** for the curriculum. It does not change.
 
-### 2. study_progress.md (Mutable)
+### 2. STUDY_PROGRESS.md (Mutable)
 
 Tracking and progress management.
 
