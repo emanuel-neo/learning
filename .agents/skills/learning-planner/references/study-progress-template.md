@@ -21,11 +21,18 @@
 
 ### Topic 1: [Name]
 
-- [x] Lesson 1 — ✅ Completed on [Date]
-- [x] Lesson 2 — ✅ Completed on [Date]
-- [ ] Lesson 3 — ⏳ In Progress
+- [ ] Lesson 1 — [Title]
+- [ ] Lesson 2 — [Title]
+- [ ] Lesson 3 — [Title]
 
-**Status:** 67% (2/3 lessons)
+**Status:** 0% (0/3 lessons)
+
+### Topic 2: [Name]
+
+- [ ] Lesson 1 — [Title]
+- [ ] Lesson 2 — [Title]
+
+**Status:** 0% (0/2 lessons)
 
 ---
 
@@ -33,7 +40,7 @@
 
 | Date | Topic | Lesson | Status | Notes |
 |------|-------|--------|--------|-------|
-| 2026-07-02 | — | — | — | Plan approved |
+| 2026-07-02 | — | — | ✅ Plan Approved | Plan approved, ready to start |
 | | | | | |
 
 ---

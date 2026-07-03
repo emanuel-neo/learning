@@ -125,6 +125,10 @@ After approval, generate **two separate documents** in the course directory unde
 
 (No additional folders required beyond the course folder and the two artifacts `STUDY_PLAN.md` and `STUDY_PROGRESS.md`.)
 
+### Document Generation Rule
+
+- When generating `STUDY_PLAN.md` and `STUDY_PROGRESS.md`, produce complete, fully populated documents (a full example). Do NOT produce incremental templates, partial checklists, or per-lesson stub files; the planner must create the course plan and a complete progress example in one operation. `STUDY_PLAN.md` remains immutable; `STUDY_PROGRESS.md` is mutable after creation.
+
 Example output path:
 - `cursos/unity/STUDY_PLAN.md`
 - `cursos/unity/STUDY_PROGRESS.md`
@@ -151,6 +155,7 @@ Tracking and progress management.
 
 - Current lesson and topic
 - Completed lessons with dates
+- **All lessons listed with empty checkboxes `[ ]`** (one checkbox per lesson, not marked as completed initially)
 - Progress percentage
 - Timeline history
 - Student notes (understanding, challenges)
@@ -158,7 +163,7 @@ Tracking and progress management.
 
 **Template:** `references/study-progress-template.md`
 
-This document is updated continuously by teaching agents. Only the Progress section changes.
+This document is updated continuously by teaching agents. Only the Progress section changes. The checkbox structure remains consistent and all lessons are visible from the start.
 
 ---
 
@@ -175,6 +180,7 @@ This document is updated continuously by teaching agents. Only the Progress sect
 - Always refine through conversation
 - Only generate planning document after explicit approval
 - Generate two documents: study_plan.md (immutable) and study_progress.md (mutable)
+- **PROGRESS TEMPLATE RULE:** Generate `STUDY_PROGRESS.md` as a **complete, fully populated document** with all topics and lessons listed with **empty checkboxes `[ ]`** for every lesson. Do NOT generate partial templates or stubs. Every lesson from the approved curriculum must appear with an unchecked checkbox, ready for the teaching agent to mark as completed. This enables tracking and prevents lost lessons during progress updates.
 - See `references/DOCUMENT_STRUCTURE.md` for detailed document responsibilities
 
 ---

@@ -201,4 +201,16 @@ Após completar este plano, explorar:
 
 ---
 
+## ⚠️ Important: Checkbox Structure Rule
+
+**All lessons are displayed with empty checkboxes `[ ]` by default.** This is intentional and follows the learning-planner skill rule for complete, fully-populated progress documents. Each checkbox represents one lesson from the approved curriculum. Teaching agents will mark lessons as completed `[x]` after each session is finished.
+
+**Why all lessons are listed upfront:**
+- Enables tracking and prevents lost lessons during updates
+- Provides visibility into the complete learning path
+- Maintains consistency across all lessons
+- Allows students to see the full scope of their journey
+
+---
+
 **Última atualização:** 2026-07-02
