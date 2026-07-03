@@ -1,0 +1,30 @@
+{
+  "id": "lesson-snapshot",
+  "name": "lesson-snapshot",
+  "version": "1.0.0",
+  "category": "Document & Asset Creation",
+  "author": "Learning Agent Team",
+  "license": "CC-BY-4.0",
+  "triggers": [
+    "criar snapshot",
+    "create snapshot",
+    "salvar aula",
+    "save lesson",
+    "gerar snapshot",
+    "generate snapshot",
+    "snapshot da aula",
+    "lesson snapshot"
+  ],
+  "dependencies": [],
+  "files": {
+    "core": "SKILL.md",
+    "scripts": [
+      "scripts/extract_lesson.py"
+    ],
+    "references": [
+      "references/snapshot-template.md"
+    ]
+  },
+  "applyTo": "**/*-snapshot-*",
+  "alwaysApply": false
+}
