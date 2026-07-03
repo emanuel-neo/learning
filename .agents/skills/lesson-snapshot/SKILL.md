@@ -1,6 +1,6 @@
 ---
 name: lesson-snapshot
-description: Captures lesson content and saves as structured markdown snapshot. Use when saying "create snapshot", "save this lesson", "generate lesson snapshot", "snapshot da aula". Creates files in lessons/(XXX_lesson_name)/snapshot.md. Do NOT use for general documentation or content outside of lessons.
+description: Captures lesson content and saves as structured markdown snapshot. Use when saying "create snapshot", "save this lesson", "generate lesson snapshot", "snapshot da aula". Creates files in lessons/XXX_lesson_name.md. Do NOT use for general documentation or content outside of lessons.
 license: CC-BY-4.0
 metadata:
   author: Learning Agent Team
@@ -56,15 +56,14 @@ Organize extracted content maintaining original markdown structure:
 
 **Expected:** Well-formed markdown document
 
-### Step 5: Create Lesson Directory & File
+### Step 5: Create Lesson File
 
-Build the path: `cursos/[course_name]/lessons/(XXX_lesson_name)/`
+Build the path: `cursos/[course_name]/lessons/XXX_lesson_name.md`
 
 Create:
-1. Directory: `cursos/[course_name]/lessons/(XXX_lesson_name)/` (if not exists)
-2. File: `cursos/[course_name]/lessons/(XXX_lesson_name)/snapshot.md`
+1. File: `cursos/[course_name]/lessons/XXX_lesson_name.md`
 
-Add frontmatter to the snapshot file:
+Add frontmatter to the lesson file:
 ```markdown
 ---
 lesson_number: XXX
@@ -83,7 +82,7 @@ Followed by the extracted content.
 Display a summary:
 ```
 ✓ Snapshot created successfully!
-- Location: cursos/modelagem-de-dominio-ddd/lessons/(1-Introducao_a_DDD)/snapshot.md
+- Location: cursos/modelagem-de-dominio-ddd/lessons/1-Introducao_a_DDD.md
 - Lesson: 1 - Introducao a DDD
 - Content size: XXX words
 - Elements: X headings, Y code blocks, Z diagrams
@@ -102,7 +101,7 @@ Display a summary:
 
 **Actions:**
 1. Extract all lesson content (filter out user clarifications)
-2. Create: `cursos/modelagem-de-dominio-ddd/lessons/(1-Introducao_a_DDD)/snapshot.md`
+2. Create: `cursos/modelagem-de-dominio-ddd/lessons/1-Introducao_a_DDD.md`
 3. Add frontmatter with date and metadata
 4. Insert formatted content
 
@@ -112,7 +111,7 @@ Display a summary:
 
 **Input:** Lesson 2-1 with: introduction, diagrams, multiple code examples, summary
 
-**Output:** Single snapshot.md preserving all structure, ready to reference later
+**Output:** Single lesson markdown file preserving all structure, ready to reference later
 
 ## Troubleshooting
 

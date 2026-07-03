@@ -27,13 +27,12 @@ All extracted lesson material appears below the frontmatter, preserving:
 
 ## File Naming Convention
 
-- **Directory:** `lessons/(XXX_lesson_name)/`
-- **File:** `snapshot.md`
+- **File:** `lessons/XXX_lesson_name.md`
 
 Examples:
-- `lessons/(1-Introducao_a_DDD)/snapshot.md`
-- `lessons/(1-1-Contexto_de_Negocio)/snapshot.md`
-- `lessons/(2-Agregados_e_Entidades)/snapshot.md`
+- `lessons/1-Introducao_a_DDD.md`
+- `lessons/1-1-Contexto_de_Negocio.md`
+- `lessons/2-Agregados_e_Entidades.md`
 
 Note: Replace spaces with underscores, preserve lesson number format exactly as presented.
 
