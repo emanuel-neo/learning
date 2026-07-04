@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 7% (9/129 lessons) |
+| **Overall Progress** | 8% (10/129 lessons) |
 | **Current Topic** | Module 2 — Knowledge Crunching |
-| **Current Lesson** | Asking the Right Questions |
+| **Current Lesson** | Discovering Concepts |
 | **Last Update** | 2026-07-04 |
 
 ---
@@ -35,14 +35,14 @@
 
 - [x] What is Knowledge Crunching
 - [x] Conducting Interviews
-- [ ] Asking the Right Questions
+- [x] Asking the Right Questions
 - [ ] Discovering Concepts
 - [ ] Finding the Ubiquitous Language
 - [ ] Identifying Ambiguities
 - [ ] Refining Concepts
 - [ ] Validating the Model
 
-**Status:** 25% (2/8 lessons)
+**Status:** 37% (3/8 lessons)
 
 ### Module 3 — Concept Analysis
 
@@ -249,21 +249,22 @@
 | 2026-07-04 | Module 1 — Modeling Mindset | Common Modeling Mistakes | ✅ Completed | Lesson snapshot saved with exercise answer and extra content |
 | 2026-07-04 | Module 2 — Knowledge Crunching | What is Knowledge Crunching | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-04 | Module 2 — Knowledge Crunching | Conducting Interviews | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-04 | Module 2 — Knowledge Crunching | Asking the Right Questions | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 2 — Knowledge Crunching
-- Lesson: Asking the Right Questions
-- Objective: Formulate questions to discover key domain concepts.
+- Lesson: Discovering Concepts
+- Objective: Identify and list relevant domain concepts.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 2 — Knowledge Crunching |
-| **Lesson** | Asking the Right Questions |
+| **Lesson** | Discovering Concepts |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Conducting Interviews |
+| **Prerequisites** | Asking the Right Questions |
 
 ---
 
@@ -282,8 +283,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 2 — Asking the Right Questions lesson
-2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 6 lessons remaining
+1. **Immediately:** Begin Module 2 — Discovering Concepts lesson
+2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 5 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Keep notes on discovered concepts and domain terminology
 5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅
