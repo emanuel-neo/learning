@@ -140,4 +140,5 @@ Display a summary:
 - The lesson number format (XXX) matches what was presented in the lesson
 - Always preserve original formatting and structure — minimal changes
 - Each lesson gets its own directory and snapshot file (supports multiple versions if needed)
+- By default, lesson snapshots and related artifacts should be written in Portuguese (pt-BR) when the course context is Portuguese, unless the user explicitly requests another language
 
