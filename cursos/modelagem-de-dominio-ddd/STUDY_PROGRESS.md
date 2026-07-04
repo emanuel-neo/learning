@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 0% (0/129 lessons) |
+| **Overall Progress** | 4% (4/129 lessons) |
 | **Current Topic** | Module 1 — Modeling Mindset |
-| **Current Lesson** | Domain Fundamentals |
-| **Last Update** | 2026-07-02 |
+| **Current Lesson** | Explicit vs Implicit Knowledge |
+| **Last Update** | 2026-07-03 |
 
 ---
 
@@ -21,15 +21,15 @@
 
 ### Module 1 — Modeling Mindset
 
-- [ ] Domain Fundamentals
-- [ ] Domain Modeling Overview
-- [ ] Developer as Analyst
+- [x] Domain Fundamentals
+- [x] Domain Modeling Overview
+- [x] Developer as Analyst
 - [ ] Explicit vs Implicit Knowledge
 - [ ] How Experts See the Business
 - [ ] Model Evolution Cycle
 - [ ] Common Modeling Mistakes
 
-**Status:** 0% (0/7 lessons)
+**Status:** 43% (3/7 lessons)
 
 ### Module 2 — Knowledge Crunching
 
@@ -240,7 +240,9 @@
 | Date | Topic | Lesson | Status | Notes |
 |------|-------|--------|--------|-------|
 | 2026-07-02 | — | — | ✅ Plan Approved | Study plan created and approved |
-| | | | | |
+| 2026-07-03 | Module 1 — Modeling Mindset | Domain Fundamentals | ✅ Completed | Completed during the current study session |
+| 2026-07-03 | Module 1 — Modeling Mindset | Domain Modeling Overview | ✅ Completed | Completed during the current study session |
+| 2026-07-03 | Module 1 — Modeling Mindset | Developer as Analyst | ✅ Completed | Completed during the current study session |
 
 ---
 
@@ -249,9 +251,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 1 — Modeling Mindset |
-| **Lesson** | Domain Fundamentals |
+| **Lesson** | Explicit vs Implicit Knowledge |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | None (start here) |
+| **Prerequisites** | Developer as Analyst |
 
 ---
 
