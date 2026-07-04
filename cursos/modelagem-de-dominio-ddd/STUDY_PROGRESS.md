@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 4% (4/129 lessons) |
+| **Overall Progress** | 5% (6/129 lessons) |
 | **Current Topic** | Module 1 — Modeling Mindset |
-| **Current Lesson** | Explicit vs Implicit Knowledge |
+| **Current Lesson** | Model Evolution Cycle |
 | **Last Update** | 2026-07-03 |
 
 ---
@@ -24,12 +24,12 @@
 - [x] Domain Fundamentals
 - [x] Domain Modeling Overview
 - [x] Developer as Analyst
-- [ ] Explicit vs Implicit Knowledge
-- [ ] How Experts See the Business
+- [x] Explicit vs Implicit Knowledge
+- [x] How Experts See the Business
 - [ ] Model Evolution Cycle
 - [ ] Common Modeling Mistakes
 
-**Status:** 43% (3/7 lessons)
+**Status:** 71% (5/7 lessons)
 
 ### Module 2 — Knowledge Crunching
 
@@ -243,10 +243,16 @@
 | 2026-07-03 | Module 1 — Modeling Mindset | Domain Fundamentals | ✅ Completed | Completed during the current study session |
 | 2026-07-03 | Module 1 — Modeling Mindset | Domain Modeling Overview | ✅ Completed | Completed during the current study session |
 | 2026-07-03 | Module 1 — Modeling Mindset | Developer as Analyst | ✅ Completed | Completed during the current study session |
+| 2026-07-03 | Module 1 — Modeling Mindset | Explicit vs Implicit Knowledge | ✅ Completed | Completed during the current study session |
+| 2026-07-03 | Module 1 — Modeling Mindset | How Experts See the Business | ✅ Completed | Completed during the current study session |
 
 ---
 
 ## Next Lesson
+
+- Topic: Module 1 — Modeling Mindset
+- Lesson: Model Evolution Cycle
+- Objective: Describe iterative refinement of domain models.
 
 | Property | Value |
 |----------|-------|
