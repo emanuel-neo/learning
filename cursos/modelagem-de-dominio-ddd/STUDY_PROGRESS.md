@@ -12,8 +12,8 @@
 |--------|-------|
 | **Overall Progress** | 5% (6/129 lessons) |
 | **Current Topic** | Module 1 — Modeling Mindset |
-| **Current Lesson** | Model Evolution Cycle |
-| **Last Update** | 2026-07-03 |
+| **Current Lesson** | Common Modeling Mistakes |
+| **Last Update** | 2026-07-04 |
 
 ---
 
@@ -26,10 +26,10 @@
 - [x] Developer as Analyst
 - [x] Explicit vs Implicit Knowledge
 - [x] How Experts See the Business
-- [ ] Model Evolution Cycle
+- [x] Model Evolution Cycle
 - [ ] Common Modeling Mistakes
 
-**Status:** 71% (5/7 lessons)
+**Status:** 86% (6/7 lessons)
 
 ### Module 2 — Knowledge Crunching
 
@@ -245,21 +245,22 @@
 | 2026-07-03 | Module 1 — Modeling Mindset | Developer as Analyst | ✅ Completed | Completed during the current study session |
 | 2026-07-03 | Module 1 — Modeling Mindset | Explicit vs Implicit Knowledge | ✅ Completed | Completed during the current study session |
 | 2026-07-03 | Module 1 — Modeling Mindset | How Experts See the Business | ✅ Completed | Completed during the current study session |
+| 2026-07-04 | Module 1 — Modeling Mindset | Model Evolution Cycle | ✅ Completed | Completed during the current study session |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 1 — Modeling Mindset
-- Lesson: Model Evolution Cycle
-- Objective: Describe iterative refinement of domain models.
+- Lesson: Common Modeling Mistakes
+- Objective: Avoid typical modeling pitfalls.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 1 — Modeling Mindset |
-| **Lesson** | Explicit vs Implicit Knowledge |
+| **Lesson** | Model Evolution Cycle |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Developer as Analyst |
+| **Prerequisites** | How Experts See the Business |
 
 ---
 
@@ -311,4 +312,4 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-02
+**Last Update:** 2026-07-04
