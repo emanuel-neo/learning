@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 9% (12/129 lessons) |
+| **Overall Progress** | 10% (13/129 lessons) |
 | **Current Topic** | Module 2 — Knowledge Crunching |
-| **Current Lesson** | Identifying Ambiguities |
-| **Last Update** | 2026-07-04 |
+| **Current Lesson** | Refining Concepts |
+| **Last Update** | 2026-07-05 |
 
 ---
 
@@ -38,11 +38,11 @@
 - [x] Asking the Right Questions
 - [x] Discovering Concepts
 - [x] Finding the Ubiquitous Language
-- [ ] Identifying Ambiguities
+- [x] Identifying Ambiguities
 - [ ] Refining Concepts
 - [ ] Validating the Model
 
-**Status:** 62% (5/8 lessons)
+**Status:** 75% (6/8 lessons)
 
 ### Module 3 — Concept Analysis
 
@@ -252,21 +252,22 @@
 | 2026-07-04 | Module 2 — Knowledge Crunching | Asking the Right Questions | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-04 | Module 2 — Knowledge Crunching | Discovering Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-04 | Module 2 — Knowledge Crunching | Finding the Ubiquitous Language | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-05 | Module 2 — Knowledge Crunching | Identifying Ambiguities | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 2 — Knowledge Crunching
-- Lesson: Identifying Ambiguities
-- Objective: Spot ambiguous terms and conflicting meanings in discovered knowledge.
+- Lesson: Refining Concepts
+- Objective: Produce clearer, testable concept definitions.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 2 — Knowledge Crunching |
-| **Lesson** | Identifying Ambiguities |
+| **Lesson** | Refining Concepts |
 | **Estimated Duration** | 40 minutes |
-| **Prerequisites** | Finding the Ubiquitous Language |
+| **Prerequisites** | Identifying Ambiguities |
 
 ---
 
@@ -285,8 +286,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 2 — Identifying Ambiguities lesson
-2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 3 lessons remaining
+1. **Immediately:** Begin Module 2 — Refining Concepts lesson
+2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 2 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Keep notes on discovered concepts and domain terminology
 5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅
@@ -318,4 +319,4 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-04
+**Last Update:** 2026-07-05
