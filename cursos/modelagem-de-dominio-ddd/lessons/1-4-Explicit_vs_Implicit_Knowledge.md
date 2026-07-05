@@ -1,6 +1,8 @@
 ---
-lesson_number: 4
-lesson_name: Conhecimento Explícito e Implícito
+module_number: 1
+lesson_in_module: 4
+lesson_number: 1-4
+lesson_name: Explicit vs Implicit Knowledge
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd
 ---

@@ -1,10 +1,10 @@
 ---
 name: lesson-snapshot
-description: Captures lesson content and saves as structured markdown snapshot. Use when saying "create snapshot", "save this lesson", "generate lesson snapshot", "snapshot da aula". Creates files in lessons/XXX_lesson_name.md. Do NOT use for general documentation or content outside of lessons.
+description: Captures lesson content and saves as structured markdown snapshot. Use when saying "create snapshot", "save this lesson", "generate lesson snapshot", "snapshot da aula". Creates files in lessons/M-L-Lesson_Name.md (module-lesson-name). Do NOT use for general documentation or content outside of lessons.
 license: CC-BY-4.0
 metadata:
   author: Learning Agent Team
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Lesson Snapshot
@@ -24,18 +24,31 @@ If context is ambiguous, ask the user: "Which course are we saving this lesson t
 
 **Expected:** Confirmed course name (kebab-case, matching folder name)
 
-### Step 2: Extract Lesson Metadata
+### Step 2: Resolve Module and Lesson Numbers
+
+**Never use global sequential numbering** (e.g., `13-Refining_Concepts.md`). Always derive position from the study plan.
+
+Read `cursos/[course_name]/STUDY_PLAN.md` and locate the lesson by name within its module.
+
+Determine:
+- **module_number** — the module index in the study plan (1, 2, 3…)
+- **lesson_in_module** — the lesson index within that module (1, 2, 3…)
+- **lesson_number** — combined identifier: `{module_number}-{lesson_in_module}` (e.g., `2-7`)
+
+If the lesson name is ambiguous or cannot be found in the study plan, ask:
+"What is the module and lesson number for this snapshot? (format: module-lesson, e.g., 2-7)"
+
+**Expected:** `module_number`, `lesson_in_module`, and `lesson_number` clearly identified from the study plan
+
+### Step 3: Extract Lesson Metadata
 
 From the lesson content in the chat, identify:
-- **Lesson number:** Format like `1`, `2`, `3` or `1-1`, `1-2`, `1-3` (the aula itself states this)
 - **Lesson name:** Human-readable title presented in the lesson
 - **Complete content:** All generated text, diagrams (mermaid), code blocks, tables, examples
 
-If metadata is not explicitly stated, ask: "What is the lesson number and name? (e.g., '1-Introducao a DDD')"
+**Expected:** Lesson name and full content clearly identified
 
-**Expected:** Lesson number and name clearly identified
-
-### Step 3: Filter User Input
+### Step 4: Filter User Input
 
 Scan the chat history for user-generated content:
 - Remove user questions/requests
@@ -45,7 +58,7 @@ Scan the chat history for user-generated content:
 
 Criterion: If it came from the agent/lesson delivery stream (not user input), it stays.
 
-### Step 4: Structure Content
+### Step 5: Structure Content
 
 Organize extracted content maintaining original markdown structure:
 - Preserve heading hierarchy (# ## ### etc.)
@@ -56,18 +69,39 @@ Organize extracted content maintaining original markdown structure:
 
 **Expected:** Well-formed markdown document
 
-### Step 5: Create Lesson File
+### Step 6: Create Lesson File
 
-Build the path: `cursos/[course_name]/lessons/XXX_lesson_name.md`
+#### File naming convention
 
-Create:
-1. File: `cursos/[course_name]/lessons/XXX_lesson_name.md`
+```
+cursos/[course_name]/lessons/{module}-{lesson}-{Lesson_Name}.md
+```
 
-Add frontmatter to the lesson file:
+| Segment | Meaning | Example |
+|---------|---------|---------|
+| `{module}` | Module number from study plan | `2` |
+| `{lesson}` | Lesson number within the module | `7` |
+| `{Lesson_Name}` | Lesson title in English; spaces → underscores | `Refining_Concepts` |
+
+**Rules:**
+- Use hyphens (`-`) between module, lesson, and name segments
+- Use underscores (`_`) inside the lesson name for word separation
+- Never use a single global counter across the entire course
+- Never mix formats (e.g., `13-Name` or `2-3_Name` — always `2-3-Name`)
+
+**Examples:**
+- Module 1, Lesson 1 → `1-1-Domain_Fundamentals.md`
+- Module 2, Lesson 3 → `2-3-Asking_the_Right_Questions.md`
+- Module 2, Lesson 7 → `2-7-Refining_Concepts.md`
+
+#### Frontmatter
+
 ```markdown
 ---
-lesson_number: XXX
-lesson_name: Lesson Name Here
+module_number: 2
+lesson_in_module: 7
+lesson_number: 2-7
+lesson_name: Refining Concepts
 captured_date: YYYY-MM-DD
 course: course_name
 ---
@@ -77,41 +111,39 @@ Followed by the extracted content.
 
 **Expected:** File created at correct path with metadata header
 
-### Step 6: Confirm & Report
+### Step 7: Confirm & Report
 
 Display a summary:
 ```
 ✓ Snapshot created successfully!
-- Location: cursos/modelagem-de-dominio-ddd/lessons/1-Introducao_a_DDD.md
-- Lesson: 1 - Introducao a DDD
+- Location: cursos/modelagem-de-dominio-ddd/lessons/2-7-Refining_Concepts.md
+- Lesson: 2-7 — Refining Concepts (Module 2, Lesson 7)
 - Content size: XXX words
 - Elements: X headings, Y code blocks, Z diagrams
 ```
 
 ## Examples
 
-### Example 1: Creating a DDD Introduction Snapshot
-
-**User says:** "Cria um snapshot dessa aula aqui"
+### Example 1: Module 1, Lesson 1
 
 **Detected context:**
 - Course: modelagem-de-dominio-ddd
-- Lesson: 1 - Introducao a DDD
-- Content: ~2000 words with 3 diagrams, 5 code examples
+- Study plan: Module 1 — Modeling Mindset, Lesson 1 — Domain Fundamentals
+- module_number: 1, lesson_in_module: 1, lesson_number: 1-1
 
 **Actions:**
 1. Extract all lesson content (filter out user clarifications)
-2. Create: `cursos/modelagem-de-dominio-ddd/lessons/1-Introducao_a_DDD.md`
-3. Add frontmatter with date and metadata
+2. Create: `cursos/modelagem-de-dominio-ddd/lessons/1-1-Domain_Fundamentals.md`
+3. Add frontmatter with module/lesson fields and date
 4. Insert formatted content
 
-**Result:** Snapshot saved with confirmation message and file path
+### Example 2: Module 2, Lesson 3
 
-### Example 2: Lesson With Multiple Sections
+**Input:** Lesson "Asking the Right Questions" from Module 2 — Knowledge Crunching
 
-**Input:** Lesson 2-1 with: introduction, diagrams, multiple code examples, summary
-
-**Output:** Single lesson markdown file preserving all structure, ready to reference later
+**Output:**
+- File: `cursos/modelagem-de-dominio-ddd/lessons/2-3-Asking_the_Right_Questions.md`
+- lesson_number: `2-3`
 
 ## Troubleshooting
 
@@ -121,11 +153,17 @@ Display a summary:
 
 **Solution:** Ask user directly: "Which course is this lesson for?" Accept course name and confirm before proceeding.
 
-### Error: Lesson metadata not found
+### Error: Lesson not found in study plan
 
-**Cause:** Lesson didn't explicitly state its number/name in the content
+**Cause:** Lesson name does not match any entry in STUDY_PLAN.md
 
-**Solution:** Ask: "What is the lesson number and name for this snapshot?" User provides it, proceed with Step 5.
+**Solution:** Ask for module and lesson numbers explicitly. Verify against the study plan before creating the file.
+
+### Error: Wrong numbering format detected
+
+**Cause:** Agent used global sequential number instead of module-lesson position
+
+**Solution:** Re-read STUDY_PLAN.md, find the module and lesson index, and rename to `{module}-{lesson}-{Name}.md`.
 
 ### Error: Unable to distinguish user input from lesson content
 
@@ -136,9 +174,7 @@ Display a summary:
 ## Important Notes
 
 - Snapshots are READ-ONLY references — they preserve lesson as-taught
-- File paths use underscores instead of spaces: `1-Introducao_a_DDD`
-- The lesson number format (XXX) matches what was presented in the lesson
+- File naming always follows `{module}-{lesson}-{Lesson_Name}` — never global sequential numbering
+- The study plan (`STUDY_PLAN.md`) is the source of truth for module and lesson position
 - Always preserve original formatting and structure — minimal changes
-- Each lesson gets its own directory and snapshot file (supports multiple versions if needed)
 - By default, lesson snapshots and related artifacts should be written in Portuguese (pt-BR) when the course context is Portuguese, unless the user explicitly requests another language
-
