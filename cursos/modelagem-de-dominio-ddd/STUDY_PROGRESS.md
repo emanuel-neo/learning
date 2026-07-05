@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 12% (15/129 lessons) |
+| **Overall Progress** | 12% (16/129 lessons) |
 | **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | Anatomy of a Concept |
+| **Current Lesson** | Core vs Peripheral Concepts |
 | **Last Update** | 2026-07-05 |
 
 ---
@@ -46,7 +46,7 @@
 
 ### Module 3 — Concept Analysis
 
-- [ ] Anatomy of a Concept
+- [x] Anatomy of a Concept
 - [ ] Core vs Peripheral Concepts
 - [ ] Discovering Responsibilities
 - [ ] Discovering Behaviors
@@ -57,7 +57,7 @@
 - [ ] When to Merge Concepts
 - [ ] Analysis Heuristics
 
-**Status:** 0% (0/10 lessons)
+**Status:** 10% (1/10 lessons)
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -255,21 +255,22 @@
 | 2026-07-05 | Module 2 — Knowledge Crunching | Identifying Ambiguities | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 2 — Knowledge Crunching | Refining Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 2 — Knowledge Crunching | Validating the Model | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-05 | Module 3 — Concept Analysis | Anatomy of a Concept | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 3 — Concept Analysis
-- Lesson: Anatomy of a Concept
-- Objective: Analyze a concept's structure systematically.
+- Lesson: Core vs Peripheral Concepts
+- Objective: Prioritize concepts by domain importance.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | Anatomy of a Concept |
+| **Lesson** | Core vs Peripheral Concepts |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Validating the Model |
+| **Prerequisites** | Anatomy of a Concept |
 
 ---
 
@@ -288,11 +289,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — Anatomy of a Concept lesson
-2. **Current focus:** Start Module 3 (Concept Analysis) — 10 lessons ahead
+1. **Immediately:** Begin Module 3 — Core vs Peripheral Concepts lesson
+2. **Current focus:** Continue Module 3 (Concept Analysis) — 9 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Apply concept anatomy to concepts discovered during Knowledge Crunching
-5. **Milestone:** Module 2 (Knowledge Crunching) completed — 8/8 lessons ✅
+5. **Milestone:** Module 3 started — 1/10 lessons completed
 
 ---
 
