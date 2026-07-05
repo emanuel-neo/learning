@@ -10,18 +10,18 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 0% (0/71 lições) |
+| **Progresso Geral** | 1% (1/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | Aguardando início |
-| **Última Atualização** | 2026-07-02 |
+| **Lição Atual** | 1.2 — Controle de fluxo |
+| **Última Atualização** | 2026-07-05 |
 
 ---
 
 ## Tópicos Completados
 
 ### Tópico 1: Fundamentos de C# para Programadores
-- [ ] Lição 1.1 — Sintaxe C# essencial
+- [x] Lição 1.1 — Sintaxe C# essencial
 - [ ] Lição 1.2 — Controle de fluxo
 - [ ] Lição 1.3 — Funções e métodos
 - [ ] Lição 1.4 — OOP: Classes e herança
@@ -30,7 +30,7 @@
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 0% (0/8 lições)
+**Status:** 13% (1/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -135,22 +135,10 @@
 
 ## Progress Timeline
 
-| 2026-07-02 | Tópico 1: Fundamentos de C# para Programadores | 1.3 — Funções e métodos | Completed | Prog API test |
-
-
-
-| 2026-07-02 | Tópico 1: Fundamentos de C# para Programadores | 1.2 — Controle de fluxo | Completed | Exercício 1.2 |
-
-
-
-| 2026-07-02 | Tópico 1: Fundamentos de C# para Programadores | 1.1 — Sintaxe C# essencial | Completed | Exercício concluído |
-
-
-
 | Data | Tópico | Lição | Status | Notas |
 |------|--------|-------|--------|-------|
 | 2026-07-02 | — | — | ✅ Aprovado | Plano de estudos criado e validado |
-| | | | | |
+| 2026-07-05 | Tópico 1: Fundamentos de C# | 1.1 — Sintaxe C# essencial | ✅ Completed | Lesson snapshot saved |
 
 ---
 
@@ -159,30 +147,30 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.1 — Sintaxe C# essencial |
+| **Lição** | 1.2 — Controle de fluxo |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Nenhum (começar aqui) |
-| **Objetivo** | Dominar tipos primitivos, variáveis e operadores em C# |
+| **Pré-requisitos** | Lição 1.1 — Sintaxe C# essencial |
+| **Objetivo** | Implementar if/loops/switch em C# |
 
 ---
 
 ## Notas do Estudante
 
 ### Compreensão
-- (Ainda não iniciado)
+- Lição 1.1 concluída — tipos primitivos, variáveis e operadores em C#
 
 ### Experiência Prática
-- (Ainda não iniciado)
+- Exercício de validação de carta (pendente de envio pelo estudante)
 
 ### Dúvidas e Dificuldades
-- (Nenhuma ainda)
+- (Nenhuma registrada)
 
 ---
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.1 (Sintaxe C# essencial)
-2. **Configuração:** Instalar Unity Editor e Visual Studio Code
+1. **Imediatamente:** Começar Lição 1.2 (Controle de fluxo)
+2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
 
@@ -213,4 +201,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-02
+**Última atualização:** 2026-07-05
