@@ -1,5 +1,7 @@
 ---
-lesson_number: 3
+module_number: 1
+lesson_in_module: 3
+lesson_number: 1-3
 lesson_name: Developer as Analyst
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd

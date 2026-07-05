@@ -1,5 +1,7 @@
 ---
-lesson_number: 11
+module_number: 2
+lesson_in_module: 5
+lesson_number: 2-5
 lesson_name: Finding the Ubiquitous Language
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd

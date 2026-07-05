@@ -1,5 +1,7 @@
 ---
-lesson_number: 2
+module_number: 1
+lesson_in_module: 2
+lesson_number: 1-2
 lesson_name: Domain Modeling Overview
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd

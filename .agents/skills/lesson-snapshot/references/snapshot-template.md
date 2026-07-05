@@ -8,9 +8,11 @@ Each snapshot follows this structure:
 
 ```markdown
 ---
-lesson_number: 1
-lesson_name: Introduction to Domain-Driven Design
-captured_date: 2026-07-02
+module_number: 2
+lesson_in_module: 7
+lesson_number: 2-7
+lesson_name: Refining Concepts
+captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
@@ -27,23 +29,48 @@ All extracted lesson material appears below the frontmatter, preserving:
 
 ## File Naming Convention
 
-- **File:** `lessons/XXX_lesson_name.md`
+```
+lessons/{module}-{lesson}-{Lesson_Name}.md
+```
 
-Examples:
-- `lessons/1-Introducao_a_DDD.md`
-- `lessons/1-1-Contexto_de_Negocio.md`
-- `lessons/2-Agregados_e_Entidades.md`
+| Segment | Source | Example |
+|---------|--------|---------|
+| `{module}` | Module index in STUDY_PLAN.md | `2` |
+| `{lesson}` | Lesson index within the module | `7` |
+| `{Lesson_Name}` | Lesson title; spaces → underscores | `Refining_Concepts` |
 
-Note: Replace spaces with underscores, preserve lesson number format exactly as presented.
+**Examples:**
+- `lessons/1-1-Domain_Fundamentals.md` — Module 1, Lesson 1
+- `lessons/2-3-Asking_the_Right_Questions.md` — Module 2, Lesson 3
+- `lessons/2-7-Refining_Concepts.md` — Module 2, Lesson 7
+
+**Do NOT use:**
+- Global sequential numbering: `13-Refining_Concepts.md` ❌
+- Underscore after lesson number: `2-3_Asking_the_Right_Questions.md` ❌
+- Module-only prefix: `2-Agregados_e_Entidades.md` ❌
+
+Note: Replace spaces with underscores inside the lesson name. Use hyphens between module, lesson, and name segments.
 
 ## Frontmatter Fields
 
 | Field | Format | Example |
 |-------|--------|---------|
-| lesson_number | string | "1", "1-1", "2-3" |
-| lesson_name | string | "Introduction to DDD" |
-| captured_date | YYYY-MM-DD | "2026-07-02" |
-| course | kebab-case | "modelagem-de-dominio-ddd" |
+| module_number | integer | `2` |
+| lesson_in_module | integer | `7` |
+| lesson_number | string | `"2-7"` |
+| lesson_name | string | `"Refining Concepts"` |
+| captured_date | YYYY-MM-DD | `"2026-07-05"` |
+| course | kebab-case | `"modelagem-de-dominio-ddd"` |
+
+## Resolving Module and Lesson Numbers
+
+Always read `STUDY_PLAN.md` for the course:
+
+1. Find the module heading (e.g., `### Module 2 — Knowledge Crunching`)
+2. Count the module index (Module 1 = 1, Module 2 = 2, etc.)
+3. Find the lesson by name within that module
+4. Count the lesson position within the module (first lesson = 1, second = 2, etc.)
+5. Combine as `{module}-{lesson}` for the file name and `lesson_number` field
 
 ## Content Preservation Rules
 
@@ -100,53 +127,24 @@ Maintain indentation and list markers:
 
 ```markdown
 ---
-lesson_number: 1
-lesson_name: Introduction to Domain-Driven Design
-captured_date: 2026-07-02
+module_number: 2
+lesson_in_module: 7
+lesson_number: 2-7
+lesson_name: Refining Concepts
+captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Introduction to Domain-Driven Design
+# Aula 2-7 — Refining Concepts
+**Módulo 2 — Knowledge Crunching**
 
-## What is DDD?
+## What is concept refinement?
 
-Domain-Driven Design is a software development approach focused on the core domain.
-
-### Key Principles
-
-1. **Focus on the domain:** Understand business rules first
-2. **Use ubiquitous language:** Shared vocabulary between developers and domain experts
-3. **Model the domain:** Create accurate representations
-
-## Core Concepts
-
-### Bounded Context
-
-A bounded context is an explicit boundary within which a domain model is defined.
-
-```mermaid
-graph LR
-    A[Sales Context] -->|Order Event| B[Shipping Context]
-    B -->|Tracking Info| A
-```
-
-### Aggregates
-
-Aggregates are clusters of objects treated as a single unit.
-
-```python
-class Order(Aggregate):
-    def __init__(self, order_id):
-        self.id = order_id
-        self.items = []
-    
-    def add_item(self, product, quantity):
-        self.items.append((product, quantity))
-```
+Concept refinement transforms provisional definitions into clear, testable concepts...
 
 ## Summary
 
-DDD provides a systematic approach to handling complexity in enterprise applications...
+Refinement is iterative: refine, test, adjust, repeat.
 ```
 
 ## Quality Metrics
@@ -158,4 +156,3 @@ Each snapshot should ideally contain:
 - **Diagrams:** 0+ (as needed for visualization)
 - **Total words:** 500+ (substantive lesson content)
 - **Lists:** 2+ (structured information)
-

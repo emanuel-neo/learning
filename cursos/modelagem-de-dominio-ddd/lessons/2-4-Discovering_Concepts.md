@@ -1,5 +1,7 @@
 ---
-lesson_number: 10
+module_number: 2
+lesson_in_module: 4
+lesson_number: 2-4
 lesson_name: Discovering Concepts
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd

@@ -1,6 +1,8 @@
 ---
-lesson_number: "6"
-lesson_name: "Model Evolution Cycle"
+module_number: 1
+lesson_in_module: 6
+lesson_number: 1-6
+lesson_name: Model Evolution Cycle
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---

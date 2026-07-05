@@ -1,11 +1,13 @@
 ---
-lesson_number: "7"
-lesson_name: "Common Modeling Mistakes"
+module_number: 1
+lesson_in_module: 7
+lesson_number: 1-7
+lesson_name: Common Modeling Mistakes
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 7 — Common Modeling Mistakes
+# Aula 1-7 — Common Modeling Mistakes
 
 **Módulo 1 — Modeling Mindset**  
 **Objetivo:** Evitar armadilhas típicas de modelagem de domínio.
