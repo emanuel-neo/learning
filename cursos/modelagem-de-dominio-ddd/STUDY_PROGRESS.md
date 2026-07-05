@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 9% (11/129 lessons) |
+| **Overall Progress** | 9% (12/129 lessons) |
 | **Current Topic** | Module 2 — Knowledge Crunching |
-| **Current Lesson** | Finding the Ubiquitous Language |
+| **Current Lesson** | Identifying Ambiguities |
 | **Last Update** | 2026-07-04 |
 
 ---
@@ -37,12 +37,12 @@
 - [x] Conducting Interviews
 - [x] Asking the Right Questions
 - [x] Discovering Concepts
-- [ ] Finding the Ubiquitous Language
+- [x] Finding the Ubiquitous Language
 - [ ] Identifying Ambiguities
 - [ ] Refining Concepts
 - [ ] Validating the Model
 
-**Status:** 50% (4/8 lessons)
+**Status:** 62% (5/8 lessons)
 
 ### Module 3 — Concept Analysis
 
@@ -251,21 +251,22 @@
 | 2026-07-04 | Module 2 — Knowledge Crunching | Conducting Interviews | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-04 | Module 2 — Knowledge Crunching | Asking the Right Questions | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-04 | Module 2 — Knowledge Crunching | Discovering Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-04 | Module 2 — Knowledge Crunching | Finding the Ubiquitous Language | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 2 — Knowledge Crunching
-- Lesson: Finding the Ubiquitous Language
-- Objective: Capture terms and meanings used by domain experts.
+- Lesson: Identifying Ambiguities
+- Objective: Spot ambiguous terms and conflicting meanings in discovered knowledge.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 2 — Knowledge Crunching |
-| **Lesson** | Finding the Ubiquitous Language |
-| **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Discovering Concepts |
+| **Lesson** | Identifying Ambiguities |
+| **Estimated Duration** | 40 minutes |
+| **Prerequisites** | Finding the Ubiquitous Language |
 
 ---
 
@@ -284,8 +285,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 2 — Finding the Ubiquitous Language lesson
-2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 4 lessons remaining
+1. **Immediately:** Begin Module 2 — Identifying Ambiguities lesson
+2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 3 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Keep notes on discovered concepts and domain terminology
 5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅
