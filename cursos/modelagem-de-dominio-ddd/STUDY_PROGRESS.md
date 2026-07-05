@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 11% (14/129 lessons) |
-| **Current Topic** | Module 2 — Knowledge Crunching |
-| **Current Lesson** | Validating the Model |
+| **Overall Progress** | 12% (15/129 lessons) |
+| **Current Topic** | Module 3 — Concept Analysis |
+| **Current Lesson** | Anatomy of a Concept |
 | **Last Update** | 2026-07-05 |
 
 ---
@@ -40,9 +40,9 @@
 - [x] Finding the Ubiquitous Language
 - [x] Identifying Ambiguities
 - [x] Refining Concepts
-- [ ] Validating the Model
+- [x] Validating the Model
 
-**Status:** 88% (7/8 lessons)
+**Status:** 100% (8/8 lessons) ✅ Module completed
 
 ### Module 3 — Concept Analysis
 
@@ -254,21 +254,22 @@
 | 2026-07-04 | Module 2 — Knowledge Crunching | Finding the Ubiquitous Language | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 2 — Knowledge Crunching | Identifying Ambiguities | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 2 — Knowledge Crunching | Refining Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-05 | Module 2 — Knowledge Crunching | Validating the Model | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
-- Topic: Module 2 — Knowledge Crunching
-- Lesson: Validating the Model
-- Objective: Validate model assumptions via quick feedback loops.
+- Topic: Module 3 — Concept Analysis
+- Lesson: Anatomy of a Concept
+- Objective: Analyze a concept's structure systematically.
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Module 2 — Knowledge Crunching |
-| **Lesson** | Validating the Model |
-| **Estimated Duration** | 40 minutes |
-| **Prerequisites** | Refining Concepts |
+| **Topic** | Module 3 — Concept Analysis |
+| **Lesson** | Anatomy of a Concept |
+| **Estimated Duration** | 45 minutes |
+| **Prerequisites** | Validating the Model |
 
 ---
 
@@ -287,11 +288,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 2 — Validating the Model lesson
-2. **Current focus:** Complete Module 2 (Knowledge Crunching) — 1 lesson remaining
+1. **Immediately:** Begin Module 3 — Anatomy of a Concept lesson
+2. **Current focus:** Start Module 3 (Concept Analysis) — 10 lessons ahead
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Keep notes on discovered concepts and domain terminology
-5. **Milestone:** Module 1 (Modeling Mindset) completed — 7/7 lessons ✅
+4. **Practice:** Apply concept anatomy to concepts discovered during Knowledge Crunching
+5. **Milestone:** Module 2 (Knowledge Crunching) completed — 8/8 lessons ✅
 
 ---
 
