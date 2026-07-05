@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 12% (16/129 lessons) |
+| **Overall Progress** | 13% (17/129 lessons) |
 | **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | Core vs Peripheral Concepts |
+| **Current Lesson** | Discovering Responsibilities |
 | **Last Update** | 2026-07-05 |
 
 ---
@@ -47,7 +47,7 @@
 ### Module 3 — Concept Analysis
 
 - [x] Anatomy of a Concept
-- [ ] Core vs Peripheral Concepts
+- [x] Core vs Peripheral Concepts
 - [ ] Discovering Responsibilities
 - [ ] Discovering Behaviors
 - [ ] Discovering States
@@ -57,7 +57,7 @@
 - [ ] When to Merge Concepts
 - [ ] Analysis Heuristics
 
-**Status:** 10% (1/10 lessons)
+**Status:** 20% (2/10 lessons)
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -256,21 +256,22 @@
 | 2026-07-05 | Module 2 — Knowledge Crunching | Refining Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 2 — Knowledge Crunching | Validating the Model | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 3 — Concept Analysis | Anatomy of a Concept | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-05 | Module 3 — Concept Analysis | Core vs Peripheral Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 3 — Concept Analysis
-- Lesson: Core vs Peripheral Concepts
-- Objective: Prioritize concepts by domain importance.
+- Lesson: Discovering Responsibilities
+- Objective: Assign clear responsibilities to concepts.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | Core vs Peripheral Concepts |
+| **Lesson** | Discovering Responsibilities |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Anatomy of a Concept |
+| **Prerequisites** | Core vs Peripheral Concepts |
 
 ---
 
@@ -289,11 +290,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — Core vs Peripheral Concepts lesson
-2. **Current focus:** Continue Module 3 (Concept Analysis) — 9 lessons remaining
+1. **Immediately:** Begin Module 3 — Discovering Responsibilities lesson
+2. **Current focus:** Continue Module 3 (Concept Analysis) — 8 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Apply concept anatomy to concepts discovered during Knowledge Crunching
-5. **Milestone:** Module 3 started — 1/10 lessons completed
+5. **Milestone:** Module 3 in progress — 2/10 lessons completed
 
 ---
 
