@@ -92,9 +92,10 @@ Each lesson must follow this structure exactly:
    - immediately after the exercise prompt, present follow-up action options so the student can choose what to do next
    - present selectable choices when the interface supports them
    - if selectable choices are not available, present this numbered list:
-     1. View exercise answer
-     2. View exercise answer and mark lesson as completed
-     3. Mark lesson as completed
+      1. View exercise answer
+      2. Mark lesson as completed
+      3. View exercise answer and mark lesson as completed
+      
    - when an option includes marking the lesson as completed, follow the Progress handling section instead of updating progress directly
 
 ## Scope and discipline
