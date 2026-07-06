@@ -151,6 +151,3 @@ Resolva usando apenas o conteúdo desta lição.
 **Por que viola:** Reservar estoque depende do estado atual do `Estoque` (quantidade disponível, lotes) e de regras de reserva que pertencem ao contexto de inventário. O `Produto` não possui essas informações — ele descreve o que é o produto, não onde ele está armazenado ou quantas unidades existem.
 
 **Proposta correta:** O comportamento deve residir em `Estoque` (ex.: `reservar(produto, quantidade)`) ou em um *Domain Service* `ReservaService` se a lógica envolver múltiplos repositórios de estoque.
-
-</parameter>
-</write_to_file>
