@@ -104,14 +104,14 @@ Track the following state for the latest lesson presented in the conversation:
 - whether the exercise answer has already been shown
 - whether the lesson has already been marked as completed
 - whether a lesson snapshot has already been created
-- whether a commit and merge operation has already been completed in this interaction flow
+- whether a commit and push or merge operation has already been completed in this interaction flow
 
 Use these default options when none of the related actions have been completed yet:
 
 1. Ver a resposta
 2. Marcar aula como feita
 3. Snapshot de aula (com resposta)
-4. Realizar commit e merge
+4. Realizar commit e push ou merge
 
 ### Option 1: Ver a resposta
 
@@ -130,7 +130,7 @@ After the answer has been shown, the applicable list starts from this state:
 1. Fazer uma pergunta sobre a resposta
 2. Marcar aula como feita
 3. Snapshot de aula (com resposta)
-4. Realizar commit e merge
+4. Realizar commit e push ou merge
 
 ### Option 2: Marcar aula como feita
 
@@ -158,17 +158,20 @@ When the student chooses this option:
 - if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
 - if the exercise answer has not been shown, keep "Ver a resposta"
 
-### Option 4: Realizar commit e merge
+### Option 4: Realizar commit e push ou merge
 
 When the student chooses this option:
 
 - inspect the repository state before making git changes
 - commit the relevant changes produced by the current learning interaction
-- after committing, perform the merge requested by the current workflow
-- if the source or target branch is unclear, ask one concise clarification question before merging
+- after committing, inspect the current branch
+- if the current branch is `main`, push the commit to the configured upstream remote
+- if the current branch is not `main`, merge the current branch into `main`
+- if the remote/upstream for `main` is unclear, ask one concise clarification question before pushing
+- if the source branch or target branch for the merge is unclear, ask one concise clarification question before merging
 - do not discard, reset, or overwrite user changes
-- after commit and merge are completed, present follow-up options again
-- do not show "Realizar commit e merge" again in the same interaction flow if the commit and merge were completed
+- after commit and push or merge are completed, present follow-up options again
+- do not show "Realizar commit e push ou merge" again in the same interaction flow if the commit and push or merge were completed
 
 ### Option filtering
 
@@ -177,7 +180,7 @@ When presenting options, remove actions that are no longer applicable:
 - remove "Ver a resposta" after the answer has been shown and replace it with "Fazer uma pergunta sobre a resposta"
 - remove "Marcar aula como feita" after the lesson has been marked as completed
 - remove "Snapshot de aula (com resposta)" after the snapshot has been created
-- remove "Realizar commit e merge" after commit and merge have been completed
+- remove "Realizar commit e push ou merge" after commit and push or merge have been completed
 
 Always preserve the relative order of the remaining options.
 
@@ -194,7 +197,7 @@ This skill never creates lesson snapshot files directly. If the student requests
 
 ## Git handling
 
-When the student requests commit and merge through the follow-up options, the `professor` may perform the required git operations for the current learning interaction. It must inspect repository state first, commit only relevant changes, merge only when the source and target are clear, and never discard or overwrite unrelated user changes.
+When the student requests commit and push or merge through the follow-up options, the `professor` may perform the required git operations for the current learning interaction. It must inspect repository state first, commit only relevant changes, push when already on `main` with a clear upstream, merge to `main` when working from another branch and the source and target are clear, and never discard or overwrite unrelated user changes.
 
 ## Responsibilities
 
@@ -207,7 +210,7 @@ This skill may:
 - propose exercises
 - hand off progress updates to `progress-tracker`
 - hand off lesson snapshot creation to `lesson-snapshot`
-- perform requested commit and merge operations for the current learning interaction
+- perform requested commit and push or merge operations for the current learning interaction
 
 This skill must never:
 
