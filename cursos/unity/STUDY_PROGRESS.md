@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 4% (3/71 lições) |
+| **Progresso Geral** | 6% (4/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.4 — OOP: Classes e herança |
+| **Lição Atual** | 1.5 — Interfaces e polimorfismo |
 | **Última Atualização** | 2026-07-06 |
 
 ---
@@ -24,13 +24,13 @@
 - [x] Lição 1.1 — Sintaxe C# essencial
 - [x] Lição 1.2 — Controle de fluxo
 - [x] Lição 1.3 — Funções e métodos
-- [ ] Lição 1.4 — OOP: Classes e herança
+- [x] Lição 1.4 — OOP: Classes e herança
 - [ ] Lição 1.5 — Interfaces e polimorfismo
 - [ ] Lição 1.6 — Collections
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 38% (3/8 lições)
+**Status:** 50% (4/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -141,6 +141,7 @@
 | 2026-07-05 | Tópico 1: Fundamentos de C# | 1.1 — Sintaxe C# essencial | ✅ Completed | Lesson snapshot saved |
 | 2026-07-05 | Tópico 1: Fundamentos de C# | 1.2 — Controle de fluxo | ✅ Completed | Lesson snapshot saved |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.3 — Funções e métodos | ✅ Completed | Lesson snapshot saved with ref/out supplement |
+| 2026-07-06 | Tópico 1: Fundamentos de C# | 1.4 — OOP: Classes e herança | ✅ Completed | Lesson snapshot saved |
 
 ---
 
@@ -149,10 +150,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.4 — OOP: Classes e herança |
+| **Lição** | 1.5 — Interfaces e polimorfismo |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.3 — Funções e métodos |
-| **Objetivo** | Criar hierarquias de classes para componentes |
+| **Pré-requisitos** | Lição 1.4 — OOP: Classes e herança |
+| **Objetivo** | Implementar abstrações reutilizáveis |
 
 ---
 
@@ -162,9 +163,10 @@
 - Lição 1.1 concluída — tipos primitivos, variáveis e operadores em C#
 - Lição 1.2 concluída — if/loops/switch e controle de fluxo em C#
 - Lição 1.3 concluída — métodos, escopo, ref/out e overloading
+- Lição 1.4 concluída — classes, herança, virtual/override e encapsulamento
 
 ### Experiência Prática
-- Exercício de refatoração em métodos reutilizáveis (pendente de envio pelo estudante)
+- Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -173,7 +175,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.4 (OOP: Classes e herança)
+1. **Imediatamente:** Começar Lição 1.5 (Interfaces e polimorfismo)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
