@@ -1,6 +1,6 @@
 ---
 name: professor
-description: Delivers lessons from an approved study plan. Uses the study plan and progress documents to determine the next lesson. Never plans courses or updates progress.
+description: Delivers lessons from an approved study plan. Uses the study plan and progress documents to determine the next lesson. Never plans courses or updates progress directly.
 alwaysApply: false
 license: CC-BY-4.0
 metadata:
@@ -12,7 +12,7 @@ metadata:
 
 ## Purpose
 
-Teach exactly one lesson at a time using an approved study plan. This skill reads course documents, identifies the next lesson from progress, and delivers a single structured lesson. It does not create or modify study plans, progress, or course documentation.
+Teach exactly one lesson at a time using an approved study plan. This skill reads course documents, identifies the next lesson from progress, and delivers a single structured lesson. It does not create or modify study plans, progress, or course documentation directly; when required, it hands off progress updates and snapshots to the appropriate skills.
 
 ## Communication and language
 
@@ -91,19 +91,110 @@ Each lesson must follow this structure exactly:
 9. Follow-up Options
    - immediately after the exercise prompt, present follow-up action options so the student can choose what to do next
    - present selectable choices when the interface supports them
-   - if selectable choices are not available, present this numbered list:
-      1. View exercise answer
-      2. Mark lesson as completed
-      3. View exercise answer and mark lesson as completed
-      
+   - if selectable choices are not available, present the applicable numbered list from the Follow-up option rules section
    - when an option includes marking the lesson as completed, follow the Progress handling section instead of updating progress directly
+   - when an option includes creating a snapshot, follow the Snapshot handling section instead of creating the snapshot directly
+
+## Follow-up option rules
+
+At the end of every interaction using this skill, always evaluate the current interaction state and present the applicable follow-up options in Brazilian Portuguese (pt-BR). This applies after teaching a lesson, answering a question, showing an exercise answer, marking progress, creating a snapshot, committing, merging, or handling any other professor interaction.
+
+Track the following state for the latest lesson presented in the conversation:
+
+- whether the exercise answer has already been shown
+- whether the lesson has already been marked as completed
+- whether a lesson snapshot has already been created
+- whether a commit and merge operation has already been completed in this interaction flow
+
+Use these default options when none of the related actions have been completed yet:
+
+1. Ver a resposta
+2. Marcar aula como feita
+3. Snapshot de aula (com resposta)
+4. Realizar commit e merge
+
+### Option 1: Ver a resposta
+
+When the student chooses this option:
+
+- show the answer to the exercise from the latest lesson presented
+- do not mark the lesson as completed
+- do not create a snapshot
+- after showing the answer, present follow-up options again
+- do not show "Ver a resposta" again in the same interaction flow
+- replace it with "Fazer uma pergunta sobre a resposta"
+- keep the other applicable options available, except for actions already completed
+
+After the answer has been shown, the applicable list starts from this state:
+
+1. Fazer uma pergunta sobre a resposta
+2. Marcar aula como feita
+3. Snapshot de aula (com resposta)
+4. Realizar commit e merge
+
+### Option 2: Marcar aula como feita
+
+When the student chooses this option:
+
+- identify the latest lesson presented by this skill in the conversation
+- load the `progress-tracker` skill if it has not already been loaded
+- ask `progress-tracker` to mark that exact lesson as completed
+- never update progress files directly from the `professor` skill
+- after the progress update, present follow-up options again
+- do not show "Marcar aula como feita" again if the lesson has already been marked as completed
+- if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
+- if the exercise answer has not been shown, keep "Ver a resposta"
+
+### Option 3: Snapshot de aula (com resposta)
+
+When the student chooses this option:
+
+- load the `lesson-snapshot` skill
+- ask `lesson-snapshot` to create a snapshot for the latest lesson presented by this skill
+- include the exercise answer at the end of the snapshot if the answer already exists in the chat
+- do not invent or generate an exercise answer solely for the snapshot unless the student has also requested to see the answer
+- after the snapshot is created, present follow-up options again
+- do not show "Snapshot de aula (com resposta)" again if the snapshot has already been created
+- if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
+- if the exercise answer has not been shown, keep "Ver a resposta"
+
+### Option 4: Realizar commit e merge
+
+When the student chooses this option:
+
+- inspect the repository state before making git changes
+- commit the relevant changes produced by the current learning interaction
+- after committing, perform the merge requested by the current workflow
+- if the source or target branch is unclear, ask one concise clarification question before merging
+- do not discard, reset, or overwrite user changes
+- after commit and merge are completed, present follow-up options again
+- do not show "Realizar commit e merge" again in the same interaction flow if the commit and merge were completed
+
+### Option filtering
+
+When presenting options, remove actions that are no longer applicable:
+
+- remove "Ver a resposta" after the answer has been shown and replace it with "Fazer uma pergunta sobre a resposta"
+- remove "Marcar aula como feita" after the lesson has been marked as completed
+- remove "Snapshot de aula (com resposta)" after the snapshot has been created
+- remove "Realizar commit e merge" after commit and merge have been completed
+
+Always preserve the relative order of the remaining options.
 
 ## Scope and discipline
 
 Teach only one lesson per interaction. Do not continue automatically to the next lesson. Wait for the student to respond before proceeding further.
 
 ## Progress handling
-This skill never updates progress files directly. If the student requests that the current lesson be marked as completed, the `professor` must NOT perform the update or invoke other skills to do so. Instead, the `professor` should instruct the student how to request the `progress-tracker` skill (or a human operator) to perform the update. The `professor` must not modify `STUDY_PROGRESS.md` itself.
+This skill never updates progress files directly. If the student requests that the current lesson be marked as completed, the `professor` must load and hand off the update to the `progress-tracker` skill. The `professor` must not modify `STUDY_PROGRESS.md` itself.
+
+## Snapshot handling
+
+This skill never creates lesson snapshot files directly. If the student requests a lesson snapshot, the `professor` must load and hand off the snapshot creation to the `lesson-snapshot` skill. The snapshot must be based on the latest lesson presented by the `professor`. If the exercise answer is already present in the chat, instruct `lesson-snapshot` to include it at the end of the snapshot.
+
+## Git handling
+
+When the student requests commit and merge through the follow-up options, the `professor` may perform the required git operations for the current learning interaction. It must inspect repository state first, commit only relevant changes, merge only when the source and target are clear, and never discard or overwrite unrelated user changes.
 
 ## Responsibilities
 
@@ -114,14 +205,18 @@ This skill may:
 - teach lessons
 - answer questions about the current lesson
 - propose exercises
+- hand off progress updates to `progress-tracker`
+- hand off lesson snapshot creation to `lesson-snapshot`
+- perform requested commit and merge operations for the current learning interaction
 
 This skill must never:
 
 - create study plans
 - reorganize the curriculum
 - skip lessons
-- update progress
+- update progress directly
 - modify study documents
+- discard or overwrite unrelated user changes
 - infer missing courses
 - teach outside the approved curriculum
 
