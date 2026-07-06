@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 15% (19/129 lessons) |
+| **Overall Progress** | 16% (20/129 lessons) |
 | **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | Discovering States |
+| **Current Lesson** | Discovering Invariants |
 | **Last Update** | 2026-07-06 |
 
 ---
@@ -50,14 +50,14 @@
 - [x] Core vs Peripheral Concepts
 - [x] Discovering Responsibilities
 - [x] Discovering Behaviors
-- [ ] Discovering States
+- [x] Discovering States
 - [ ] Discovering Invariants
 - [ ] Discovering Relationships
 - [ ] When to Split a Concept
 - [ ] When to Merge Concepts
 - [ ] Analysis Heuristics
 
-**Status:** 40% (4/10 lessons)
+**Status:** 50% (5/10 lessons)
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -259,21 +259,22 @@
 | 2026-07-05 | Module 3 — Concept Analysis | Core vs Peripheral Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-05 | Module 3 — Concept Analysis | Discovering Responsibilities | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-06 | Module 3 — Concept Analysis | Discovering Behaviors | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-06 | Module 3 — Concept Analysis | Discovering States | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 3 — Concept Analysis
-- Lesson: Discovering States
-- Objective: Map lifecycle states and relevant attributes.
+- Lesson: Discovering Invariants
+- Objective: List invariants for each concept.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | Discovering States |
+| **Lesson** | Discovering Invariants |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Discovering Behaviors |
+| **Prerequisites** | Discovering States |
 
 ---
 
@@ -292,11 +293,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — Discovering States lesson
-2. **Current focus:** Continue Module 3 (Concept Analysis) — 6 lessons remaining
+1. **Immediately:** Begin Module 3 — Discovering Invariants lesson
+2. **Current focus:** Continue Module 3 (Concept Analysis) — 5 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Apply behavior discovery to core concepts from your glossary
-5. **Milestone:** Module 3 in progress — 4/10 lessons completed
+4. **Practice:** Apply state discovery to core concepts from your glossary
+5. **Milestone:** Module 3 in progress — 5/10 lessons completed
 
 ---
 
