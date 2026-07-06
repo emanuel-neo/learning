@@ -1,69 +1,69 @@
-# Study Plan: [Subject Name]
+# Plano de Estudo: [Nome do assunto]
 
-**Created:** [Date]  
-**Student Level:** [Beginner/Basic/Intermediate/Advanced]  
-**Final Goal:** [Professional work / Hobby / University / Interview / Certification / Build a project]
-
----
-
-## Overview
-
-One-paragraph summary of what will be learned and why.
+**Criado em:** [Data]  
+**Nível do estudante:** [Iniciante/Básico/Intermediário/Avançado]  
+**Meta final:** [Trabalho profissional / Hobby / Universidade / Entrevista / Certificação / Construir um projeto]
 
 ---
 
-## Prerequisites
+## Visão Geral
 
-- Any required background knowledge
-- Tools or software needed
-- Recommended resources
+Resumo em um parágrafo sobre o que será aprendido e por que.
 
 ---
 
-## Topic Structure
+## Pré-requisitos
 
-### Topic 1: [Name]
-
-**Explanation:** [Short description of this topic]
-
-**Importance:** [High/Medium/Low]
-
-**Lessons:**
-1. [Lesson Title] — [Learning objective]
-2. [Lesson Title] — [Learning objective]
-3. [Lesson Title] — [Learning objective]
-
-### Topic 2: [Name]
-
-**Explanation:** [Short description of this topic]
-
-**Importance:** [High/Medium/Low]
-
-**Lessons:**
-1. [Lesson Title] — [Learning objective]
-2. [Lesson Title] — [Learning objective]
+- Conhecimentos prévios necessários
+- Ferramentas ou software necessários
+- Recursos recomendados
 
 ---
 
-## Learning Path
+## Estrutura dos Tópicos
 
-| Phase | Topics | Lesson Count | Estimated Duration |
-|-------|--------|-------------|-------------------|
-| Phase 1 | [Topics] | N | [Estimated time] |
-| Phase 2 | [Topics] | N | [Estimated time] |
+### Tópico 1: [Nome]
+
+**Explicação:** [Descrição curta deste tópico]
+
+**Importância:** [Alta/Média/Baixa]
+
+**Aulas:**
+1. [Título da aula] — [Objetivo de aprendizagem]
+2. [Título da aula] — [Objetivo de aprendizagem]
+3. [Título da aula] — [Objetivo de aprendizagem]
+
+### Tópico 2: [Nome]
+
+**Explicação:** [Descrição curta deste tópico]
+
+**Importância:** [Alta/Média/Baixa]
+
+**Aulas:**
+1. [Título da aula] — [Objetivo de aprendizagem]
+2. [Título da aula] — [Objetivo de aprendizagem]
 
 ---
 
-## Student Preferences
+## Caminho de Aprendizado
 
-- [Preference 1]
-- [Preference 2]
-- [Preference 3]
+| Fase | Tópicos | Quantidade de aulas | Duração estimada |
+|------|---------|---------------------|------------------|
+| Fase 1 | [Tópicos] | N | [Tempo estimado] |
+| Fase 2 | [Tópicos] | N | [Tempo estimado] |
 
 ---
 
-## Notes
+## Preferências do Estudante
 
-- Any special considerations
-- Alternative paths (if applicable)
-- Scope boundaries (what is NOT included)
+- [Preferência 1]
+- [Preferência 2]
+- [Preferência 3]
+
+---
+
+## Observações
+
+- Qualquer consideração especial
+- Caminhos alternativos (se aplicável)
+- Limites de escopo (o que não será incluído)

@@ -14,6 +14,10 @@ metadata:
 
 Teach exactly one lesson at a time using an approved study plan. This skill reads course documents, identifies the next lesson from progress, and delivers a single structured lesson. It does not create or modify study plans, progress, or course documentation.
 
+## Communication and language
+
+This skill must follow the guidance from the repository-communication skill. All content presented in chat must be written in Brazilian Portuguese (pt-BR), including titles, explanations, questions, summaries, and feedback. Do not present English titles or headings in chat responses when the user-facing content is being explained. When the source material uses English terms, translate them into Portuguese for the conversation.
+
 ## Required documents
 
 Before teaching, confirm the course has both:

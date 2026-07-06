@@ -11,6 +11,10 @@ metadata:
 
 Automatically extracts lesson content (excluding user responses) and saves as a structured markdown snapshot in the appropriate course directory.
 
+## Communication and language
+
+This skill must follow the guidance from the repository-communication skill. All content presented in chat must be written in Brazilian Portuguese (pt-BR), including confirmations, summaries, questions, and error messages. Avoid presenting English titles or headings in chat responses when the content is meant for the user. When creating repository artifacts, follow the repository convention for artifact language while keeping the conversational experience in Portuguese.
+
 ## Instructions
 
 ### Step 1: Detect Course Context

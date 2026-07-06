@@ -1,86 +1,86 @@
-# Study Progress: [Subject Name]
+# Progresso do Estudo: [Nome do assunto]
 
-**Plan Created:** [Date]  
-**Student:** [Name]  
-**Started:** [Date]
-
----
-
-## Current Status
-
-| Metric | Value |
-|--------|-------|
-| **Overall Progress** | 0% |
-| **Current Topic** | [Topic Name] |
-| **Current Lesson** | [Lesson Title] |
-| **Last Update** | [Date] |
+**Plano criado em:** [Data]  
+**Estudante:** [Nome]  
+**Iniciado em:** [Data]
 
 ---
 
-## Completed Topics
+## Status Atual
 
-### Topic 1: [Name]
-
-- [ ] Lesson 1 — [Title]
-- [ ] Lesson 2 — [Title]
-- [ ] Lesson 3 — [Title]
-
-**Status:** 0% (0/3 lessons)
-
-### Topic 2: [Name]
-
-- [ ] Lesson 1 — [Title]
-- [ ] Lesson 2 — [Title]
-
-**Status:** 0% (0/2 lessons)
+| Métrica | Valor |
+|---------|-------|
+| **Progresso geral** | 0% |
+| **Tópico atual** | [Nome do tópico] |
+| **Aula atual** | [Título da aula] |
+| **Última atualização** | [Data] |
 
 ---
 
-## Progress Timeline
+## Tópicos Concluídos
 
-| Date | Topic | Lesson | Status | Notes |
-|------|-------|--------|--------|-------|
-| 2026-07-02 | — | — | ✅ Plan Approved | Plan approved, ready to start |
+### Tópico 1: [Nome]
+
+- [ ] Aula 1 — [Título]
+- [ ] Aula 2 — [Título]
+- [ ] Aula 3 — [Título]
+
+**Status:** 0% (0/3 aulas)
+
+### Tópico 2: [Nome]
+
+- [ ] Aula 1 — [Título]
+- [ ] Aula 2 — [Título]
+
+**Status:** 0% (0/2 aulas)
+
+---
+
+## Linha do Tempo de Progresso
+
+| Data | Tópico | Aula | Status | Notas |
+|------|--------|------|--------|-------|
+| 2026-07-02 | — | — | ✅ Plano aprovado | Plano aprovado e pronto para começar |
 | | | | | |
 
 ---
 
-## Next Lesson
+## Próxima Aula
 
-| Property | Value |
-|----------|-------|
-| **Topic** | [Topic Name] |
-| **Lesson** | [Lesson Title] |
-| **Estimated Duration** | [XX minutes] |
-| **Prerequisites** | [Previous lessons or concepts] |
-
----
-
-## Student Notes
-
-### Understanding
-- What went well
-- What was challenging
-- Questions or doubts
-
-### Practical Experience
-- Code written or exercises completed
-- Projects or real-world application
-- Stuck points
+| Propriedade | Valor |
+|-------------|-------|
+| **Tópico** | [Nome do tópico] |
+| **Aula** | [Título da aula] |
+| **Duração estimada** | [XX minutos] |
+| **Pré-requisitos** | [Aulas ou conceitos anteriores] |
 
 ---
 
-## Recommended Next Steps
+## Notas do Estudante
 
-1. [After current lesson]
-2. [Alternative paths if needed]
+### Compreensão
+- O que foi bem
+- O que foi desafiador
+- Perguntas ou dúvidas
+
+### Experiência Prática
+- Código escrito ou exercícios concluídos
+- Projetos ou aplicação no mundo real
+- Pontos em que ficou travado
 
 ---
 
-## Future Enhancements
+## Próximos Passos Recomendados
 
-Topics or skills to explore after completing this plan:
+1. [Após a aula atual]
+2. [Caminhos alternativos, se necessário]
 
-- [Topic A]
-- [Topic B]
-- [Topic C]
+---
+
+## Melhorias Futuras
+
+Tópicos ou habilidades para explorar após concluir este plano:
+
+- [Tópico A]
+- [Tópico B]
+- [Tópico C]
