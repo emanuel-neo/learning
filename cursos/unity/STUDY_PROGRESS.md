@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 3% (2/71 lições) |
+| **Progresso Geral** | 4% (3/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.3 — Funções e métodos |
-| **Última Atualização** | 2026-07-05 |
+| **Lição Atual** | 1.4 — OOP: Classes e herança |
+| **Última Atualização** | 2026-07-06 |
 
 ---
 
@@ -23,14 +23,14 @@
 ### Tópico 1: Fundamentos de C# para Programadores
 - [x] Lição 1.1 — Sintaxe C# essencial
 - [x] Lição 1.2 — Controle de fluxo
-- [ ] Lição 1.3 — Funções e métodos
+- [x] Lição 1.3 — Funções e métodos
 - [ ] Lição 1.4 — OOP: Classes e herança
 - [ ] Lição 1.5 — Interfaces e polimorfismo
 - [ ] Lição 1.6 — Collections
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 25% (2/8 lições)
+**Status:** 38% (3/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -140,6 +140,7 @@
 | 2026-07-02 | — | — | ✅ Aprovado | Plano de estudos criado e validado |
 | 2026-07-05 | Tópico 1: Fundamentos de C# | 1.1 — Sintaxe C# essencial | ✅ Completed | Lesson snapshot saved |
 | 2026-07-05 | Tópico 1: Fundamentos de C# | 1.2 — Controle de fluxo | ✅ Completed | Lesson snapshot saved |
+| 2026-07-06 | Tópico 1: Fundamentos de C# | 1.3 — Funções e métodos | ✅ Completed | Lesson snapshot saved with ref/out supplement |
 
 ---
 
@@ -148,10 +149,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.3 — Funções e métodos |
+| **Lição** | 1.4 — OOP: Classes e herança |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.2 — Controle de fluxo |
-| **Objetivo** | Organizar código com funções e entender escopo |
+| **Pré-requisitos** | Lição 1.3 — Funções e métodos |
+| **Objetivo** | Criar hierarquias de classes para componentes |
 
 ---
 
@@ -160,9 +161,10 @@
 ### Compreensão
 - Lição 1.1 concluída — tipos primitivos, variáveis e operadores em C#
 - Lição 1.2 concluída — if/loops/switch e controle de fluxo em C#
+- Lição 1.3 concluída — métodos, escopo, ref/out e overloading
 
 ### Experiência Prática
-- Exercício de análise da mão do jogador (pendente de envio pelo estudante)
+- Exercício de refatoração em métodos reutilizáveis (pendente de envio pelo estudante)
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -171,7 +173,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.3 (Funções e métodos)
+1. **Imediatamente:** Começar Lição 1.4 (OOP: Classes e herança)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
@@ -203,4 +205,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-05
+**Última atualização:** 2026-07-06
