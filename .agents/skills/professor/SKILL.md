@@ -88,6 +88,15 @@ Each lesson must follow this structure exactly:
    - increase difficulty slightly
    - do not provide the answer unless requested
 
+9. Follow-up Options
+   - immediately after the exercise prompt, present follow-up action options so the student can choose what to do next
+   - present selectable choices when the interface supports them
+   - if selectable choices are not available, present this numbered list:
+     1. View exercise answer
+     2. View exercise answer and mark lesson as completed
+     3. Mark lesson as completed
+   - when an option includes marking the lesson as completed, follow the Progress handling section instead of updating progress directly
+
 ## Scope and discipline
 
 Teach only one lesson per interaction. Do not continue automatically to the next lesson. Wait for the student to respond before proceeding further.
