@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 6% (4/71 lições) |
+| **Progresso Geral** | 7% (5/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.5 — Interfaces e polimorfismo |
+| **Lição Atual** | 1.6 — Collections |
 | **Última Atualização** | 2026-07-06 |
 
 ---
@@ -25,12 +25,12 @@
 - [x] Lição 1.2 — Controle de fluxo
 - [x] Lição 1.3 — Funções e métodos
 - [x] Lição 1.4 — OOP: Classes e herança
-- [ ] Lição 1.5 — Interfaces e polimorfismo
+- [x] Lição 1.5 — Interfaces e polimorfismo
 - [ ] Lição 1.6 — Collections
 - [ ] Lição 1.7 — Tratamento de exceções
 - [ ] Lição 1.8 — Async/Await em C#
 
-**Status:** 50% (4/8 lições)
+**Status:** 63% (5/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -142,6 +142,7 @@
 | 2026-07-05 | Tópico 1: Fundamentos de C# | 1.2 — Controle de fluxo | ✅ Completed | Lesson snapshot saved |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.3 — Funções e métodos | ✅ Completed | Lesson snapshot saved with ref/out supplement |
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.4 — OOP: Classes e herança | ✅ Completed | Lesson snapshot saved |
+| 2026-07-06 | Tópico 1: Fundamentos de C# | 1.5 — Interfaces e polimorfismo | ✅ Completed | Lesson snapshot saved |
 
 ---
 
@@ -150,10 +151,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.5 — Interfaces e polimorfismo |
+| **Lição** | 1.6 — Collections |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.4 — OOP: Classes e herança |
-| **Objetivo** | Implementar abstrações reutilizáveis |
+| **Pré-requisitos** | Lição 1.5 — Interfaces e polimorfismo |
+| **Objetivo** | Gerenciar dados (crucial para deck) |
 
 ---
 
@@ -164,6 +165,7 @@
 - Lição 1.2 concluída — if/loops/switch e controle de fluxo em C#
 - Lição 1.3 concluída — métodos, escopo, ref/out e overloading
 - Lição 1.4 concluída — classes, herança, virtual/override e encapsulamento
+- Lição 1.5 concluída — interfaces, polimorfismo, múltiplas interfaces e casting seguro
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -175,7 +177,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.5 (Interfaces e polimorfismo)
+1. **Imediatamente:** Começar Lição 1.6 (Collections)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
