@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 19% (24/129 lessons) |
-| **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | Analysis Heuristics |
+| **Overall Progress** | 19% (25/129 lessons) |
+| **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
+| **Current Lesson** | OOA Principles |
 | **Last Update** | 2026-07-07 |
 
 ---
@@ -55,9 +55,9 @@
 - [x] Discovering Relationships
 - [x] When to Split a Concept
 - [x] When to Merge Concepts
-- [ ] Analysis Heuristics
+- [x] Analysis Heuristics
 
-**Status:** 90% (9/10 lessons)
+**Status:** 100% (10/10 lessons) ✅ Module completed
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -264,21 +264,22 @@
 | 2026-07-07 | Module 3 — Concept Analysis | Discovering Relationships | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | When to Split a Concept | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | When to Merge Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-07 | Module 3 — Concept Analysis | Analysis Heuristics | ✅ Completed | Completed during the current study session |
 
 ---
 
 ## Next Lesson
 
-- Topic: Module 3 — Concept Analysis
-- Lesson: Analysis Heuristics
-- Objective: Apply heuristics to speed concept decisions.
+- Topic: Module 4 — Object-Oriented Analysis (OOA)
+- Lesson: OOA Principles
+- Objective: Map domain concepts to object-oriented structures.
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | Analysis Heuristics |
+| **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
+| **Lesson** | OOA Principles |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | When to Merge Concepts |
+| **Prerequisites** | Analysis Heuristics |
 
 ---
 
@@ -297,11 +298,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — Analysis Heuristics lesson
-2. **Current focus:** Continue Module 3 (Concept Analysis) — 1 lesson remaining
+1. **Immediately:** Begin Module 4 — OOA Principles lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 12 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
-5. **Milestone:** Module 3 in progress — 9/10 lessons completed
+5. **Milestone:** Module 3 completed — 10/10 lessons ✅
 
 ---
 
