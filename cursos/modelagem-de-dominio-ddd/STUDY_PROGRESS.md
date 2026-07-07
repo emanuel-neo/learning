@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 18% (23/129 lessons) |
+| **Overall Progress** | 19% (24/129 lessons) |
 | **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | When to Merge Concepts |
+| **Current Lesson** | Analysis Heuristics |
 | **Last Update** | 2026-07-07 |
 
 ---
@@ -54,10 +54,10 @@
 - [x] Discovering Invariants
 - [x] Discovering Relationships
 - [x] When to Split a Concept
-- [ ] When to Merge Concepts
+- [x] When to Merge Concepts
 - [ ] Analysis Heuristics
 
-**Status:** 80% (8/10 lessons)
+**Status:** 90% (9/10 lessons)
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -263,21 +263,22 @@
 | 2026-07-06 | Module 3 — Concept Analysis | Discovering Invariants | ✅ Completed | Completed during the current study session |
 | 2026-07-07 | Module 3 — Concept Analysis | Discovering Relationships | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | When to Split a Concept | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-07 | Module 3 — Concept Analysis | When to Merge Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 3 — Concept Analysis
-- Lesson: When to Merge Concepts
-- Objective: Identify opportunities to merge safely.
+- Lesson: Analysis Heuristics
+- Objective: Apply heuristics to speed concept decisions.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | When to Merge Concepts |
+| **Lesson** | Analysis Heuristics |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | When to Split a Concept |
+| **Prerequisites** | When to Merge Concepts |
 
 ---
 
@@ -296,11 +297,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — When to Merge Concepts lesson
-2. **Current focus:** Continue Module 3 (Concept Analysis) — 2 lessons remaining
+1. **Immediately:** Begin Module 3 — Analysis Heuristics lesson
+2. **Current focus:** Continue Module 3 (Concept Analysis) — 1 lesson remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
-5. **Milestone:** Module 3 in progress — 8/10 lessons completed
+5. **Milestone:** Module 3 in progress — 9/10 lessons completed
 
 ---
 
