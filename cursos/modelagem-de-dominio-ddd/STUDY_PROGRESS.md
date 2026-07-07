@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 16% (21/129 lessons) |
+| **Overall Progress** | 17% (22/129 lessons) |
 | **Current Topic** | Module 3 — Concept Analysis |
-| **Current Lesson** | Discovering Relationships |
-| **Last Update** | 2026-07-06 |
+| **Current Lesson** | When to Split a Concept |
+| **Last Update** | 2026-07-07 |
 
 ---
 
@@ -52,12 +52,12 @@
 - [x] Discovering Behaviors
 - [x] Discovering States
 - [x] Discovering Invariants
-- [ ] Discovering Relationships
+- [x] Discovering Relationships
 - [ ] When to Split a Concept
 - [ ] When to Merge Concepts
 - [ ] Analysis Heuristics
 
-**Status:** 60% (6/10 lessons)
+**Status:** 70% (7/10 lessons)
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
@@ -261,21 +261,22 @@
 | 2026-07-06 | Module 3 — Concept Analysis | Discovering Behaviors | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-06 | Module 3 — Concept Analysis | Discovering States | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-06 | Module 3 — Concept Analysis | Discovering Invariants | ✅ Completed | Completed during the current study session |
+| 2026-07-07 | Module 3 — Concept Analysis | Discovering Relationships | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 3 — Concept Analysis
-- Lesson: Discovering Relationships
-- Objective: Model associations and dependencies.
+- Lesson: When to Split a Concept
+- Objective: Decide when to decompose concepts.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 3 — Concept Analysis |
-| **Lesson** | Discovering Relationships |
+| **Lesson** | When to Split a Concept |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Discovering Invariants |
+| **Prerequisites** | Discovering Relationships |
 
 ---
 
@@ -294,11 +295,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 3 — Discovering Relationships lesson
-2. **Current focus:** Continue Module 3 (Concept Analysis) — 4 lessons remaining
+1. **Immediately:** Begin Module 3 — When to Split a Concept lesson
+2. **Current focus:** Continue Module 3 (Concept Analysis) — 3 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Apply invariant discovery to core concepts from your glossary
-5. **Milestone:** Module 3 in progress — 6/10 lessons completed
+4. **Practice:** Map relationships between core concepts from your glossary
+5. **Milestone:** Module 3 in progress — 7/10 lessons completed
 
 ---
 
@@ -327,7 +328,7 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-06
+**Last Update:** 2026-07-07
 
 </parameter>
 </write_to_file>
