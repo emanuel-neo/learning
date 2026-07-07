@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 19% (25/129 lessons) |
+| **Overall Progress** | 20% (26/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | OOA Principles |
+| **Current Lesson** | CRC Cards |
 | **Last Update** | 2026-07-07 |
 
 ---
@@ -61,7 +61,7 @@
 
 ### Module 4 — Object-Oriented Analysis (OOA)
 
-- [ ] OOA Principles
+- [x] OOA Principles
 - [ ] CRC Cards
 - [ ] Responsibility-Driven Design
 - [ ] Information Expert
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 0% (0/12 lessons)
+**Status:** 8% (1/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -265,21 +265,22 @@
 | 2026-07-07 | Module 3 — Concept Analysis | When to Split a Concept | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | When to Merge Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | Analysis Heuristics | ✅ Completed | Completed during the current study session |
+| 2026-07-07 | Module 4 — Object-Oriented Analysis (OOA) | OOA Principles | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: OOA Principles
-- Objective: Map domain concepts to object-oriented structures.
+- Lesson: CRC Cards
+- Objective: Create CRC cards for key domain concepts.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | OOA Principles |
+| **Lesson** | CRC Cards |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Analysis Heuristics |
+| **Prerequisites** | OOA Principles |
 
 ---
 
@@ -298,8 +299,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — OOA Principles lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 12 lessons remaining
+1. **Immediately:** Begin Module 4 — CRC Cards lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 11 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅
