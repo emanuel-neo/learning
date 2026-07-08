@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 21% (27/129 lessons) |
+| **Overall Progress** | 22% (28/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Responsibility-Driven Design |
+| **Current Lesson** | Information Expert |
 | **Last Update** | 2026-07-08 |
 
 ---
@@ -63,7 +63,7 @@
 
 - [x] OOA Principles
 - [x] CRC Cards
-- [ ] Responsibility-Driven Design
+- [x] Responsibility-Driven Design
 - [ ] Information Expert
 - [ ] Low Coupling
 - [ ] High Cohesion
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 17% (2/12 lessons)
+**Status:** 25% (3/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -267,21 +267,22 @@
 | 2026-07-07 | Module 3 — Concept Analysis | Analysis Heuristics | ✅ Completed | Completed during the current study session |
 | 2026-07-07 | Module 4 — Object-Oriented Analysis (OOA) | OOA Principles | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | CRC Cards | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Responsibility-Driven Design | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Responsibility-Driven Design
-- Objective: Design classes around responsibilities.
+- Lesson: Information Expert
+- Objective: Apply the Information Expert heuristic.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Responsibility-Driven Design |
+| **Lesson** | Information Expert |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | CRC Cards |
+| **Prerequisites** | Responsibility-Driven Design |
 
 ---
 
@@ -300,8 +301,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Responsibility-Driven Design lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 10 lessons remaining
+1. **Immediately:** Begin Module 4 — Information Expert lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 9 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅
