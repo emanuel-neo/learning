@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 20% (26/129 lessons) |
+| **Overall Progress** | 21% (27/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | CRC Cards |
-| **Last Update** | 2026-07-07 |
+| **Current Lesson** | Responsibility-Driven Design |
+| **Last Update** | 2026-07-08 |
 
 ---
 
@@ -62,7 +62,7 @@
 ### Module 4 — Object-Oriented Analysis (OOA)
 
 - [x] OOA Principles
-- [ ] CRC Cards
+- [x] CRC Cards
 - [ ] Responsibility-Driven Design
 - [ ] Information Expert
 - [ ] Low Coupling
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 8% (1/12 lessons)
+**Status:** 17% (2/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -266,21 +266,22 @@
 | 2026-07-07 | Module 3 — Concept Analysis | When to Merge Concepts | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-07 | Module 3 — Concept Analysis | Analysis Heuristics | ✅ Completed | Completed during the current study session |
 | 2026-07-07 | Module 4 — Object-Oriented Analysis (OOA) | OOA Principles | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | CRC Cards | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: CRC Cards
-- Objective: Create CRC cards for key domain concepts.
+- Lesson: Responsibility-Driven Design
+- Objective: Design classes around responsibilities.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | CRC Cards |
+| **Lesson** | Responsibility-Driven Design |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | OOA Principles |
+| **Prerequisites** | CRC Cards |
 
 ---
 
@@ -299,8 +300,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — CRC Cards lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 11 lessons remaining
+1. **Immediately:** Begin Module 4 — Responsibility-Driven Design lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 10 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅
@@ -332,7 +333,7 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-07
+**Last Update:** 2026-07-08
 
 </parameter>
 </write_to_file>
