@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 24% (31/129 lessons) |
+| **Overall Progress** | 25% (32/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Creator Pattern |
+| **Current Lesson** | Controller Pattern |
 | **Last Update** | 2026-07-08 |
 
 ---
@@ -67,14 +67,14 @@
 - [x] Information Expert
 - [x] Low Coupling
 - [x] High Cohesion
-- [ ] Creator Pattern
+- [x] Creator Pattern
 - [ ] Controller Pattern
 - [ ] Polymorphism
 - [ ] Pure Fabrication
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 50% (6/12 lessons)
+**Status:** 58% (7/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -271,21 +271,22 @@
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Information Expert | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Low Coupling | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | High Cohesion | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Creator Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Creator Pattern
-- Objective: Apply Creator to factory decisions.
+- Lesson: Controller Pattern
+- Objective: Model controllers for application workflows.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Creator Pattern |
+| **Lesson** | Controller Pattern |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | High Cohesion |
+| **Prerequisites** | Creator Pattern |
 
 ---
 
@@ -304,8 +305,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — High Cohesion lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 7 lessons remaining
+1. **Immediately:** Begin Module 4 — Controller Pattern lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 5 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅
