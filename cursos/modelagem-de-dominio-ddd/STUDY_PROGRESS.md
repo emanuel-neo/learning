@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 23% (30/129 lessons) |
+| **Overall Progress** | 24% (31/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | High Cohesion |
+| **Current Lesson** | Creator Pattern |
 | **Last Update** | 2026-07-08 |
 
 ---
@@ -66,7 +66,7 @@
 - [x] Responsibility-Driven Design
 - [x] Information Expert
 - [x] Low Coupling
-- [ ] High Cohesion
+- [x] High Cohesion
 - [ ] Creator Pattern
 - [ ] Controller Pattern
 - [ ] Polymorphism
@@ -74,7 +74,7 @@
 - [ ] Indirection
 - [ ] Protected Variations
 
-**Status:** 42% (5/12 lessons)
+**Status:** 50% (6/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -270,21 +270,22 @@
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Responsibility-Driven Design | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Information Expert | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | Low Coupling | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-08 | Module 4 — Object-Oriented Analysis (OOA) | High Cohesion | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: High Cohesion
-- Objective: Increase cohesion in modeled classes.
+- Lesson: Creator Pattern
+- Objective: Apply Creator to factory decisions.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | High Cohesion |
+| **Lesson** | Creator Pattern |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Low Coupling |
+| **Prerequisites** | High Cohesion |
 
 ---
 
