@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 27% (35/129 lessons) |
+| **Overall Progress** | 28% (36/129 lessons) |
 | **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Indirection |
+| **Current Lesson** | Protected Variations |
 | **Last Update** | 2026-07-09 |
 
 ---
@@ -71,10 +71,10 @@
 - [x] Controller Pattern
 - [x] Polymorphism
 - [x] Pure Fabrication
-- [ ] Indirection
+- [x] Indirection
 - [ ] Protected Variations
 
-**Status:** 83% (10/12 lessons)
+**Status:** 92% (11/12 lessons)
 
 ### Module 5 — Discovering Domain Objects
 
@@ -275,21 +275,22 @@
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Controller Pattern | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Polymorphism | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Pure Fabrication | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
+| 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Indirection | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Indirection
-- Objective: Apply indirection to reduce direct dependencies.
+- Lesson: Protected Variations
+- Objective: Design for change using protected variations.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Indirection |
+| **Lesson** | Protected Variations |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Pure Fabrication |
+| **Prerequisites** | Indirection |
 
 ---
 
@@ -308,8 +309,8 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Indirection lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 2 lessons remaining
+1. **Immediately:** Begin Module 4 — Protected Variations lesson
+2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 1 lesson remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Map relationships between core concepts from your glossary
 5. **Milestone:** Module 3 completed — 10/10 lessons ✅
