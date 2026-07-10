@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 28% (36/129 lessons) |
-| **Current Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Current Lesson** | Protected Variations |
-| **Last Update** | 2026-07-09 |
+| **Overall Progress** | 29% (37/129 lessons) |
+| **Current Topic** | Module 5 — Discovering Domain Objects |
+| **Current Lesson** | Entities |
+| **Last Update** | 2026-07-10 |
 
 ---
 
@@ -72,9 +72,9 @@
 - [x] Polymorphism
 - [x] Pure Fabrication
 - [x] Indirection
-- [ ] Protected Variations
+- [x] Protected Variations
 
-**Status:** 92% (11/12 lessons)
+**Status:** 100% (12/12 lessons) ✅ Module completed
 
 ### Module 5 — Discovering Domain Objects
 
@@ -276,21 +276,22 @@
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Polymorphism | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Pure Fabrication | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Indirection | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-10 | Module 4 — Object-Oriented Analysis (OOA) | Protected Variations | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
-- Topic: Module 4 — Object-Oriented Analysis (OOA)
-- Lesson: Protected Variations
-- Objective: Design for change using protected variations.
+- Topic: Module 5 — Discovering Domain Objects
+- Lesson: Entities
+- Objective: Recognize and model entities.
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Module 4 — Object-Oriented Analysis (OOA) |
-| **Lesson** | Protected Variations |
+| **Topic** | Module 5 — Discovering Domain Objects |
+| **Lesson** | Entities |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Indirection |
+| **Prerequisites** | Protected Variations |
 
 ---
 
@@ -309,11 +310,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 4 — Protected Variations lesson
-2. **Current focus:** Continue Module 4 (Object-Oriented Analysis) — 1 lesson remaining
+1. **Immediately:** Begin Module 5 — Entities lesson
+2. **Current focus:** Start Module 5 (Discovering Domain Objects) — 12 lessons ahead
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Map relationships between core concepts from your glossary
-5. **Milestone:** Module 3 completed — 10/10 lessons ✅
+4. **Practice:** Identify entities with identity and lifecycle in a domain you know
+5. **Milestone:** Module 4 completed — 12/12 lessons ✅
 
 ---
 
@@ -342,7 +343,7 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-09
+**Last Update:** 2026-07-10
 
 </parameter>
 </write_to_file>
