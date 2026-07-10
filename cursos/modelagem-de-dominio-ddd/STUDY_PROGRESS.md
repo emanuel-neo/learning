@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 29% (37/129 lessons) |
+| **Overall Progress** | 29% (38/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Entities |
+| **Current Lesson** | Value Objects |
 | **Last Update** | 2026-07-10 |
 
 ---
@@ -78,7 +78,7 @@
 
 ### Module 5 — Discovering Domain Objects
 
-- [ ] Entities
+- [x] Entities
 - [ ] Value Objects
 - [ ] Aggregates
 - [ ] Aggregate Root
@@ -91,7 +91,7 @@
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 0% (0/12 lessons)
+**Status:** 8% (1/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -277,21 +277,22 @@
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Pure Fabrication | ✅ Completed | Lesson snapshot saved with exercise answer and clarification |
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Indirection | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-10 | Module 4 — Object-Oriented Analysis (OOA) | Protected Variations | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-10 | Module 5 — Discovering Domain Objects | Entities | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Entities
-- Objective: Recognize and model entities.
+- Lesson: Value Objects
+- Objective: Model value objects correctly.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Entities |
+| **Lesson** | Value Objects |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Protected Variations |
+| **Prerequisites** | Entities |
 
 ---
 
@@ -310,11 +311,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Entities lesson
-2. **Current focus:** Start Module 5 (Discovering Domain Objects) — 12 lessons ahead
+1. **Immediately:** Begin Module 5 — Value Objects lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 11 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Identify entities with identity and lifecycle in a domain you know
-5. **Milestone:** Module 4 completed — 12/12 lessons ✅
+4. **Practice:** Compare entities and value objects in a domain you know — which concepts have identity?
+5. **Milestone:** Module 5 started — 1/12 lessons completed
 
 ---
 
