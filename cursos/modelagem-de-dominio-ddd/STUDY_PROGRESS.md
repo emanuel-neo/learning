@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 32% (41/129 lessons) |
+| **Overall Progress** | 33% (42/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Domain Services |
+| **Current Lesson** | Policies |
 | **Last Update** | 2026-07-11 |
 
 ---
@@ -82,7 +82,7 @@
 - [x] Value Objects
 - [x] Aggregates
 - [x] Aggregate Root
-- [ ] Domain Services
+- [x] Domain Services
 - [ ] Policies
 - [ ] Specifications
 - [ ] Factories
@@ -91,7 +91,7 @@
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 33% (4/12 lessons)
+**Status:** 42% (5/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -281,21 +281,22 @@
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Value Objects | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Aggregates | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Aggregate Root | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications |
+| 2026-07-11 | Module 5 — Discovering Domain Objects | Domain Services | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on single-aggregate mutations |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Domain Services
-- Objective: Identify and design domain services.
+- Lesson: Policies
+- Objective: Capture policy-driven decisions.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Domain Services |
+| **Lesson** | Policies |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Aggregate Root |
+| **Prerequisites** | Domain Services |
 
 ---
 
@@ -314,11 +315,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Domain Services lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 8 lessons remaining
+1. **Immediately:** Begin Module 5 — Policies lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 7 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Identify aggregate boundaries in a domain you know — what must change together?
-5. **Milestone:** Module 5 in progress — 4/12 lessons completed
+5. **Milestone:** Module 5 in progress — 5/12 lessons completed
 
 ---
 
