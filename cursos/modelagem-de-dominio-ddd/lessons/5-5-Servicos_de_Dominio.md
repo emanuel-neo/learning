@@ -433,3 +433,171 @@ O serviço **não altera** `Sala` diretamente — apenas consulta. A mutação p
 **Exemplo:** `pedido.aplicarFrete(catalogoFrete)` — a raiz muta o pedido; o catálogo entra como dependência (porta). O serviço de domínio só faria sentido se "calcular frete" fosse capacidade compartilhada entre vários agregados sem dono claro.
 
 **Regra prática:** mutação em um agregado → raiz; catálogo externo → porta/infra; algoritmo compartilhado sem dono → Policy/Specification/Domain Service auxiliar.
+
+---
+
+## 11. Conteúdo extra — evolução de método para Domain Service, catálogo e factory
+
+**Pergunta:** um método no domínio ou agregado pode evoluir para um serviço de domínio só pelo fato de ter que acessar um catálogo de dados e gerar algum algoritmo com factory? O que faz aquele serviço ser exclusivo de um domínio e não atender a vários?
+
+### Resposta curta
+
+**Não.** Um método no agregado **não evolui** para Serviço de Domínio **só** porque passou a:
+- consultar um catálogo
+- usar uma factory
+- selecionar um algoritmo
+
+Catálogo + factory são **mecanismos**. O critério de evolução continua sendo: **quem é o dono natural da operação** e **quantos agregados/contextos ela coordena**.
+
+### O que NÃO justifica virar Domain Service
+
+```
+pedido.confirmar(catalogoPrecificacao)
+  → catalogo.selecionarAlgoritmo(criterios)   // catálogo
+  → algoritmo = fabrica.criar(tipo)           // factory
+  → pedido.aplicarPreco(algoritmo.calcular()) // mutação no Pedido
+```
+
+Isso continua sendo **do Pedido**, mesmo com catálogo e factory. A raiz pode receber essas dependências como **portas** (interfaces no domínio):
+
+| Peça | Papel |
+|---|---|
+| **Catálogo** | Fornece dados/regras de referência |
+| **Factory** | Instancia a estratégia/algoritmo correto |
+| **Raiz** | Orquestra e **muta** o agregado |
+
+Se a complexidade crescer, a evolução natural **não** é Domain Service — é extrair uma **Policy**, **Specification** ou **Strategy** dentro do mesmo agregado/contexto:
+
+```
+pedido.confirmar(politicaPrecificacao)
+  → politicaPrecificacao.aplicar(pedido)  // regra extraída, mas ainda "do pedido"
+```
+
+### Quando o método realmente evolui para Domain Service
+
+A extração faz sentido quando muda o **tipo de responsabilidade**, não a **quantidade de dependências**:
+
+| Sinal | Significado |
+|---|---|
+| **Múltiplos agregados** precisam ser coordenados | Nenhuma raiz pode ser dona |
+| **Nenhuma entidade** é dona natural da operação | É um verbo do domínio, não de um objeto |
+| **Mesma capacidade** usada por vários agregados **no mesmo contexto** | Extrair para serviço compartilhado *dentro* do contexto |
+| Especialistas falam da operação **independentemente** de um objeto | Ex.: "transferir", "matricular", "alocar estoque" |
+
+```
+// Evolução legítima:
+TransferenciaService.transferir(contaA, contaB, valor)
+  → dois agregados, nenhum é dono da operação completa
+```
+
+### O que torna um serviço "exclusivo de um domínio"?
+
+Um Domain Service é exclusivo de um domínio quando pertence a **um Bounded Context** — não quando "atende só um agregado".
+
+```
+┌─────────────────────────────────────────┐
+│  Contexto: Vendas (Pedidos)             │
+│                                         │
+│  CalculoFreteService                    │
+│  - regra: frete grátis acima de R$200   │
+│  - usa catálogo de regiões              │
+│  - usado por Pedido E Orcamento         │  ← atende VÁRIOS agregados
+│                                         │     mas de UM só contexto
+└─────────────────────────────────────────┘
+
+┌─────────────────────────────────────────┐
+│  Contexto: Logística                    │
+│                                         │
+│  CotacaoTransporteService               │  ← OUTRO serviço, OUTRO contexto
+│  - regra: cubagem, peso, SLA            │     mesmo tema "frete", linguagem
+│  - integra transportadoras              │     e regras diferentes
+└─────────────────────────────────────────┘
+```
+
+**O que define exclusividade:**
+
+1. **Linguagem ubíqua do contexto** — o nome e o significado vêm daquele domínio
+2. **Regras de negócio daquele contexto** — não são genéricas/reutilizáveis globalmente
+3. **Fronteira delimitada** — vive no pacote/módulo daquele contexto
+4. **Não é utilitário técnico** — contém decisões que um especialista reconheceria
+
+**Atender "vários" vs ser "genérico":**
+
+| Situação | Avaliação |
+|---|---|
+| Usado por `Pedido`, `Orcamento` e `Devolucao` **no contexto Vendas** | Domain Service **compartilhado dentro do contexto** — ok |
+| Usado por Vendas, Logística e Financeiro com a "mesma" lógica | Provavelmente são **contextos diferentes** — provavelmente **não** é um serviço único |
+| Nome `GenericCalculationService` | Provavelmente **utilitário**, não Domain Service |
+
+**Exclusivo de um domínio ≠ usado por um único agregado.**
+
+Significa: **as regras e o vocabulário pertencem àquele contexto delimitado**, mesmo que vários agregados dentro dele o usem.
+
+### Catálogo + Factory: onde cada peça mora
+
+```
+Agregado (Pedido)
+  └── confirmar()
+        │
+        ├── PoliticaPrecificacao     ← regra de negócio (pode ser Policy)
+        │     └── seleciona algoritmo via catálogo
+        │
+        ├── CatalogoPrecificacao     ← porta (interface no domínio)
+        │     └── implementação na infra (API, DB, arquivo)
+        │
+        └── FabricaAlgoritmos        ← cria instância da estratégia
+              └── implementação pode ser infra ou domínio
+```
+
+| Peça | Camada | Por quê |
+|---|---|---|
+| **Catálogo (porta)** | Domínio define interface; infra implementa | Domínio diz *o que* precisa, não *como* buscar |
+| **Factory de algoritmo** | Domínio (se seleção é regra de negócio) ou infra (se puramente técnica) | Depende se *qual* algoritmo é decisão de negócio |
+| **Domain Service** | Só se coordena múltiplos agregados ou não há dono | Factory/catálogo não mudam isso |
+
+### Heurística prática para decidir
+
+Pergunte nesta ordem:
+
+1. **Quantos agregados mudam?**
+   - 1 → candidato a método na raiz (com Policy/catálogo injetados)
+   - 2+ → candidato a Domain Service
+
+2. **A operação tem dono natural?**
+   - "Confirmar pedido" → `Pedido`
+   - "Transferir entre contas" → nenhum dono → Domain Service
+
+3. **Vários agregados do mesmo contexto usam a mesma lógica?**
+   - Sim → extrair Domain Service **ou** Policy compartilhada **dentro do contexto**
+   - Não → manter na raiz
+
+4. **Outro contexto precisaria da "mesma" coisa?**
+   - Se sim → **outro** serviço/modelo no outro contexto (ACL se integrar)
+   - Não compartilhe Domain Service entre contextos
+
+### Exemplo concreto
+
+**Cenário:** confirmar pedido consulta catálogo de algoritmos de precificação via factory.
+
+```
+// ✅ Permanece na raiz (1 agregado, dono claro):
+pedido.confirmar(catalogoPrecificacao, fabricaAlgoritmos)
+
+// ✅ Evolui para Policy (complexidade, ainda 1 agregado):
+pedido.confirmar(politicaPrecificacao)
+
+// ✅ Evolui para Domain Service (mesma regra em Pedido + Orcamento + Devolucao):
+PrecificacaoService.aplicar(aggregate, catalogo)
+  → usado por vários agregados DO MESMO CONTEXTO
+
+// ❌ Evolui "só porque tem catálogo e factory":
+PrecificacaoDomainService.confirmarPedido(pedido)  // desnecessário se só Pedido muda
+```
+
+### Resumo do conteúdo extra
+
+- Catálogo + factory **não** transformam método em Domain Service.
+- Domain Service aparece por **falta de dono natural** ou **coordenação entre agregados**.
+- "Exclusivo de um domínio" = pertence a **um Bounded Context**, não que atenda só um agregado.
+- Um serviço pode atender **vários agregados do mesmo contexto** e ainda ser exclusivo daquele domínio.
+- A evolução natural com 1 agregado: **método na raiz → Policy/Strategy → (só se compartilhado no contexto) Domain Service**.
