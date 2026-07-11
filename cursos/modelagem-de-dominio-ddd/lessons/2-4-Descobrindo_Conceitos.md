@@ -2,12 +2,12 @@
 module_number: 2
 lesson_in_module: 4
 lesson_number: 2-4
-lesson_name: Discovering Concepts
+lesson_name: Descobrindo Conceitos
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# 📘 Aula: Descobrindo Conceitos (Discovering Concepts)
+# Aula: Descobrindo Conceitos
 
 **Módulo 2 — Knowledge Crunching**
 

@@ -2,12 +2,12 @@
 module_number: 2
 lesson_in_module: 5
 lesson_number: 2-5
-lesson_name: Finding the Ubiquitous Language
+lesson_name: Encontrando a Linguagem Ubíqua
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# Finding the Ubiquitous Language
+# Aula: Encontrando a Linguagem Ubíqua
 
 ## 1. Introdução
 

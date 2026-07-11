@@ -2,12 +2,12 @@
 module_number: 2
 lesson_in_module: 8
 lesson_number: 2-8
-lesson_name: Validating the Model
+lesson_name: Validando o Modelo
 captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 2-8 — Validating the Model
+# Aula: Validando o Modelo
 **Módulo 2 — Knowledge Crunching**
 
 ---

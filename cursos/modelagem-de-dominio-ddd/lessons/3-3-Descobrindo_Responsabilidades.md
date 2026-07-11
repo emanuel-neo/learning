@@ -2,12 +2,12 @@
 module_number: 3
 lesson_in_module: 3
 lesson_number: 3-3
-lesson_name: Discovering Responsibilities
+lesson_name: Descobrindo Responsabilidades
 captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 3-3 — Discovering Responsibilities
+# Aula: Descobrindo Responsabilidades
 **Módulo 3 — Concept Analysis**
 
 ---

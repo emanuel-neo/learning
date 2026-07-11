@@ -2,12 +2,12 @@
 module_number: 1
 lesson_in_module: 2
 lesson_number: 1-2
-lesson_name: Domain Modeling Overview
+lesson_name: Visão Geral da Modelagem de Domínio
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd
 ---
 
-## Aula 2 — Domain Modeling Overview
+# Aula: Visão Geral da Modelagem de Domínio
 
 ### 1. Introdução
 Nesta aula, você vai aprender o que é modelagem de domínio e por que ela é importante para criar software alinhado ao negócio. O objetivo não é apenas “descrever o sistema”, mas traduzir o conhecimento do domínio em uma representação útil para o design. Isso é essencial porque muitos problemas de software surgem quando o time não entende bem o problema que está resolvendo.

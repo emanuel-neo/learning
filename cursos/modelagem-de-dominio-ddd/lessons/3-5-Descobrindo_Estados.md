@@ -2,12 +2,12 @@
 module_number: 3
 lesson_in_module: 5
 lesson_number: 3-5
-lesson_name: Discovering States
+lesson_name: Descobrindo Estados
 captured_date: 2026-07-06
 course: modelagem-de-dominio-ddd
 ---
 
-# Lição: Discovering States
+# Aula: Descobrindo Estados
 
 ## 1. Introduction
 

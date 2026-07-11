@@ -2,12 +2,12 @@
 module_number: 3
 lesson_in_module: 2
 lesson_number: 3-2
-lesson_name: Core vs Peripheral Concepts
+lesson_name: Conceitos Centrais vs Periféricos
 captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 3-2 — Core vs Peripheral Concepts
+# Aula: Conceitos Centrais vs Periféricos
 **Módulo 3 — Concept Analysis**
 
 ---

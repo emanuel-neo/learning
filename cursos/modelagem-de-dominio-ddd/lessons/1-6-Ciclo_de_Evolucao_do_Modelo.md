@@ -2,12 +2,12 @@
 module_number: 1
 lesson_in_module: 6
 lesson_number: 1-6
-lesson_name: Model Evolution Cycle
+lesson_name: Ciclo de Evolução do Modelo
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# Model Evolution Cycle
+# Aula: Ciclo de Evolução do Modelo
 
 ## 1. Introduction
 

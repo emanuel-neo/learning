@@ -2,12 +2,12 @@
 module_number: 2
 lesson_in_module: 1
 lesson_number: 2-1
-lesson_name: What is Knowledge Crunching
+lesson_name: O que é Knowledge Crunching
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 2-1 — What is Knowledge Crunching
+# Aula: O que é Knowledge Crunching
 
 **Módulo 2 — Knowledge Crunching**  
 **Objetivo:** Entender o processo geral de Knowledge Crunching.

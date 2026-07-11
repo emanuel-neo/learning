@@ -2,16 +2,16 @@
 module_number: 2
 lesson_in_module: 3
 lesson_number: 2-3
-lesson_name: Asking the Right Questions
+lesson_name: Fazendo as Perguntas Certas
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# 📚 Aula: Asking the Right Questions
+# Aula: Fazendo as Perguntas Certas
 
 **Curso:** Modelagem de Domínio e Domain-Driven Design  
 **Módulo 2 — Knowledge Crunching**  
-**Lição:** Asking the Right Questions
+**Lição:** Fazendo as Perguntas Certas
 
 ---
 

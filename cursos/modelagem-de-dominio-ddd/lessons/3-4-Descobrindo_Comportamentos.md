@@ -2,12 +2,12 @@
 module_number: 3
 lesson_in_module: 4
 lesson_number: 3-4
-lesson_name: Discovering Behaviors
+lesson_name: Descobrindo Comportamentos
 captured_date: 2026-07-06
 course: modelagem-de-dominio-ddd
 ---
 
-# Lição: Discovering Behaviors
+# Aula: Descobrindo Comportamentos
 
 ## 1. Introduction
 

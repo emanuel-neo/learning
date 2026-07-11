@@ -2,12 +2,12 @@
 module_number: 3
 lesson_in_module: 1
 lesson_number: 3-1
-lesson_name: Anatomy of a Concept
+lesson_name: Anatomia de um Conceito
 captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 3-1 — Anatomy of a Concept
+# Aula: Anatomia de um Conceito
 **Módulo 3 — Concept Analysis**
 
 ---

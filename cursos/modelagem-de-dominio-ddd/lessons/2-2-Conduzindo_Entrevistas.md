@@ -2,12 +2,14 @@
 module_number: 2
 lesson_in_module: 2
 lesson_number: 2-2
-lesson_name: Conducting Interviews
+lesson_name: Conduzindo Entrevistas
 captured_date: 2026-07-04
 course: modelagem-de-dominio-ddd
 ---
 
-# 1. Introduction
+# Aula: Conduzindo Entrevistas
+
+## 1. Introdução
 
 ## O que você aprenderá
 Nesta aula, você aprenderá a planejar e executar entrevistas eficazes com especialistas de domínio e stakeholders para extrair conhecimento valioso sobre o negócio.

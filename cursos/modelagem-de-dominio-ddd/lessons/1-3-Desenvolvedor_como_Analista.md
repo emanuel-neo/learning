@@ -2,12 +2,12 @@
 module_number: 1
 lesson_in_module: 3
 lesson_number: 1-3
-lesson_name: Developer as Analyst
+lesson_name: Desenvolvedor como Analista
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd
 ---
 
-## Aula 3 — Developer as Analyst
+# Aula: Desenvolvedor como Analista
 
 ### 1. Introdução
 Nesta aula, você vai aprender que, em modelagem de domínio, o desenvolvedor não atua apenas como quem escreve código. Ele também desempenha um papel importante como analista, ajudando a transformar conhecimento do negócio em um modelo claro e útil. Esse papel é essencial porque muitas decisões de design dependem de compreender corretamente o problema antes de implementar qualquer solução.

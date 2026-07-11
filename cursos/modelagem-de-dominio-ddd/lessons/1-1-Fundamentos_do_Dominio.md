@@ -2,12 +2,12 @@
 module_number: 1
 lesson_in_module: 1
 lesson_number: 1-1
-lesson_name: Domain Fundamentals
+lesson_name: Fundamentos do Domínio
 captured_date: 2026-07-02
 course: modelagem-de-dominio-ddd
 ---
 
-## Aula: Domain Fundamentals
+# Aula: Fundamentos do Domínio
 
 ### 1. Introdução
 

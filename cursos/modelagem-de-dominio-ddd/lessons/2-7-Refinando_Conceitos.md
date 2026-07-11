@@ -2,12 +2,12 @@
 module_number: 2
 lesson_in_module: 7
 lesson_number: 2-7
-lesson_name: Refining Concepts
+lesson_name: Refinando Conceitos
 captured_date: 2026-07-05
 course: modelagem-de-dominio-ddd
 ---
 
-# Aula 2-7 — Refining Concepts
+# Aula: Refinando Conceitos
 **Módulo 2 — Knowledge Crunching**
 
 ---

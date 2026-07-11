@@ -2,12 +2,12 @@
 module_number: 1
 lesson_in_module: 5
 lesson_number: 1-5
-lesson_name: How Experts See the Business
+lesson_name: Como os Especialistas Veem o Negócio
 captured_date: 2026-07-03
 course: modelagem-de-dominio-ddd
 ---
 
-# Como os Especialistas Veem o Negócio
+# Aula: Como os Especialistas Veem o Negócio
 
 ## 1. Introdução
 
