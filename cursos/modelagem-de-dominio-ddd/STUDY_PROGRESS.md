@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 29% (38/129 lessons) |
+| **Overall Progress** | 30% (39/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Value Objects |
-| **Last Update** | 2026-07-10 |
+| **Current Lesson** | Aggregates |
+| **Last Update** | 2026-07-11 |
 
 ---
 
@@ -79,7 +79,7 @@
 ### Module 5 — Discovering Domain Objects
 
 - [x] Entities
-- [ ] Value Objects
+- [x] Value Objects
 - [ ] Aggregates
 - [ ] Aggregate Root
 - [ ] Domain Services
@@ -91,7 +91,7 @@
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 8% (1/12 lessons)
+**Status:** 17% (2/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -278,21 +278,22 @@
 | 2026-07-09 | Module 4 — Object-Oriented Analysis (OOA) | Indirection | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-10 | Module 4 — Object-Oriented Analysis (OOA) | Protected Variations | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-10 | Module 5 — Discovering Domain Objects | Entities | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-11 | Module 5 — Discovering Domain Objects | Value Objects | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Value Objects
-- Objective: Model value objects correctly.
+- Lesson: Aggregates
+- Objective: Define aggregates for transactional consistency.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Value Objects |
+| **Lesson** | Aggregates |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Entities |
+| **Prerequisites** | Value Objects |
 
 ---
 
@@ -311,11 +312,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Value Objects lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 11 lessons remaining
+1. **Immediately:** Begin Module 5 — Aggregates lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 10 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Compare entities and value objects in a domain you know — which concepts have identity?
-5. **Milestone:** Module 5 started — 1/12 lessons completed
+4. **Practice:** Identify aggregate boundaries in a domain you know — what must change together?
+5. **Milestone:** Module 5 in progress — 2/12 lessons completed
 
 ---
 
@@ -344,7 +345,7 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-10
+**Last Update:** 2026-07-11
 
 </parameter>
 </write_to_file>
