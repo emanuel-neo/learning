@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 31% (40/129 lessons) |
+| **Overall Progress** | 32% (41/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Aggregate Root |
+| **Current Lesson** | Domain Services |
 | **Last Update** | 2026-07-11 |
 
 ---
@@ -81,7 +81,7 @@
 - [x] Entities
 - [x] Value Objects
 - [x] Aggregates
-- [ ] Aggregate Root
+- [x] Aggregate Root
 - [ ] Domain Services
 - [ ] Policies
 - [ ] Specifications
@@ -91,7 +91,7 @@
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 25% (3/12 lessons)
+**Status:** 33% (4/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -280,21 +280,22 @@
 | 2026-07-10 | Module 5 — Discovering Domain Objects | Entities | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Value Objects | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Aggregates | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-11 | Module 5 — Discovering Domain Objects | Aggregate Root | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Aggregate Root
-- Objective: Select appropriate aggregate roots.
+- Lesson: Domain Services
+- Objective: Identify and design domain services.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Aggregate Root |
+| **Lesson** | Domain Services |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Aggregates |
+| **Prerequisites** | Aggregate Root |
 
 ---
 
@@ -313,11 +314,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Aggregate Root lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 9 lessons remaining
+1. **Immediately:** Begin Module 5 — Domain Services lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 8 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Identify aggregate boundaries in a domain you know — what must change together?
-5. **Milestone:** Module 5 in progress — 3/12 lessons completed
+5. **Milestone:** Module 5 in progress — 4/12 lessons completed
 
 ---
 
