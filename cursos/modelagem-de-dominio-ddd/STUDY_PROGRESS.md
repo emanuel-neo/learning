@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 34% (44/129 lessons) |
+| **Overall Progress** | 35% (45/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Factories |
-| **Last Update** | 2026-07-11 |
+| **Current Lesson** | Domain Events |
+| **Last Update** | 2026-07-12 |
 
 ---
 
@@ -85,13 +85,13 @@
 - [x] Domain Services
 - [x] Policies
 - [x] Specifications
-- [ ] Factories
+- [x] Factories
 - [ ] Domain Events
 - [ ] Repositories
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 58% (7/12 lessons)
+**Status:** 67% (8/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -284,21 +284,22 @@
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Domain Services | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on single-aggregate mutations |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Policies | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on policy vs algorithm execution |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Specifications | ✅ Completed | Lesson snapshot saved with exercise answer and extra content on repository translation |
+| 2026-07-12 | Module 5 — Discovering Domain Objects | Factories | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on reconstitution vs creation |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Factories
-- Objective: Design factories for aggregate creation.
+- Lesson: Domain Events
+- Objective: Model and emit domain events.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Factories |
+| **Lesson** | Domain Events |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Specifications |
+| **Prerequisites** | Factories |
 
 ---
 
@@ -317,11 +318,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Factories lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 5 lessons remaining
+1. **Immediately:** Begin Module 5 — Domain Events lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 4 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** Identify aggregate boundaries in a domain you know — what must change together?
-5. **Milestone:** Module 5 in progress — 7/12 lessons completed
+4. **Practice:** Identify where aggregate creation is complex in a domain you know — would a factory help?
+5. **Milestone:** Module 5 in progress — 8/12 lessons completed
 
 ---
 
@@ -350,7 +351,7 @@ Topics or skills to explore after completing this plan:
 
 ---
 
-**Last Update:** 2026-07-11
+**Last Update:** 2026-07-12
 
 </parameter>
 </write_to_file>
