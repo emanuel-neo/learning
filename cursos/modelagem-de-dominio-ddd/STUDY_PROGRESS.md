@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 33% (43/129 lessons) |
+| **Overall Progress** | 34% (44/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Specifications |
+| **Current Lesson** | Factories |
 | **Last Update** | 2026-07-11 |
 
 ---
@@ -84,14 +84,14 @@
 - [x] Aggregate Root
 - [x] Domain Services
 - [x] Policies
-- [ ] Specifications
+- [x] Specifications
 - [ ] Factories
 - [ ] Domain Events
 - [ ] Repositories
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 50% (6/12 lessons)
+**Status:** 58% (7/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -283,21 +283,22 @@
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Aggregate Root | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Domain Services | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on single-aggregate mutations |
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Policies | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on policy vs algorithm execution |
+| 2026-07-11 | Module 5 — Discovering Domain Objects | Specifications | ✅ Completed | Lesson snapshot saved with exercise answer and extra content on repository translation |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Specifications
-- Objective: Implement specifications for queries/validation.
+- Lesson: Factories
+- Objective: Design factories for aggregate creation.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Specifications |
+| **Lesson** | Factories |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Policies |
+| **Prerequisites** | Specifications |
 
 ---
 
@@ -316,11 +317,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Specifications lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 6 lessons remaining
+1. **Immediately:** Begin Module 5 — Factories lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 5 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** Identify aggregate boundaries in a domain you know — what must change together?
-5. **Milestone:** Module 5 in progress — 6/12 lessons completed
+5. **Milestone:** Module 5 in progress — 7/12 lessons completed
 
 ---
 
