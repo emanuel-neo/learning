@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 36% (46/129 lessons) |
+| **Overall Progress** | 36% (47/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Repositories |
+| **Current Lesson** | Snapshots |
 | **Last Update** | 2026-07-12 |
 
 ---
@@ -87,11 +87,11 @@
 - [x] Specifications
 - [x] Factories
 - [x] Domain Events
-- [ ] Repositories
+- [x] Repositories
 - [ ] Snapshots
 - [ ] Catalogs
 
-**Status:** 75% (9/12 lessons)
+**Status:** 83% (10/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -286,21 +286,22 @@
 | 2026-07-11 | Module 5 — Discovering Domain Objects | Specifications | ✅ Completed | Lesson snapshot saved with exercise answer and extra content on repository translation |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Factories | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on reconstitution vs creation |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Domain Events | ✅ Completed | Lesson snapshot saved with exercise answer and extra Q&A on reactors, event bus, and output sequences |
+| 2026-07-12 | Module 5 — Discovering Domain Objects | Repositories | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on satisfazendo(especificacao) |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Repositories
-- Objective: Design repositories for aggregate access.
+- Lesson: Snapshots
+- Objective: Apply snapshots when needed for performance.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Repositories |
+| **Lesson** | Snapshots |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Domain Events |
+| **Prerequisites** | Repositories |
 
 ---
 
@@ -319,11 +320,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Repositories lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 3 lessons remaining
+1. **Immediately:** Begin Module 5 — Snapshots lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 2 lessons remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** In a domain you know, list significant occurrences that could become domain events — who would react?
-5. **Milestone:** Module 5 in progress — 9/12 lessons completed
+4. **Practice:** In a domain you know, list aggregate roots and sketch one repository contract per root — what would you *not* expose?
+5. **Milestone:** Module 5 in progress — 10/12 lessons completed
 
 ---
 
