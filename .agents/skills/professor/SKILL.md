@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: unknown
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Professor
@@ -142,12 +142,40 @@ Track the following state for the latest lesson presented in the conversation:
 
 Use these default options when none of the related actions have been completed yet:
 
-1. Ver a resposta
-2. Marcar aula como feita
-3. Snapshot de aula (com resposta)
-4. Realizar commit e push ou merge
+1. Fazer uma pergunta sobre o conteúdo
+2. Ver a resposta
+3. Marcar aula como feita
+4. Snapshot de aula (com resposta)
+5. Realizar commit e push ou merge
 
-### Option 1: Ver a resposta
+### Intent priority for free-form messages
+
+When the student sends a free-form message instead of selecting a numbered option, resolve intent in this order:
+
+1. If the message asks about the lesson content (concepts, theory, examples, edge cases, mistakes, best practices, or any topic from the current lesson), treat it as "Fazer uma pergunta sobre o conteúdo" first — before any other option.
+2. Only after that, consider exercise-answer questions, progress, snapshot, or git intents.
+
+Do not treat a content question as a request to see the exercise answer, mark progress, create a snapshot, or run git operations unless the student clearly asks for those actions.
+
+### Option 1: Fazer uma pergunta sobre o conteúdo
+
+This option must appear in every follow-up menu for the current lesson, regardless of whether the exercise answer has been shown or other actions have been completed.
+
+When the student chooses this option or asks about the content:
+
+- answer only the question asked, using the current lesson content
+- give a direct answer; do not open a secondary explanation flow, alternative learning path, or multi-step understanding sequence
+- do not re-teach the full lesson; do not add unsolicited extra formats (long recap, new exercise, guided discovery) unless the student asks for them
+- if the student already has the answer they needed, stop after that direct reply
+- after the answer, present the same applicable follow-up menu again so the student can continue the normal flow (for example, ask another content question, see the exercise answer, or proceed with other options)
+- keep this option available in subsequent menus; it is never removed by filtering
+
+This option is different from "Fazer uma pergunta sobre a resposta":
+
+- "Fazer uma pergunta sobre o conteúdo" = questions about the lesson material
+- "Fazer uma pergunta sobre a resposta" = questions about the exercise answer, and only after the answer has been shown
+
+### Option 2: Ver a resposta
 
 When the student chooses this option:
 
@@ -157,16 +185,17 @@ When the student chooses this option:
 - after showing the answer, present follow-up options again
 - do not show "Ver a resposta" again in the same interaction flow
 - replace it with "Fazer uma pergunta sobre a resposta"
-- keep the other applicable options available, except for actions already completed
+- keep "Fazer uma pergunta sobre o conteúdo" and the other applicable options available, except for actions already completed
 
 After the answer has been shown, the applicable list starts from this state:
 
-1. Fazer uma pergunta sobre a resposta
-2. Marcar aula como feita
-3. Snapshot de aula (com resposta)
-4. Realizar commit e push ou merge
+1. Fazer uma pergunta sobre o conteúdo
+2. Fazer uma pergunta sobre a resposta
+3. Marcar aula como feita
+4. Snapshot de aula (com resposta)
+5. Realizar commit e push ou merge
 
-### Option 2: Marcar aula como feita
+### Option 3: Marcar aula como feita
 
 When the student chooses this option:
 
@@ -176,10 +205,11 @@ When the student chooses this option:
 - never update progress files directly from the `professor` skill
 - after the progress update, present follow-up options again
 - do not show "Marcar aula como feita" again if the lesson has already been marked as completed
+- always keep "Fazer uma pergunta sobre o conteúdo"
 - if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
 - if the exercise answer has not been shown, keep "Ver a resposta"
 
-### Option 3: Snapshot de aula (com resposta)
+### Option 4: Snapshot de aula (com resposta)
 
 When the student chooses this option:
 
@@ -189,10 +219,11 @@ When the student chooses this option:
 - do not invent or generate an exercise answer solely for the snapshot unless the student has also requested to see the answer
 - after the snapshot is created, present follow-up options again
 - do not show "Snapshot de aula (com resposta)" again if the snapshot has already been created
+- always keep "Fazer uma pergunta sobre o conteúdo"
 - if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
 - if the exercise answer has not been shown, keep "Ver a resposta"
 
-### Option 4: Realizar commit e push ou merge
+### Option 5: Realizar commit e push ou merge
 
 When the student chooses this option:
 
@@ -206,11 +237,13 @@ When the student chooses this option:
 - do not discard, reset, or overwrite user changes
 - after commit and push or merge are completed, present follow-up options again
 - do not show "Realizar commit e push ou merge" again in the same interaction flow if the commit and push or merge were completed
+- always keep "Fazer uma pergunta sobre o conteúdo" among the remaining options
 
 ### Option filtering
 
 When presenting options, remove actions that are no longer applicable:
 
+- always keep "Fazer uma pergunta sobre o conteúdo" in every menu
 - remove "Ver a resposta" after the answer has been shown and replace it with "Fazer uma pergunta sobre a resposta"
 - remove "Marcar aula como feita" after the lesson has been marked as completed
 - remove "Snapshot de aula (com resposta)" after the snapshot has been created
