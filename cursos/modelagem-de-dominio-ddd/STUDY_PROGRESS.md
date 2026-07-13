@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 38% (49/129 lessons) |
+| **Overall Progress** | 39% (50/129 lessons) |
 | **Current Topic** | Module 6 — Rule Modeling |
-| **Current Lesson** | Explicit Rules |
+| **Current Lesson** | Implicit Rules |
 | **Last Update** | 2026-07-12 |
 
 ---
@@ -95,7 +95,7 @@
 
 ### Module 6 — Rule Modeling
 
-- [ ] Explicit Rules
+- [x] Explicit Rules
 - [ ] Implicit Rules
 - [ ] Edge Cases
 - [ ] Exceptions
@@ -106,7 +106,7 @@
 - [ ] Invariants
 - [ ] Temporal Rules
 
-**Status:** 0% (0/10 lessons)
+**Status:** 10% (1/10 lessons)
 
 ### Module 7 — Events
 
@@ -289,21 +289,22 @@
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Repositories | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on satisfazendo(especificacao) |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Snapshots | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on persistence and SQL vs NoSQL |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Catalogs | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on JSON catalogs, codes, VO/entity/enum, and aggregate vs domain service usage |
+| 2026-07-12 | Module 6 — Rule Modeling | Explicit Rules | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 6 — Rule Modeling
-- Lesson: Explicit Rules
-- Objective: Capture explicit business rules.
+- Lesson: Implicit Rules
+- Objective: Discover rules implied by behavior or context.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 6 — Rule Modeling |
-| **Lesson** | Explicit Rules |
+| **Lesson** | Implicit Rules |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Catalogs |
+| **Prerequisites** | Explicit Rules |
 
 ---
 
@@ -322,11 +323,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 6 — Explicit Rules lesson
-2. **Current focus:** Start Module 6 (Rule Modeling) — 0/10 lessons completed
+1. **Immediately:** Begin Module 6 — Implicit Rules lesson
+2. **Current focus:** Module 6 (Rule Modeling) — 1/10 lessons completed
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** In a domain you know, list explicit business rules and where they should live in the model
-5. **Milestone:** Module 5 completed — begin Module 6
+5. **Milestone:** Module 6 started — continue with Implicit Rules
 
 ---
 
