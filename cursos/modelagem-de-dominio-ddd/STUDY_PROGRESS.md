@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 36% (47/129 lessons) |
+| **Overall Progress** | 37% (48/129 lessons) |
 | **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Snapshots |
+| **Current Lesson** | Catalogs |
 | **Last Update** | 2026-07-12 |
 
 ---
@@ -88,10 +88,10 @@
 - [x] Factories
 - [x] Domain Events
 - [x] Repositories
-- [ ] Snapshots
+- [x] Snapshots
 - [ ] Catalogs
 
-**Status:** 83% (10/12 lessons)
+**Status:** 92% (11/12 lessons)
 
 ### Module 6 — Rule Modeling
 
@@ -287,21 +287,22 @@
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Factories | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on reconstitution vs creation |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Domain Events | ✅ Completed | Lesson snapshot saved with exercise answer and extra Q&A on reactors, event bus, and output sequences |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Repositories | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on satisfazendo(especificacao) |
+| 2026-07-12 | Module 5 — Discovering Domain Objects | Snapshots | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on persistence and SQL vs NoSQL |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 5 — Discovering Domain Objects
-- Lesson: Snapshots
-- Objective: Apply snapshots when needed for performance.
+- Lesson: Catalogs
+- Objective: Design catalogs for lookup data.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Snapshots |
+| **Lesson** | Catalogs |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Repositories |
+| **Prerequisites** | Snapshots |
 
 ---
 
@@ -320,11 +321,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Snapshots lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 2 lessons remaining
+1. **Immediately:** Begin Module 5 — Catalogs lesson
+2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 1 lesson remaining
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** In a domain you know, list aggregate roots and sketch one repository contract per root — what would you *not* expose?
-5. **Milestone:** Module 5 in progress — 10/12 lessons completed
+4. **Practice:** In a domain you know, decide which reference data is a catalog vs an aggregate with lifecycle
+5. **Milestone:** Module 5 in progress — 11/12 lessons completed
 
 ---
 
