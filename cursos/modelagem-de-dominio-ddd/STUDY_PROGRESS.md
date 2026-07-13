@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 37% (48/129 lessons) |
-| **Current Topic** | Module 5 — Discovering Domain Objects |
-| **Current Lesson** | Catalogs |
+| **Overall Progress** | 38% (49/129 lessons) |
+| **Current Topic** | Module 6 — Rule Modeling |
+| **Current Lesson** | Explicit Rules |
 | **Last Update** | 2026-07-12 |
 
 ---
@@ -89,9 +89,9 @@
 - [x] Domain Events
 - [x] Repositories
 - [x] Snapshots
-- [ ] Catalogs
+- [x] Catalogs
 
-**Status:** 92% (11/12 lessons)
+**Status:** 100% (12/12 lessons) ✅ Module completed
 
 ### Module 6 — Rule Modeling
 
@@ -288,21 +288,22 @@
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Domain Events | ✅ Completed | Lesson snapshot saved with exercise answer and extra Q&A on reactors, event bus, and output sequences |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Repositories | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on satisfazendo(especificacao) |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Snapshots | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on persistence and SQL vs NoSQL |
+| 2026-07-12 | Module 5 — Discovering Domain Objects | Catalogs | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on JSON catalogs, codes, VO/entity/enum, and aggregate vs domain service usage |
 
 ---
 
 ## Next Lesson
 
-- Topic: Module 5 — Discovering Domain Objects
-- Lesson: Catalogs
-- Objective: Design catalogs for lookup data.
+- Topic: Module 6 — Rule Modeling
+- Lesson: Explicit Rules
+- Objective: Capture explicit business rules.
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Module 5 — Discovering Domain Objects |
-| **Lesson** | Catalogs |
+| **Topic** | Module 6 — Rule Modeling |
+| **Lesson** | Explicit Rules |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Snapshots |
+| **Prerequisites** | Catalogs |
 
 ---
 
@@ -321,11 +322,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 5 — Catalogs lesson
-2. **Current focus:** Continue Module 5 (Discovering Domain Objects) — 1 lesson remaining
+1. **Immediately:** Begin Module 6 — Explicit Rules lesson
+2. **Current focus:** Start Module 6 (Rule Modeling) — 0/10 lessons completed
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
-4. **Practice:** In a domain you know, decide which reference data is a catalog vs an aggregate with lifecycle
-5. **Milestone:** Module 5 in progress — 11/12 lessons completed
+4. **Practice:** In a domain you know, list explicit business rules and where they should live in the model
+5. **Milestone:** Module 5 completed — begin Module 6
 
 ---
 
@@ -356,5 +357,3 @@ Topics or skills to explore after completing this plan:
 
 **Last Update:** 2026-07-12
 
-</parameter>
-</write_to_file>
