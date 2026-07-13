@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 39% (50/129 lessons) |
+| **Overall Progress** | 40% (51/129 lessons) |
 | **Current Topic** | Module 6 — Rule Modeling |
-| **Current Lesson** | Implicit Rules |
+| **Current Lesson** | Edge Cases |
 | **Last Update** | 2026-07-12 |
 
 ---
@@ -96,7 +96,7 @@
 ### Module 6 — Rule Modeling
 
 - [x] Explicit Rules
-- [ ] Implicit Rules
+- [x] Implicit Rules
 - [ ] Edge Cases
 - [ ] Exceptions
 - [ ] Validations
@@ -106,7 +106,7 @@
 - [ ] Invariants
 - [ ] Temporal Rules
 
-**Status:** 10% (1/10 lessons)
+**Status:** 20% (2/10 lessons)
 
 ### Module 7 — Events
 
@@ -290,21 +290,22 @@
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Snapshots | ✅ Completed | Lesson snapshot saved with exercise answer and clarifications on persistence and SQL vs NoSQL |
 | 2026-07-12 | Module 5 — Discovering Domain Objects | Catalogs | ✅ Completed | Lesson snapshot saved with exercise answer and clarification on JSON catalogs, codes, VO/entity/enum, and aggregate vs domain service usage |
 | 2026-07-12 | Module 6 — Rule Modeling | Explicit Rules | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-12 | Module 6 — Rule Modeling | Implicit Rules | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
 ## Next Lesson
 
 - Topic: Module 6 — Rule Modeling
-- Lesson: Implicit Rules
-- Objective: Discover rules implied by behavior or context.
+- Lesson: Edge Cases
+- Objective: Prepare models to handle edge cases.
 
 | Property | Value |
 |----------|-------|
 | **Topic** | Module 6 — Rule Modeling |
-| **Lesson** | Implicit Rules |
+| **Lesson** | Edge Cases |
 | **Estimated Duration** | 45 minutes |
-| **Prerequisites** | Explicit Rules |
+| **Prerequisites** | Implicit Rules |
 
 ---
 
@@ -323,11 +324,11 @@
 
 ## Recommended Next Steps
 
-1. **Immediately:** Begin Module 6 — Implicit Rules lesson
-2. **Current focus:** Module 6 (Rule Modeling) — 1/10 lessons completed
+1. **Immediately:** Begin Module 6 — Edge Cases lesson
+2. **Current focus:** Module 6 (Rule Modeling) — 2/10 lessons completed
 3. **Repository:** Create a project folder to store discovery artifacts (glossaries, concept maps, diagrams)
 4. **Practice:** In a domain you know, list explicit business rules and where they should live in the model
-5. **Milestone:** Module 6 started — continue with Implicit Rules
+5. **Milestone:** Module 6 in progress — continue with Edge Cases
 
 ---
 
