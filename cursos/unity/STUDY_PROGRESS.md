@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 10% (7/71 lições) |
+| **Progresso Geral** | 11% (8/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
-| **Tópico Atual** | Tópico 1: Fundamentos de C# |
-| **Lição Atual** | 1.8 — Async/Await em C# |
-| **Última Atualização** | 2026-07-15 |
+| **Tópico Atual** | Tópico 2: Introdução à Engine Unity |
+| **Lição Atual** | 2.1 — Interface e navegação |
+| **Última Atualização** | 2026-07-16 |
 
 ---
 
@@ -28,9 +28,9 @@
 - [x] Lição 1.5 — Interfaces e polimorfismo
 - [x] Lição 1.6 — Collections
 - [x] Lição 1.7 — Tratamento de exceções
-- [ ] Lição 1.8 — Async/Await em C#
+- [x] Lição 1.8 — Async/Await em C#
 
-**Status:** 88% (7/8 lições)
+**Status:** 100% (8/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
 - [ ] Lição 2.1 — Interface e navegação
@@ -145,6 +145,7 @@
 | 2026-07-06 | Tópico 1: Fundamentos de C# | 1.5 — Interfaces e polimorfismo | ✅ Completed | Lesson snapshot saved |
 | 2026-07-15 | Tópico 1: Fundamentos de C# | 1.6 — Collections | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-15 | Tópico 1: Fundamentos de C# | 1.7 — Tratamento de exceções | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-16 | Tópico 1: Fundamentos de C# | 1.8 — Async/Await em C# | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -152,11 +153,11 @@
 
 | Propriedade | Valor |
 |-------------|-------|
-| **Tópico** | 1: Fundamentos de C# |
-| **Lição** | 1.8 — Async/Await em C# |
+| **Tópico** | 2: Introdução à Engine Unity |
+| **Lição** | 2.1 — Interface e navegação |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.7 — Tratamento de exceções |
-| **Objetivo** | Trabalhar com operações assíncronas para WebSocket |
+| **Pré-requisitos** | Lição 1.8 — Async/Await em C# |
+| **Objetivo** | Conhecer o editor e layout |
 
 ---
 
@@ -170,11 +171,13 @@
 - Lição 1.5 concluída — interfaces, polimorfismo, múltiplas interfaces e casting seguro
 - Lição 1.6 concluída — Arrays, List, Dictionary e iteração segura
 - Lição 1.7 concluída — try/catch/finally, throw e validação vs exceção
+- Lição 1.8 concluída — Task, async/await, exceções assíncronas e padrões de I/O
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
 - Exercício DeckManager (List + Dictionary) — resposta incluída no snapshot
 - Exercício DeckManager com exceções — resposta incluída no snapshot
+- Exercício FakeGameServer/GameClient (async handshake) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -183,7 +186,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 1.8 (Async/Await em C#)
+1. **Imediatamente:** Começar Lição 2.1 (Interface e navegação)
 2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
 3. **Repositório:** Criar projeto Git para versionamento
 4. **Comunicação:** Conectar com time de backend para alinhamento
@@ -215,4 +218,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-15
+**Última atualização:** 2026-07-16
