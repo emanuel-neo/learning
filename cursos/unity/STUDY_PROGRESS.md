@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 11% (8/71 lições) |
+| **Progresso Geral** | 13% (9/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 2: Introdução à Engine Unity |
-| **Lição Atual** | 2.1 — Interface e navegação |
+| **Lição Atual** | 2.2 — Scenes, GameObjects, Hierarchy |
 | **Última Atualização** | 2026-07-16 |
 
 ---
@@ -33,7 +33,7 @@
 **Status:** 100% (8/8 lições)
 
 ### Tópico 2: Introdução à Engine Unity
-- [ ] Lição 2.1 — Interface e navegação
+- [x] Lição 2.1 — Interface e navegação
 - [ ] Lição 2.2 — Scenes, GameObjects, Hierarchy
 - [ ] Lição 2.3 — Components (Transform, Renderer, Collider)
 - [ ] Lição 2.4 — Scripts e MonoBehaviour
@@ -42,7 +42,7 @@
 - [ ] Lição 2.7 — Input básico
 - [ ] Lição 2.8 — Tags, Layers, Find/GetComponent
 
-**Status:** 0% (0/8 lições)
+**Status:** 13% (1/8 lições)
 
 ### Tópico 3: Networking e WebSocket
 - [ ] Lição 3.1 — Conceitos de networking e WebSocket
@@ -146,6 +146,7 @@
 | 2026-07-15 | Tópico 1: Fundamentos de C# | 1.6 — Collections | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-15 | Tópico 1: Fundamentos de C# | 1.7 — Tratamento de exceções | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-16 | Tópico 1: Fundamentos de C# | 1.8 — Async/Await em C# | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-16 | Tópico 2: Introdução à Engine Unity | 2.1 — Interface e navegação | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -154,10 +155,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 2: Introdução à Engine Unity |
-| **Lição** | 2.1 — Interface e navegação |
+| **Lição** | 2.2 — Scenes, GameObjects, Hierarchy |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 1.8 — Async/Await em C# |
-| **Objetivo** | Conhecer o editor e layout |
+| **Pré-requisitos** | Lição 2.1 — Interface e navegação |
+| **Objetivo** | Estruturar cenas e hierarquias |
 
 ---
 
@@ -172,12 +173,14 @@
 - Lição 1.6 concluída — Arrays, List, Dictionary e iteração segura
 - Lição 1.7 concluída — try/catch/finally, throw e validação vs exceção
 - Lição 1.8 concluída — Task, async/await, exceções assíncronas e padrões de I/O
+- Lição 2.1 concluída — painéis do Editor, Scene vs Game, Project vs Hierarchy, navegação e Play Mode
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
 - Exercício DeckManager (List + Dictionary) — resposta incluída no snapshot
 - Exercício DeckManager com exceções — resposta incluída no snapshot
 - Exercício FakeGameServer/GameClient (async handshake) — resposta incluída no snapshot
+- Exercício exploração do Editor (Cube/Sphere/Main Camera/pasta Art) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -186,9 +189,9 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 2.1 (Interface e navegação)
-2. **Configuração:** Instalar Unity Editor e Visual Studio Code (se ainda não feito)
-3. **Repositório:** Criar projeto Git para versionamento
+1. **Imediatamente:** Começar Lição 2.2 (Scenes, GameObjects, Hierarchy)
+2. **Configuração:** Manter Unity Editor e editor de código instalados
+3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento
 
 ---
