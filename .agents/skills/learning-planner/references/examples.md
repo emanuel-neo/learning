@@ -12,6 +12,9 @@ Go (Golang)
 ### Student Level
 Beginner (some experience with other languages)
 
+### Content Depth
+Core
+
 ### Final Goal
 Professional work — backend services
 
@@ -62,6 +65,9 @@ React
 ### Student Level
 Intermediate (JavaScript + HTML/CSS fundamentals)
 
+### Content Depth
+Core
+
 ### Final Goal
 Build a project (e-commerce site)
 
@@ -106,6 +112,9 @@ Data Science with Python
 
 ### Student Level
 Basic (Python fundamentals, high school statistics)
+
+### Content Depth
+Deep
 
 ### Final Goal
 Professional work + certification
@@ -154,13 +163,18 @@ Professional work + certification
 - Ask: What background do they have?
 - Previous languages? Projects? Certifications?
 
+### ❌ Skipping content depth (Step 5)
+- Jumping from lessons straight to final approval
+- Ask: Overview, Core, or Deep?
+- Adjust merge/split before approval
+
 ### ❌ Not validating the plan
 - The student discovers missing topics during learning
 - Results in plan rewrites mid-stream
-- Spend extra time upfront in Steps 3-4
+- Spend extra time upfront in Steps 3–5
 
 ### ❌ Creating the final plan too early
-- Never generate until Step 5 approval
+- Never generate until Step 6 approval
 - Prevents rework and maintains document stability
 
 ### ❌ Combining plan and progress in one document

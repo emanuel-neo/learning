@@ -8,7 +8,7 @@ The Learning Planner generates **two separate documents** for each study plan:
 
 **Purpose:** Define the curriculum structure once and keep it stable.
 
-**Who generates:** Learning Planner skill (Step 6)
+**Who generates:** Learning Planner skill (Step 7)
 
 **Who reads:** Teaching agents, students (reference)
 
@@ -16,6 +16,7 @@ The Learning Planner generates **two separate documents** for each study plan:
 
 **Contents:**
 - Subject name and student information
+- Content depth level (Overview / Core / Deep)
 - Complete topic structure
 - All lessons per topic
 - Learning path overview
@@ -32,7 +33,7 @@ The Learning Planner generates **two separate documents** for each study plan:
 
 **Purpose:** Track learning progress and update with each lesson.
 
-**Who generates:** Learning Planner skill (Step 6, initial version)
+**Who generates:** Learning Planner skill (Step 7, initial version)
 
 **Who reads:** Teaching agents, students
 

@@ -107,11 +107,38 @@ Wait for feedback.
 
 ---
 
-## Step 5 — Final Approval
+## Step 5 — Choose Content Depth Level
+
+**Only after lessons are approved.** Do not infer this. Ask explicitly before final approval.
+
+Ask (present options in Portuguese in chat):
+
+- Qual nível de aprofundamento você quer neste plano?
+
+**Options:**
+
+| Level | When to choose | Effect on the plan |
+|-------|----------------|--------------------|
+| **Overview** | Broad map of the subject; conceptual familiarity is enough | Prefer fewer, shorter lessons; keep objectives conceptual; exclude edge cases, advanced trade-offs, and optional deep dives; favor breadth over mastery |
+| **Core** (default) | Working competence; apply concepts in typical situations | Current default: one focused session per lesson (30–60 min); enough depth to use the skill, without exhaustive nuance |
+| **Deep** | Strong mastery; interviews, specialization, or production judgment | Split dense lessons; add lessons for edge cases, trade-offs, and failure modes; may drop lower-importance topics to keep total lessons manageable |
+
+**After the student chooses:**
+
+1. Adjust the approved lesson list to match the chosen depth (merge for Overview, split/add for Deep, leave mostly as-is for Core).
+2. Update scope boundaries to state what depth includes and excludes.
+3. Show the adjusted structure briefly and confirm it still looks right.
+
+Wait for confirmation before Step 6.
+
+---
+
+## Step 6 — Final Approval
 
 Show a summary:
 - **Subject:** [what they're studying]
 - **Student Level:** [beginner/basic/intermediate/advanced]
+- **Content Depth:** [overview/core/deep]
 - **Final Goal:** [why they're learning this]
 - **Topics:** [list all approved topics]
 - **Total Lessons:** [count]
@@ -122,7 +149,7 @@ Do not generate documentation before explicit approval.
 
 ---
 
-## Step 6 — Generate Planning Documents
+## Step 7 — Generate Planning Documents
 
 After approval, generate **two separate documents** in the course directory under `cursos/<course-name>/`.
 
@@ -146,6 +173,7 @@ If the course name is not explicit, derive it from the approved subject or ask t
 The curriculum and learning structure.
 
 - Subject and student information
+- Content depth level (Overview / Core / Deep)
 - Complete topic and lesson structure
 - Learning path overview
 - Student preferences
@@ -181,6 +209,7 @@ This document is updated continuously by teaching agents. Only the Progress sect
 
 - Never infer the study subject
 - Never infer missing topics or lessons
+- Never infer content depth — always ask in Step 5 before final approval
 - Never teach or provide explanations of the subject matter
 - Never skip validation steps
 - Always refine through conversation
@@ -195,6 +224,7 @@ This document is updated continuously by teaching agents. Only the Progress sect
 
 **study_plan.md** (Immutable after approval)
 - Curriculum structure
+- Content depth level
 - All topics and lessons
 - Student preferences and scope
 

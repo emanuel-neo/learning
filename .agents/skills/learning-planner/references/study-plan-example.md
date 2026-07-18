@@ -2,6 +2,7 @@
 
 **Created:** 2026-07-02  
 **Student Level:** Beginner  
+**Content Depth:** Core  
 **Final Goal:** Become capable of developing backend services using Go
 
 ---
@@ -111,6 +112,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ## Notes
 
+- Content depth: Core — working competence for typical backend tasks, not exhaustive language mastery
 - No concurrency or HTTP topics in this plan (advanced follow-up)
 - Focus on language fundamentals only
 - Projects: Build a CLI calculator (Phase 2), Todo manager (Phase 4)

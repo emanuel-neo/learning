@@ -42,7 +42,25 @@
 
 ---
 
+## Content Depth (Step 5)
+
+**Question:** "Qual nível de aprofundamento você quer neste plano?"
+
+| Choice | Typical adjustment |
+|--------|--------------------|
+| Overview | Merge small lessons; drop optional/advanced lessons; keep objectives conceptual |
+| Core | Keep the validated lesson list; only fix clear gaps |
+| Deep | Split dense lessons; add edge-case / trade-off lessons; drop Low-importance topics if over ~20 lessons |
+
+**Do not skip Step 5.** Depth changes the plan shape — confirm adjustments before Final Approval.
+
+---
+
 ## Red Flags
+
+🚩 **Depth not chosen:**
+- Jumping from lesson validation straight to Final Approval
+- Fix: Ask Overview / Core / Deep and adjust the plan first
 
 🚩 **Plan too vague:**
 - Subject: "Programming" → Too broad

@@ -2,6 +2,7 @@
 
 **Created:** [Date]  
 **Student Level:** [Beginner/Basic/Intermediate/Advanced]  
+**Content Depth:** [Overview / Core / Deep]  
 **Final Goal:** [Professional work / Hobby / University / Interview / Certification / Build a project]
 
 ---

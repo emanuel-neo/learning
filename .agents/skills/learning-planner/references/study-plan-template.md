@@ -2,6 +2,7 @@
 
 **Criado em:** [Data]  
 **Nível do estudante:** [Iniciante/Básico/Intermediário/Avançado]  
+**Profundidade do conteúdo:** [Visão geral / Núcleo / Aprofundado]  
 **Meta final:** [Trabalho profissional / Hobby / Universidade / Entrevista / Certificação / Construir um projeto]
 
 ---
@@ -64,6 +65,7 @@ Resumo em um parágrafo sobre o que será aprendido e por que.
 
 ## Observações
 
+- Nível de profundidade escolhido e o que ele inclui/exclui
 - Qualquer consideração especial
 - Caminhos alternativos (se aplicável)
 - Limites de escopo (o que não será incluído)
