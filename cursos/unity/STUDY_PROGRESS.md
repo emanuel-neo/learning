@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 14% (10/71 lições) |
+| **Progresso Geral** | 15% (11/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 2: Introdução à Engine Unity |
-| **Lição Atual** | 2.3 — Components (Transform, Renderer, Collider) |
-| **Última Atualização** | 2026-07-16 |
+| **Lição Atual** | 2.4 — Scripts e MonoBehaviour |
+| **Última Atualização** | 2026-07-20 |
 
 ---
 
@@ -35,14 +35,14 @@
 ### Tópico 2: Introdução à Engine Unity
 - [x] Lição 2.1 — Interface e navegação
 - [x] Lição 2.2 — Scenes, GameObjects, Hierarchy
-- [ ] Lição 2.3 — Components (Transform, Renderer, Collider)
+- [x] Lição 2.3 — Components (Transform, Renderer, Collider)
 - [ ] Lição 2.4 — Scripts e MonoBehaviour
 - [ ] Lição 2.5 — Lifecycle (Awake, Start, Update)
 - [ ] Lição 2.6 — Prefabs
 - [ ] Lição 2.7 — Input básico
 - [ ] Lição 2.8 — Tags, Layers, Find/GetComponent
 
-**Status:** 25% (2/8 lições)
+**Status:** 38% (3/8 lições)
 
 ### Tópico 3: Networking e WebSocket
 - [ ] Lição 3.1 — Conceitos de networking e WebSocket
@@ -148,6 +148,7 @@
 | 2026-07-16 | Tópico 1: Fundamentos de C# | 1.8 — Async/Await em C# | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-16 | Tópico 2: Introdução à Engine Unity | 2.1 — Interface e navegação | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-16 | Tópico 2: Introdução à Engine Unity | 2.2 — Scenes, GameObjects, Hierarchy | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-20 | Tópico 2: Introdução à Engine Unity | 2.3 — Components (Transform, Renderer, Collider) | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -156,10 +157,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 2: Introdução à Engine Unity |
-| **Lição** | 2.3 — Components (Transform, Renderer, Collider) |
+| **Lição** | 2.4 — Scripts e MonoBehaviour |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 2.2 — Scenes, GameObjects, Hierarchy |
-| **Objetivo** | Usar componentes essenciais |
+| **Pré-requisitos** | Lição 2.3 — Components (Transform, Renderer, Collider) |
+| **Objetivo** | Criar scripts Unity e entender o padrão MonoBehaviour |
 
 ---
 
@@ -176,6 +177,7 @@
 - Lição 1.8 concluída — Task, async/await, exceções assíncronas e padrões de I/O
 - Lição 2.1 concluída — painéis do Editor, Scene vs Game, Project vs Hierarchy, navegação e Play Mode
 - Lição 2.2 concluída — Scenes, GameObjects, Hierarchy, empties como âncoras e pai/filho
+- Lição 2.3 concluída — Components: Transform, Renderer, Collider; local vs world; gizmos
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -184,6 +186,7 @@
 - Exercício FakeGameServer/GameClient (async handshake) — resposta incluída no snapshot
 - Exercício exploração do Editor (Cube/Sphere/Main Camera/pasta Art) — resposta incluída no snapshot
 - Exercício hierarquia CardTable (Environment/Gameplay/âncoras) — resposta incluída no snapshot
+- Exercício CardProxy (Transform/Renderer/Collider sob HandAnchor) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -192,7 +195,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 2.3 (Components: Transform, Renderer, Collider)
+1. **Imediatamente:** Começar Lição 2.4 (Scripts e MonoBehaviour)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento
@@ -224,4 +227,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-16
+**Última atualização:** 2026-07-20
