@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 18% (13/71 lições) |
+| **Progresso Geral** | 20% (14/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 2: Introdução à Engine Unity |
-| **Lição Atual** | 2.6 — Prefabs |
+| **Lição Atual** | 2.7 — Input básico |
 | **Última Atualização** | 2026-07-21 |
 
 ---
@@ -38,11 +38,11 @@
 - [x] Lição 2.3 — Components (Transform, Renderer, Collider)
 - [x] Lição 2.4 — Scripts e MonoBehaviour
 - [x] Lição 2.5 — Lifecycle (Awake, Start, Update)
-- [ ] Lição 2.6 — Prefabs
+- [x] Lição 2.6 — Prefabs
 - [ ] Lição 2.7 — Input básico
 - [ ] Lição 2.8 — Tags, Layers, Find/GetComponent
 
-**Status:** 63% (5/8 lições)
+**Status:** 75% (6/8 lições)
 
 ### Tópico 3: Networking e WebSocket
 - [ ] Lição 3.1 — Conceitos de networking e WebSocket
@@ -151,6 +151,7 @@
 | 2026-07-20 | Tópico 2: Introdução à Engine Unity | 2.3 — Components (Transform, Renderer, Collider) | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-20 | Tópico 2: Introdução à Engine Unity | 2.4 — Scripts e MonoBehaviour | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-21 | Tópico 2: Introdução à Engine Unity | 2.5 — Lifecycle (Awake, Start, Update) | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-21 | Tópico 2: Introdução à Engine Unity | 2.6 — Prefabs | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -159,10 +160,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 2: Introdução à Engine Unity |
-| **Lição** | 2.6 — Prefabs |
+| **Lição** | 2.7 — Input básico |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 2.5 — Lifecycle (Awake, Start, Update) |
-| **Objetivo** | Criar templates de objetos (base para cartas) |
+| **Pré-requisitos** | Lição 2.6 — Prefabs |
+| **Objetivo** | Capturar entrada do jogador (teclado e mouse) |
 
 ---
 
@@ -182,6 +183,7 @@
 - Lição 2.3 concluída — Components: Transform, Renderer, Collider; local vs world; gizmos
 - Lição 2.4 concluída — Scripts, MonoBehaviour, SerializeField, instâncias vs cena vs runtime
 - Lição 2.5 concluída — Lifecycle: Awake, Start, Update, LateUpdate; setup vs loop
+- Lição 2.6 concluída — Prefabs, instâncias, overrides e Instantiate básico
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -193,6 +195,7 @@
 - Exercício CardProxy (Transform/Renderer/Collider sob HandAnchor) — resposta incluída no snapshot
 - Exercício CardProxy script (SerializeField + Inspector) — resposta incluída no snapshot
 - Exercício CardProxy lifecycle (Awake/Start, sem Update) — resposta incluída no snapshot
+- Exercício Prefab CardProxy (duas instâncias + mudança estrutural) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -201,7 +204,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 2.6 (Prefabs e reutilização)
+1. **Imediatamente:** Começar Lição 2.7 (Input básico — teclado e mouse)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento
