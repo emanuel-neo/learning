@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 20% (14/71 lições) |
+| **Progresso Geral** | 21% (15/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 2: Introdução à Engine Unity |
-| **Lição Atual** | 2.7 — Input básico |
+| **Lição Atual** | 2.8 — Tags, Layers, Find/GetComponent |
 | **Última Atualização** | 2026-07-21 |
 
 ---
@@ -39,10 +39,10 @@
 - [x] Lição 2.4 — Scripts e MonoBehaviour
 - [x] Lição 2.5 — Lifecycle (Awake, Start, Update)
 - [x] Lição 2.6 — Prefabs
-- [ ] Lição 2.7 — Input básico
+- [x] Lição 2.7 — Input básico
 - [ ] Lição 2.8 — Tags, Layers, Find/GetComponent
 
-**Status:** 75% (6/8 lições)
+**Status:** 88% (7/8 lições)
 
 ### Tópico 3: Networking e WebSocket
 - [ ] Lição 3.1 — Conceitos de networking e WebSocket
@@ -152,6 +152,7 @@
 | 2026-07-20 | Tópico 2: Introdução à Engine Unity | 2.4 — Scripts e MonoBehaviour | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-21 | Tópico 2: Introdução à Engine Unity | 2.5 — Lifecycle (Awake, Start, Update) | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-21 | Tópico 2: Introdução à Engine Unity | 2.6 — Prefabs | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-21 | Tópico 2: Introdução à Engine Unity | 2.7 — Input básico | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -160,10 +161,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 2: Introdução à Engine Unity |
-| **Lição** | 2.7 — Input básico |
+| **Lição** | 2.8 — Tags, Layers, Find/GetComponent |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 2.6 — Prefabs |
-| **Objetivo** | Capturar entrada do jogador (teclado e mouse) |
+| **Pré-requisitos** | Lição 2.7 — Input básico |
+| **Objetivo** | Organizar e encontrar GameObjects |
 
 ---
 
@@ -184,6 +185,7 @@
 - Lição 2.4 concluída — Scripts, MonoBehaviour, SerializeField, instâncias vs cena vs runtime
 - Lição 2.5 concluída — Lifecycle: Awake, Start, Update, LateUpdate; setup vs loop
 - Lição 2.6 concluída — Prefabs, instâncias, overrides e Instantiate básico
+- Lição 2.7 concluída — Input clássico (GetKeyDown/GetMouseButtonDown), mousePosition e Play Mode
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -196,6 +198,7 @@
 - Exercício CardProxy script (SerializeField + Inspector) — resposta incluída no snapshot
 - Exercício CardProxy lifecycle (Awake/Start, sem Update) — resposta incluída no snapshot
 - Exercício Prefab CardProxy (duas instâncias + mudança estrutural) — resposta incluída no snapshot
+- Exercício PlayerIntentInput (Space/cliques/Escape + posição de tela) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - (Nenhuma registrada)
@@ -204,7 +207,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 2.7 (Input básico — teclado e mouse)
+1. **Imediatamente:** Começar Lição 2.8 (Tags, Layers, Find/GetComponent)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento
