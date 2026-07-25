@@ -90,12 +90,64 @@ Wait for feedback.
 
 For every topic, generate lessons.
 
-**Each lesson contains:**
+**Each lesson must internally contain:**
 - Title
 - Short description (1-2 sentences)
 - Learning objective
+- Primary Bloom level
+- Instructional rationale: why the lesson is necessary for the final course objective
 
 Keep lessons small—each should fit a single learning session (typically 30-60 minutes).
+
+### Pedagogical Refinement
+
+After generating the lessons and before presenting them for validation, refine the curriculum using Backward Design and Bloom's Taxonomy. These principles may improve sequencing and lesson boundaries, but must never add, remove, or otherwise change the approved course scope.
+
+#### Backward Design
+
+Start from the student's approved final goal:
+
+1. State the concrete capability the student should have after the course.
+2. Determine what evidence would demonstrate that capability.
+3. Verify which lessons progressively build the required knowledge and skills.
+
+For every lesson, ask: **"Why does the student need this lesson to reach the final goal?"**
+
+- Remove a lesson when it does not support the final capability.
+- Merge lessons when they are redundant or inseparable within one learning session.
+- Split a lesson when it introduces too many independent concepts for one session.
+- Preserve every approved topic and scope boundary while refining the lesson structure.
+
+#### Bloom's Taxonomy
+
+Assign one primary cognitive objective to each lesson:
+
+| Level | Typical objective |
+|-------|-------------------|
+| Remember | Recall terminology and facts |
+| Understand | Explain concepts in the student's own words |
+| Apply | Use knowledge in practical situations |
+| Analyze | Compare, classify, and reason about alternatives |
+| Evaluate | Make decisions and justify choices |
+| Create | Design or build something new |
+
+Prefer a gradual cognitive evolution from foundational recall and understanding toward application, analysis, evaluation, and creation. Do not require Analyze, Evaluate, or Create before the student has sufficient Understanding and Application.
+
+### Internal Curriculum Validation
+
+Before showing the lesson list to the student, verify:
+
+- Lessons progress from simple to complex.
+- The Bloom progression is coherent rather than mechanically sequential.
+- Every lesson supports the approved final learning outcome.
+- No lesson exists only because it is commonly taught.
+- There are no unnecessary repetitions.
+- Prerequisites appear before dependent lessons.
+- Lesson additions, removals, merges, and splits remain within the approved topic scope.
+
+Only show the student each lesson's title, short description, and learning objective. Keep the Bloom level and instructional rationale as internal planning metadata.
+
+For examples of applying these principles to different curricula, read `references/pedagogical-planning-examples.md` when lesson sequencing or cognitive progression is unclear.
 
 Ask for validation again:
 - Remove lessons?
