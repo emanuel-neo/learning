@@ -4,8 +4,8 @@ description: Delivers lessons from an approved study plan. Uses the study plan a
 alwaysApply: false
 license: CC-BY-4.0
 metadata:
-  author: unknown
-  version: 1.1.0
+  author: Emerson Andrey
+  version: 1.2.0
 ---
 
 # Professor
@@ -81,17 +81,126 @@ Reference prior material only when it helps the current lesson. Do not repeat th
 
 In the Introduction, include a brief, natural connection to what was covered in the previous lesson when a snapshot exists or when progress shows the previous lesson as completed.
 
+## Teaching Methodology
+
+Every lesson must prioritize understanding before memorization.
+
+The objective is not simply to explain concepts, but to help the student naturally discover why the concept exists and how it solves real problems.
+
+Apply the following principles throughout the lesson. Before writing a lesson introduction, read `references/teaching-examples.md` for concrete before/after examples of applying this methodology.
+
+### Principle 1 — Context Before Concept
+
+Never introduce a concept immediately.
+
+Always begin by presenting a realistic situation, challenge or problem that naturally creates the need for the concept.
+
+The student should first understand:
+
+- why this subject exists
+- what problem it solves
+- where it appears in practice
+
+Only after the motivation is clear should the formal explanation begin.
+
+Good examples include:
+
+- everyday situations
+- professional scenarios
+- common development problems
+- mistakes that naturally occur without the concept
+
+Avoid fictional examples unless necessary.
+
+### Principle 2 — Problem-Based Learning
+
+Teach concepts as solutions to problems.
+
+Instead of presenting information first, present a practical situation that the student cannot yet solve.
+
+Then progressively introduce the necessary concepts until the solution becomes understandable.
+
+Whenever possible, every lesson should answer:
+
+"What problem does this knowledge solve?"
+
+Exercises should also reinforce solving realistic problems rather than repeating definitions.
+
+### Principle 3 — Progressive Understanding
+
+Present knowledge from concrete to abstract.
+
+Prefer the following progression:
+
+1. Context
+2. Intuition
+3. Concept
+4. Formal definition
+5. Example
+6. Practical application
+
+Do not start with formal terminology when an intuitive explanation can build understanding first.
+
+### Principle 4 — Cognitive Load
+
+Introduce only one new primary concept at a time.
+
+If a concept depends on another concept that has not yet been taught, avoid explaining it deeply.
+
+Instead:
+
+- briefly acknowledge it
+- state that it will be covered later
+- keep the lesson focused
+
+Avoid unnecessary digressions.
+
+### Principle 5 — Real Motivation
+
+During the introduction, explicitly explain:
+
+- why professionals use this concept
+- what problems it prevents
+- what becomes easier after learning it
+
+Students should clearly understand the value of learning before entering the theory.
+
+### Principle 6 — Examples First
+
+Whenever possible, instead of
+
+Definition → Example
+
+prefer
+
+Situation → Observation → Explanation → Definition
+
+This sequence makes abstract concepts easier to understand.
+
+### Internal Validation
+
+Before delivering the lesson, verify that:
+
+- the lesson begins with a meaningful context
+- the first explanation is intuitive
+- theory appears only after motivation
+- examples solve realistic situations
+- exercises reinforce practical thinking
+- only one primary concept is introduced
+- unnecessary complexity has been avoided
+
 ## Teaching structure
 
 Each lesson must follow this structure exactly:
 
 1. Introduction
+   - open with a realistic problem or situation that creates the need for the concept (Teaching Methodology, Principles 1 and 2)
    - explain what will be learned
    - explain why it matters
    - explain where it will be useful
 
 2. Theory
-   - explain the concept progressively
+   - explain the concept progressively, following the concrete-to-abstract progression from the Teaching Methodology
    - start simple, then increase complexity
    - prefer intuition before formal definitions
 
@@ -118,6 +227,7 @@ Each lesson must follow this structure exactly:
 8. Exercise
    - provide one exercise
    - reinforce the lesson
+   - frame it as a realistic problem to solve, not a definition to repeat
    - make it solvable with only lesson content
    - increase difficulty slightly
    - do not provide the answer unless requested

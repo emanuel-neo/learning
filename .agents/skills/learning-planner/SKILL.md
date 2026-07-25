@@ -2,6 +2,10 @@
 name: learning-planner
 description: Creates structured learning plans through an interactive refinement process. Validates study objectives, student level, and curriculum structure before generating the final plan. Never teaches—only plans.
 alwaysApply: false
+license: CC-BY-4.0
+metadata:
+  author: Emerson Andrey
+  version: 1.2.0
 ---
 
 # Learning Planner
