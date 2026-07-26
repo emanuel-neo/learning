@@ -161,6 +161,7 @@
 | 2026-07-25 | Tópico 3: Networking e WebSocket | 3.2 — Biblioteca WebSocket em C# | 🔄 Reopened | Reinício solicitado a partir da 3.2 |
 | 2026-07-25 | Tópico 3: Networking e WebSocket | 3.2 — Biblioteca WebSocket em C# | ✅ Completed | Reensino concluído; snapshot salvo com resposta |
 | 2026-07-25 | Tópico 3: Networking e WebSocket | 3.3 — Conexão e autenticação com API | ✅ Completed | Reensino concluído; snapshot salvo com resposta |
+| 2026-07-26 | Tópico 3: Networking e WebSocket | 3.3 — Conexão e autenticação com API | 📝 Q&A | Snapshot atualizado: socket vs sessão, classes C#, loop receive, cancelamento, polling |
 
 ---
 
@@ -199,6 +200,7 @@
 - Lições 3.2 e 3.3 reabertas em 2026-07-25 — reinício a partir da 3.2
 - Lição 3.2 reensinada e concluída em 2026-07-25 — ClientWebSocket, wrapper IGameSocket (Connect/Send/Disconnect/MessageReceived), loop de receive assíncrono, WebGL vs nativo, socket em Systems/Network
 - Lição 3.3 reensinada e concluída em 2026-07-25 — login HTTP → token → WebSocket → Auth/AuthOk; conectado ≠ autenticado; sessão acima do IGameSocket; CanSendGameActions
+- Lição 3.3 Q&A (2026-07-26) — exemplo socket vs sessão; classes transporte vs AuthenticatedGameSession; loop de receive na sessão após AuthOk; cancel/close/SessionExpired; await ≠ polling
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -218,7 +220,7 @@
 - Exercício fluxo login → Auth → AuthOk / sessão vs socket / AuthFail token_expired — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
-- (Nenhuma registrada)
+- 3.3 — Onde mora o loop de receive (socket vs sessão); como quebrar o loop; dúvida se await Receive é polling (esclarecido: não é)
 
 ---
 
@@ -256,4 +258,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-25
+**Última atualização:** 2026-07-26

@@ -240,3 +240,208 @@ Na **camada de sessão acima** do `IGameSocket` (ex.: `SessionAuth`), não no `N
 **Deve:** marcar sessão como não autenticada; informar o jogador; pedir novo login (ou refresh de token); opcionalmente desconectar o socket limpo.
 
 **Não deve:** liberar a mesa; continuar enviando `PlayCard`; fingir que `IsConnected` resolve o problema.
+
+---
+
+## 10. Perguntas e respostas da sessão
+
+### 10.1 Exemplo concreto: socket vs sessão auth
+
+Fluxo de uma partida:
+
+1. **Login (HTTP)** — ainda sem socket:
+
+```text
+POST https://api.meu-jogo.com/login
+{ "username": "ana", "password": "..." }
+
+→ { "accessToken": "eyJhbGciOi..." }
+```
+
+2. **Abre o canal (transporte)** — `IsConnected = true`, mas ainda **não** é sessão de jogo:
+
+```text
+ConnectAsync("wss://api.meu-jogo.com/ws")
+→ WebSocket State = Open
+```
+
+O cabo existe. O servidor ainda **não** amarrou esse cabo à jogadora Ana.
+
+3. **Auth (padrão mensagem)** — prova a identidade:
+
+```text
+Cliente → { "type": "Auth", "token": "eyJhbGciOi..." }
+Servidor → { "type": "AuthOk", "playerId": "p1", "matchId": "m42" }
+```
+
+Agora: `IsAuthenticated = true`. Esse socket = Ana na partida `m42`.
+
+4. **Só então jogar:**
+
+```text
+Cliente → { "type": "PlayCard", "cardId": "c12" }
+Servidor → { "type": "CardPlayed", ... }
+```
+
+Se no passo 3 viesse `AuthFail`, o socket poderia até continuar aberto (`IsConnected`), mas **não** haveria sessão (`IsAuthenticated = false`) — e o cliente não deveria mandar `PlayCard`.
+
+**Resumo:** o socket é o **canal**; a sessão auth é o **“este canal é a Ana na partida m42”**.
+
+### 10.2 Duas classes C#: transporte vs sessão
+
+**Só socket (`IsConnected`):**
+
+```csharp
+public class GameWebSocketClient : IGameSocket
+{
+    private ClientWebSocket _ws = new ClientWebSocket();
+
+    public bool IsConnected =>
+        _ws.State == WebSocketState.Open;
+
+    public async Task ConnectAsync(string url)
+    {
+        await _ws.ConnectAsync(new Uri(url), CancellationToken.None);
+        // Canal aberto. Ainda NÃO sabemos quem é o jogador.
+    }
+
+    public async Task SendTextAsync(string text) { /* SendAsync... */ }
+    public async Task<string> ReceiveTextAsync() { /* ReceiveAsync... */ return ""; }
+    public async Task CloseAsync() { /* CloseAsync... */ }
+}
+```
+
+**Socket + sessão auth (`IsConnected` e `IsAuthenticated`):**
+
+```csharp
+public class AuthenticatedGameSession // ~ SessionAuth da aula
+{
+    private readonly IGameSocket _socket;
+    public bool IsConnected => _socket.IsConnected;
+    public bool IsAuthenticated { get; private set; }
+
+    public AuthenticatedGameSession(IGameSocket socket) => _socket = socket;
+
+    public async Task ConnectAndAuthAsync(string wsUrl, string token)
+    {
+        IsAuthenticated = false;
+
+        await _socket.ConnectAsync(wsUrl); // transporte
+
+        await _socket.SendTextAsync(
+            "{\"type\":\"Auth\",\"token\":\"" + token + "\"}");
+
+        string reply = await _socket.ReceiveTextAsync();
+
+        if (reply.Contains("AuthOk")) // didático; na 3.4 parseia JSON de verdade
+            IsAuthenticated = true;
+        else
+        {
+            await _socket.CloseAsync();
+            throw new Exception("Auth falhou");
+        }
+    }
+}
+```
+
+Diferença: a primeira classe só abre o canal; a segunda **só marca autenticação depois do `AuthOk`**.
+
+### 10.3 Onde fica o loop de recebimento?
+
+O **receive bruto** (ler bytes/texto) fica no **socket**. O **loop de mensagens de jogo** só começa **depois do auth**, na **sessão** (ou no orquestrador que ela dispara).
+
+```csharp
+public class AuthenticatedGameSession
+{
+    private readonly IGameSocket _socket;
+    private CancellationTokenSource _cts;
+    public bool IsAuthenticated { get; private set; }
+
+    public AuthenticatedGameSession(IGameSocket socket) => _socket = socket;
+
+    public async Task ConnectAndAuthAsync(string wsUrl, string token)
+    {
+        IsAuthenticated = false;
+        await _socket.ConnectAsync(wsUrl);
+
+        await _socket.SendTextAsync(
+            "{\"type\":\"Auth\",\"token\":\"" + token + "\"}");
+
+        string reply = await _socket.ReceiveTextAsync(); // receive pontual (auth)
+        if (!reply.Contains("AuthOk"))
+        {
+            await _socket.CloseAsync();
+            throw new Exception("Auth falhou");
+        }
+
+        IsAuthenticated = true;
+        _cts = new CancellationTokenSource();
+        _ = RunGameReceiveLoopAsync(_cts.Token); // loop de jogo sobe AQUI
+    }
+
+    private async Task RunGameReceiveLoopAsync(CancellationToken ct)
+    {
+        while (_socket.IsConnected && IsAuthenticated && !ct.IsCancellationRequested)
+        {
+            string json = await _socket.ReceiveTextAsync(); // usa o socket
+            // na 3.4: parsear type e despachar (CardPlayed, etc.)
+            HandleGameMessage(json);
+        }
+    }
+
+    private void HandleGameMessage(string json) { /* depois */ }
+}
+```
+
+`GameWebSocketClient` = **como** ler; `AuthenticatedGameSession` / `SessionAuth` = **quando** ficar em loop de partida (só com `IsAuthenticated`).
+
+### 10.4 Como quebrar o loop em falha? O `while` gasta CPU?
+
+Não: o `await ReceiveTextAsync()` **suspende** a `Task` até chegar mensagem, fechar o socket ou dar erro. Enquanto espera, **não** gasta CPU em busy-wait. A condição do `while` só é reavaliada **depois** de cada receive (ou cancelamento).
+
+**Como quebrar o loop:**
+
+1. **Cancelar** — sair da partida / logout: `_cts.Cancel()` + `CloseAsync()`.
+2. **Fechar o socket** — rede caiu ou auth inválida: `CloseAsync()` → próximo receive falha / `IsConnected` vira false.
+3. **Mensagem do servidor** — ex.: `SessionExpired` → `IsAuthenticated = false`, cancelar e fechar.
+
+Padrão com `try/catch/finally`:
+
+```csharp
+private async Task RunGameReceiveLoopAsync(CancellationToken ct)
+{
+    try
+    {
+        while (_socket.IsConnected && IsAuthenticated && !ct.IsCancellationRequested)
+        {
+            string json = await _socket.ReceiveTextAsync();
+            HandleGameMessage(json);
+        }
+    }
+    catch (OperationCanceledException) { /* saída pedida */ }
+    catch (WebSocketException) { /* queda de rede / close */ }
+    finally
+    {
+        IsAuthenticated = false;
+        // avisar UI / marcar desconectado (ideia da 3.5)
+    }
+}
+```
+
+### 10.5 Isso não seria polling?
+
+**Não.** Polling seria “tem algo?” a cada X ms / frame. O loop da aula é **espera bloqueante assíncrona**: uma iteração só avança quando `ReceiveAsync` completa (mensagem, close ou erro).
+
+| | Polling | `await ReceiveAsync` |
+|--|---------|----------------------|
+| Ideia | “Tem algo?” periodicamente | “Me avisa quando chegar” |
+| CPU | Acorda e checa várias vezes | Fica **suspenso** até I/O |
+
+Exemplo de polling (o que **não** é o nosso caso):
+
+```csharp
+while (true) {
+    if (TryGetMessage(out var msg)) Handle(msg);
+    await Task.Delay(50); // ficar perguntando
+}
+```
