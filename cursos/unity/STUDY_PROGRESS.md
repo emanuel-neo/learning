@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 31% (22/71 lições) |
+| **Progresso Geral** | 32% (23/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 3: Networking e WebSocket |
-| **Lição Atual** | 3.7 — Resiliência e reconexão |
+| **Lição Atual** | 3.8 — Debugging de comunicação |
 | **Última Atualização** | 2026-07-28 |
 
 ---
@@ -51,10 +51,10 @@
 - [x] Lição 3.4 — Envio e recebimento de mensagens
 - [x] Lição 3.5 — Tratamento de eventos de conexão
 - [x] Lição 3.6 — Sincronização de estado
-- [ ] Lição 3.7 — Resiliência e reconexão
+- [x] Lição 3.7 — Resiliência e reconexão
 - [ ] Lição 3.8 — Debugging de comunicação
 
-**Status:** 75% (6/8 lições)
+**Status:** 88% (7/8 lições)
 
 ### Tópico 4: Renderização 3D e Estilo PSX
 - [ ] Lição 4.1 — Câmeras 3D
@@ -165,6 +165,7 @@
 | 2026-07-26 | Tópico 3: Networking e WebSocket | 3.4 — Envio e recebimento de mensagens | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-28 | Tópico 3: Networking e WebSocket | 3.5 — Tratamento de eventos de conexão | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-28 | Tópico 3: Networking e WebSocket | 3.6 — Sincronização de estado do jogo | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-28 | Tópico 3: Networking e WebSocket | 3.7 — Resiliência e reconexão automática | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -173,10 +174,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 3: Networking e WebSocket |
-| **Lição** | 3.7 — Resiliência e reconexão automática |
+| **Lição** | 3.8 — Debugging de comunicação |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 3.6 — Sincronização de estado do jogo |
-| **Objetivo** | Recuperação de falhas de rede |
+| **Pré-requisitos** | Lição 3.7 — Resiliência e reconexão automática |
+| **Objetivo** | Inspecionar mensagens WebSocket |
 
 ---
 
@@ -207,6 +208,7 @@
 - Lição 3.4 concluída — serializar/desserializar JSON; envelope com `type`; MessageCodec acima do IGameSocket; evitar Contains/colagem de string
 - Lição 3.5 concluída — estados de conexão (Disconnected/Connecting/Connected/Ready); eventos Connected/Disconnected/ConnectionError; autenticado ≠ canal vivo; reconnect = Connect + Auth; AuthFail ≠ disconnect
 - Lição 3.6 concluída — MatchState como espelho local; intenção ≠ estado confirmado; eventos incrementais vs snapshot; conservador vs otimista; view reflete o modelo
+- Lição 3.7 concluída — reconexão automática com backoff e limite; política descartar no buraco; snapshot pós-Auth antes de liberar jogadas; IsMatchSynced
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -227,6 +229,7 @@
 - Exercício serialize/deserialize PlayCard + roteamento por `type` / MessageCodec — resposta incluída no snapshot
 - Exercício queda de rede em Ready / Disconnected / CanSendGameActions / AuthFail ≠ disconnect / sequência de reconnect — resposta incluída no snapshot
 - Exercício sincronização CardPlayed/TurnChanged / caminho codec→estado→view / rollback otimista / snapshot pós-reconnect — resposta incluída no snapshot
+- Exercício resiliência: descartar cliques no buraco / sequência reconnect+Auth+snapshot / backoff / risco sem snapshot — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - 3.3 — Onde mora o loop de receive (socket vs sessão); como quebrar o loop; dúvida se await Receive é polling (esclarecido: não é)
@@ -235,7 +238,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 3.7 (Resiliência e reconexão automática)
+1. **Imediatamente:** Começar Lição 3.8 (Debugging de comunicação)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento do contrato de eventos
@@ -267,4 +270,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-28 (lição 3.6 concluída)
+**Última atualização:** 2026-07-28 (lição 3.7 concluída)
