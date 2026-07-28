@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 28% (20/71 lições) |
+| **Progresso Geral** | 30% (21/71 lições) |
 | **Fase Atual** | Phase 1: Fundamentos |
 | **Tópico Atual** | Tópico 3: Networking e WebSocket |
-| **Lição Atual** | 3.5 — Tratamento de eventos de conexão |
-| **Última Atualização** | 2026-07-26 |
+| **Lição Atual** | 3.6 — Sincronização de estado |
+| **Última Atualização** | 2026-07-28 |
 
 ---
 
@@ -49,12 +49,12 @@
 - [x] Lição 3.2 — Biblioteca WebSocket em C#
 - [x] Lição 3.3 — Conexão e autenticação
 - [x] Lição 3.4 — Envio e recebimento de mensagens
-- [ ] Lição 3.5 — Tratamento de eventos de conexão
+- [x] Lição 3.5 — Tratamento de eventos de conexão
 - [ ] Lição 3.6 — Sincronização de estado
 - [ ] Lição 3.7 — Resiliência e reconexão
 - [ ] Lição 3.8 — Debugging de comunicação
 
-**Status:** 50% (4/8 lições)
+**Status:** 63% (5/8 lições)
 
 ### Tópico 4: Renderização 3D e Estilo PSX
 - [ ] Lição 4.1 — Câmeras 3D
@@ -163,6 +163,7 @@
 | 2026-07-25 | Tópico 3: Networking e WebSocket | 3.3 — Conexão e autenticação com API | ✅ Completed | Reensino concluído; snapshot salvo com resposta |
 | 2026-07-26 | Tópico 3: Networking e WebSocket | 3.3 — Conexão e autenticação com API | 📝 Q&A | Snapshot atualizado: socket vs sessão, classes C#, loop receive, cancelamento, polling |
 | 2026-07-26 | Tópico 3: Networking e WebSocket | 3.4 — Envio e recebimento de mensagens | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-07-28 | Tópico 3: Networking e WebSocket | 3.5 — Tratamento de eventos de conexão | ✅ Completed | Lesson snapshot saved with exercise answer |
 
 ---
 
@@ -171,10 +172,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 3: Networking e WebSocket |
-| **Lição** | 3.5 — Tratamento de eventos de conexão |
+| **Lição** | 3.6 — Sincronização de estado do jogo |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Lição 3.4 — Envio e recebimento de mensagens |
-| **Objetivo** | Lidar com connect/disconnect/reconnect |
+| **Pré-requisitos** | Lição 3.5 — Tratamento de eventos de conexão |
+| **Objetivo** | Manter estado atualizado com servidor |
 
 ---
 
@@ -203,6 +204,7 @@
 - Lição 3.3 reensinada e concluída em 2026-07-25 — login HTTP → token → WebSocket → Auth/AuthOk; conectado ≠ autenticado; sessão acima do IGameSocket; CanSendGameActions
 - Lição 3.3 Q&A (2026-07-26) — exemplo socket vs sessão; classes transporte vs AuthenticatedGameSession; loop de receive na sessão após AuthOk; cancel/close/SessionExpired; await ≠ polling
 - Lição 3.4 concluída — serializar/desserializar JSON; envelope com `type`; MessageCodec acima do IGameSocket; evitar Contains/colagem de string
+- Lição 3.5 concluída — estados de conexão (Disconnected/Connecting/Connected/Ready); eventos Connected/Disconnected/ConnectionError; autenticado ≠ canal vivo; reconnect = Connect + Auth; AuthFail ≠ disconnect
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -221,6 +223,7 @@
 - Exercício IGameSocket / wrapper vs CardProxy / WebGL / conectado ≠ autenticado — resposta incluída no snapshot
 - Exercício fluxo login → Auth → AuthOk / sessão vs socket / AuthFail token_expired — resposta incluída no snapshot
 - Exercício serialize/deserialize PlayCard + roteamento por `type` / MessageCodec — resposta incluída no snapshot
+- Exercício queda de rede em Ready / Disconnected / CanSendGameActions / AuthFail ≠ disconnect / sequência de reconnect — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - 3.3 — Onde mora o loop de receive (socket vs sessão); como quebrar o loop; dúvida se await Receive é polling (esclarecido: não é)
@@ -229,7 +232,7 @@
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 3.5 (Tratamento de eventos de conexão)
+1. **Imediatamente:** Começar Lição 3.6 (Sincronização de estado do jogo)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Conectar com time de backend para alinhamento do contrato de eventos
@@ -261,4 +264,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-26 (lição 3.4 concluída)
+**Última atualização:** 2026-07-28 (lição 3.5 concluída)
