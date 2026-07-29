@@ -1,6 +1,3 @@
-Lembrar de mencionar um caso de sucesso, a evolução do sistema para versão 84 e conteinerização assim dando proximo desafio da empresa e salvando o mundo
-
-
 # Mentalidade ::
 
 - Construção de software escalável
@@ -45,14 +42,14 @@ O que me motivou a participar do processo do PagBank foi justamente encontrar um
 A estrutura continua praticamente igual.
 Apenas enfatize o que conversa com a vaga.
 
-# Really
+# Really (Cliente de intercambio)
 
 Destaque
 - APIs
 - Segurança
 - Criptografia
 
-# Sicap
+# Sicap (Software educacional)
 
 Destaque
 - Performance
@@ -60,14 +57,14 @@ Destaque
 - Arquitetura
 - Trabalho em equipe
 
-# Suporte Gerencial
+# Suporte Gerencial (Software educacional)
 
 Destaque
 - Liderança
 - Microsserviços
 - Integrações
 
-# Escudo
+# Escudo (LMS - Ensino a distância)
 
 Aqui é onde a entrevista deve ficar mais forte.
 Maior desafio
@@ -82,7 +79,7 @@ Maior desafio
 - Arquitetura de serviços
 - CI/CD
 
-# Projeto pessoal
+# Projeto pessoal (Card Game Multiplayer)
 
 Esse projeto agora vale muito mais.
 Fale bastante dele.
@@ -119,21 +116,17 @@ Quero me consolidar como engenheiro backend especializado em Java, arquitetura d
 
 # Maior desafio recente?
 
-Essa resposta conversa perfeitamente com a vaga.
-
-Estruture assim:
-
 *Situação*
 
-Tínhamos um processamento baseado em filas armazenadas em banco de dados que precisava garantir confiabilidade mesmo diante de falhas.
+Recebemos a missão de modernizar uma plataforma composta por mais de cinco módulos que utilizava uma versão muito defasada do PHP e ainda não era containerizada. O fornecedor responsável pela solução havia informado que a versão utilizada estava se tornando inviável de manter, trazendo riscos de segurança, manutenção e dificultando a evolução do sistema.
 
 *Ação*
 
-Projetei uma solução baseada em gerenciamento de estados, publicação e consumo de eventos, além de mecanismos de rastreabilidade e observabilidade para identificar rapidamente qualquer falha.
+Planejei e participei da estratégia de modernização da plataforma, realizando a atualização de todos os módulos para a versão mais recente da linguagem, corrigindo incompatibilidades entre versões e organizando um ambiente padronizado utilizando Docker. A containerização permitiu unificar os ambientes de desenvolvimento e criar uma base preparada para futuras estratégias de escalabilidade e automação de deploy.
 
 *Resultado*
 
-Conseguimos aumentar a confiabilidade do processamento, reduzir perdas de mensagens, melhorar a manutenção do sistema e facilitar a identificação de problemas em produção.
+Conseguimos modernizar toda a plataforma sem interromper sua operação, eliminando o risco de obsolescência tecnológica, padronizando os ambientes através de containers e deixando o sistema preparado para continuar evoluindo com mais segurança, estabilidade e facilidade de manutenção.
 
 # Como trabalha em equipe?
 
