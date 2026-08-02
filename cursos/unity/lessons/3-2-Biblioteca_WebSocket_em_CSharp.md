@@ -250,3 +250,205 @@ Programar contra `IGameSocket` (e não contra `ClientWebSocket` direto na mesa).
 **4. `IsConnected == true` basta para `PlayCard`?**
 
 **Não.** Canal aberto ≠ jogador autenticado/autorizado. `IsConnected` só diz que o tubo existe. Na 3.1, jogada válida depende do servidor validar; auth entra na 3.3. Enviar `PlayCard` só porque o socket abriu é misturar "conectado" com "pronto para jogar".
+
+---
+
+## 10. Revisão no chat (2026-08-02)
+
+Conteúdo didático extraído da sessão de revisão desta aula.
+
+### 10.1 `GameWebSocketClient` (implementação simplificada)
+
+O jogo só conhece `IGameSocket`. A implementação segura o `ClientWebSocket` e o loop de receive.
+
+- `ConnectAsync` abre o tubo e **dispara** o loop (não espera o loop terminar).
+- `SendAsync` empurra texto.
+- O loop junta pedaços até `EndOfMessage` e dispara `MessageReceived`.
+- `DisconnectAsync` cancela o `CancellationToken` e fecha.
+
+```csharp
+namespace Assets.Network
+{
+    using System;
+    using System.Net.WebSockets;
+    using System.Text;
+    using System.Threading;
+    using System.Threading.Tasks;
+
+    public class GameWebSocketClient : IGameSocket
+    {
+        private ClientWebSocket _ws;
+        private CancellationTokenSource _cts;
+
+        public bool IsConnected =>
+            _ws != null && _ws.State == WebSocketState.Open;
+
+        public event Action<string> MessageReceived;
+
+        public async Task ConnectAsync(string url)
+        {
+            // Evita dois loops se Connect for chamado de novo
+            if (IsConnected)
+                await DisconnectAsync();
+
+            _ws = new ClientWebSocket();
+            _cts = new CancellationTokenSource();
+
+            await _ws.ConnectAsync(new Uri(url), _cts.Token);
+
+            // Dispara o loop e NÃO espera ele terminar aqui
+            _ = ReceiveLoopAsync(_cts.Token);
+        }
+
+        public async Task SendAsync(string message)
+        {
+            if (!IsConnected)
+                throw new InvalidOperationException("Socket is not connected.");
+
+            byte[] bytes = Encoding.UTF8.GetBytes(message);
+
+            await _ws.SendAsync(
+                new ArraySegment<byte>(bytes),
+                WebSocketMessageType.Text,
+                endOfMessage: true,
+                _cts.Token);
+        }
+
+        public async Task DisconnectAsync()
+        {
+            // Avisa o loop para parar
+            _cts?.Cancel();
+
+            if (_ws != null &&
+                (_ws.State == WebSocketState.Open ||
+                 _ws.State == WebSocketState.CloseReceived))
+            {
+                try
+                {
+                    await _ws.CloseAsync(
+                        WebSocketCloseStatus.NormalClosure,
+                        "client disconnect",
+                        CancellationToken.None);
+                }
+                catch
+                {
+                    // Em estudo: fechar pode falhar se a conexão já caiu
+                }
+            }
+
+            _ws?.Dispose();
+            _cts?.Dispose();
+            _ws = null;
+            _cts = null;
+        }
+
+        private async Task ReceiveLoopAsync(CancellationToken token)
+        {
+            // Buffer pequeno de propósito — mensagens grandes chegam em pedaços
+            var buffer = new byte[1024];
+            var message = new StringBuilder();
+
+            try
+            {
+                while (!token.IsCancellationRequested && IsConnected)
+                {
+                    WebSocketReceiveResult result = await _ws.ReceiveAsync(
+                        new ArraySegment<byte>(buffer),
+                        token);
+
+                    // Servidor pediu fechamento
+                    if (result.MessageType == WebSocketMessageType.Close)
+                    {
+                        await DisconnectAsync();
+                        break;
+                    }
+
+                    // Junta o pedaço de texto
+                    message.Append(Encoding.UTF8.GetString(buffer, 0, result.Count));
+
+                    // Só dispara quando a mensagem está completa
+                    if (result.EndOfMessage)
+                    {
+                        string text = message.ToString();
+                        message.Clear();
+
+                        // Entrega string crua — parse JSON é aula 3.4
+                        MessageReceived?.Invoke(text);
+                    }
+                }
+            }
+            catch (OperationCanceledException)
+            {
+                // Cancelamento esperado no Disconnect
+            }
+            catch (WebSocketException)
+            {
+                // Conexão caiu no meio do receive
+            }
+        }
+    }
+}
+```
+
+Mapeamento com a aula:
+
+| Parte | Papel |
+|--------|--------|
+| `IsConnected` | canal aberto — ainda **não** é “autenticado” |
+| `ConnectAsync` | abre e sobe o loop com `_ = ReceiveLoopAsync(...)` |
+| `ReceiveLoopAsync` | junta fragmentos até `EndOfMessage`, depois dispara o evento |
+| `MessageReceived` | o resto do jogo só escuta string |
+| `DisconnectAsync` | cancela o CTS e fecha limpo |
+
+Uso mínimo:
+
+```csharp
+IGameSocket socket = new GameWebSocketClient();
+
+socket.MessageReceived += raw =>
+{
+    // Ainda é string bruta — tipagem vem na 3.4
+    UnityEngine.Debug.Log($"Recebido: {raw}");
+};
+
+await socket.ConnectAsync("ws://localhost:8080/game");
+await socket.SendAsync("{\"type\":\"Ping\"}");
+await socket.DisconnectAsync();
+```
+
+Pontos que o esqueleto da aula omitia e esta versão deixa explícitos: guarda contra segundo connect, montagem de mensagem fragmentada e cancelamento no disconnect.
+
+### 10.2 Como funciona `public event Action<string> MessageReceived`
+
+`MessageReceived` é um **evento**: um ponto de notificação onde outros objetos se **inscrevem** para serem avisados quando chega uma mensagem.
+
+```csharp
+public event Action<string> MessageReceived;
+```
+
+- `Action<string>` — um método que recebe `string` e não devolve nada (`void`).
+- `event` — só a própria classe pode **disparar** o evento; de fora, só dá para **assinar** (`+=`) ou **desassinar** (`-=`).
+
+Quem escuta se registra assim:
+
+```csharp
+socket.MessageReceived += OnMessage;
+
+void OnMessage(string raw)
+{
+    Debug.Log(raw);
+}
+```
+
+Fluxo:
+
+1. O loop recebe texto do servidor.
+2. A classe do socket dispara: `MessageReceived?.Invoke(text);`
+3. O `?.` evita erro se ninguém estiver inscrito.
+4. Todos os métodos inscritos rodam, um após o outro, recebendo o mesmo `text`.
+
+É o padrão **publicar / assinar**: o socket publica; a mesa, o UI ou o bootstrap assinam — sem o socket conhecer esses objetos.
+
+Por que `event` e não só `Action`? Sem `event`, alguém de fora poderia fazer `socket.MessageReceived = null` e apagar todos os ouvintes. Com `event`, de fora só existem `+=` e `-=`.
+
+Ligação com a aula: o wrapper só entrega string. Quem faz `+=` decide o que fazer (log, fila, depois parse JSON na 3.4). Rede não precisa saber de carta nem de UI.
