@@ -445,3 +445,76 @@ while (true) {
     await Task.Delay(50); // ficar perguntando
 }
 ```
+
+### 10.6 Continuação prática: Access Auth + `SessionAuth`
+
+Nesta continuação alinhamos a aula ao contrato real **Access Auth**:
+
+| Etapa | Onde | Contrato |
+|-------|------|----------|
+| Login | HTTP (`HttpAccessClient` concreto, **sem** interface) | `POST /access/login` → `{ token, expiresAt }` |
+| Canal | `IGameSocket` | `ConnectAsync` em `GET /ws` |
+| Handshake | primeira mensagem WS | `access:handshake` com `{ token }` |
+| OK | evento recebido | `access:handshake_succeeded` com `{ playerId }` |
+| Jogo | só depois do OK | mensagens de duelo no mesmo socket (sem reenviar token) |
+| Refresh | HTTP + reconnect | `POST /access/refresh` → novo token; WS fecha; handshake de novo |
+
+Papéis:
+
+- `HttpAccessClient` — request/response pontual (login/refresh)
+- `IGameSocket` — tubo (Connect / Send / Disconnect / `MessageReceived`)
+- `SessionAuth` — orquestra o fluxo e só marca `IsAuthenticated` após `handshake_succeeded`; `CanSendGameActions = IsConnected && IsAuthenticated`
+
+Com `MessageReceived` (evento), o “loop” pós-auth é orientado a eventos: o receive bruto continua no socket; a sessão decide **quando** tratar a mensagem como de jogo.
+
+### 10.7 O que significa `using var`?
+
+```csharp
+using var content = new StringContent(json, Encoding.UTF8, "application/json");
+```
+
+`using var` cria a variável **e agenda `Dispose()` automático** ao sair do escopo (fim do método/bloco), inclusive se houver exceção.
+
+Equivalente explícito:
+
+```csharp
+using (var content = new StringContent(...))
+{
+    // usar content
+} // Dispose() aqui
+```
+
+### 10.8 O que é `Dispose`? Por que usar?
+
+`Dispose` diz: **“acabei de usar este objeto; libera o que ele segura fora da memória gerenciada.”**
+
+| Tipo de recurso | Exemplos | Quem limpa? |
+|-----------------|----------|-------------|
+| Gerenciado | objetos, strings, listas | GC |
+| Não gerenciado / “caros” | conexão HTTP, arquivo, handle do SO | você via `Dispose` / `using` |
+
+O GC não fecha conexões na hora certa. Classes como `StringContent` e `HttpResponseMessage` implementam `IDisposable` justamente por isso.
+
+Analogia: alugar uma mesa — o GC “limpa o salão eventualmente”; `Dispose` é **devolver a mesa agora**.
+
+No cliente HTTP da sessão, `using var` em `content` e `response` evita acumular conexões/handles a cada login/refresh.
+
+### 10.9 `Dispose` é como o `defer` do Go?
+
+Quase — a comparação correta é:
+
+| Conceito | Papel |
+|----------|--------|
+| `Dispose()` | o cleanup em si (≈ `Close()` / liberar recurso) |
+| `using` / `using var` | o mecanismo que garante chamar esse cleanup (≈ `defer`) |
+
+Em Go, `defer` agenda **qualquer** chamada ao sair da função. Em C#, `using` agenda tipicamente `Dispose()` de um `IDisposable`.
+
+```go
+defer resp.Body.Close()
+```
+
+```csharp
+using var response = await _http.PostAsync(...);
+// ao sair → response.Dispose()
+```
