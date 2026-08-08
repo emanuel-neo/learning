@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso Geral** | 34% (24/71 lições) |
+| **Progresso Geral** | 35% (25/71 lições) |
 | **Fase Atual** | Phase 2: Visual & Física |
 | **Tópico Atual** | Tópico 4: Renderização 3D e Estilo PSX |
-| **Lição Atual** | 4.1 — Câmeras 3D |
-| **Última Atualização** | 2026-07-31 |
+| **Lição Atual** | 4.2 — Modelos 3D: importação |
+| **Última Atualização** | 2026-08-08 |
 
 ---
 
@@ -57,7 +57,7 @@
 **Status:** 100% (8/8 lições)
 
 ### Tópico 4: Renderização 3D e Estilo PSX
-- [ ] Lição 4.1 — Câmeras 3D
+- [x] Lição 4.1 — Câmeras 3D
 - [ ] Lição 4.2 — Modelos 3D: importação
 - [ ] Lição 4.3 — Materiais e texturas
 - [ ] Lição 4.4 — Iluminação 3D
@@ -66,7 +66,7 @@
 - [ ] Lição 4.7 — Otimização gráfica
 - [ ] Lição 4.8 — Particle systems
 
-**Status:** 0% (0/8 lições)
+**Status:** 13% (1/8 lições)
 
 ### Tópico 5: Física em 3D
 - [ ] Lição 5.1 — Rigidbodies
@@ -167,6 +167,7 @@
 | 2026-07-28 | Tópico 3: Networking e WebSocket | 3.6 — Sincronização de estado do jogo | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-28 | Tópico 3: Networking e WebSocket | 3.7 — Resiliência e reconexão automática | ✅ Completed | Lesson snapshot saved with exercise answer |
 | 2026-07-31 | Tópico 3: Networking e WebSocket | 3.8 — Debugging de comunicação | ✅ Completed | Lesson snapshot saved with exercise answer |
+| 2026-08-08 | Tópico 4: Renderização 3D e Estilo PSX | 4.1 — Câmeras 3D | ✅ Completed | Lesson snapshot saved with exercise answer; Q&A URP Environment / Align View |
 
 ---
 
@@ -175,10 +176,10 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | 4: Renderização 3D e Estilo PSX |
-| **Lição** | 4.1 — Câmeras 3D |
+| **Lição** | 4.2 — Modelos 3D: importação |
 | **Duração Estimada** | ~45 minutos |
-| **Pré-requisitos** | Tópico 3 completo (Networking e WebSocket) |
-| **Objetivo** | Posicionar câmeras para perspectiva PSX |
+| **Pré-requisitos** | Lição 4.1 — Câmeras 3D |
+| **Objetivo** | Importar e posicionar modelos low-poly |
 
 ---
 
@@ -211,6 +212,7 @@
 - Lição 3.6 concluída — MatchState como espelho local; intenção ≠ estado confirmado; eventos incrementais vs snapshot; conservador vs otimista; view reflete o modelo
 - Lição 3.7 concluída — reconexão automática com backoff e limite; política descartar no buraco; snapshot pós-Auth antes de liberar jogadas; IsMatchSynced
 - Lição 3.8 concluída — MessageTrace (In/Out, type, estado da sessão, resumo); debug por mensagens; parse/type ausente não pode ser silencioso; Tópico 3 completo
+- Lição 4.1 concluída — Camera vs Scene View; Perspective vs Orthographic; FOV, Near/Far; CameraRig; enquadramento fixo para mesa PSX; URP: Background Type em Environment; Align View to Selected vs Align With View
 
 ### Experiência Prática
 - Exercício de modelagem Card/CreatureCard/SpellCard/Player (pendente de envio pelo estudante)
@@ -233,15 +235,17 @@
 - Exercício sincronização CardPlayed/TurnChanged / caminho codec→estado→view / rollback otimista / snapshot pós-reconnect — resposta incluída no snapshot
 - Exercício resiliência: descartar cliques no buraco / sequência reconnect+Auth+snapshot / backoff / risco sem snapshot — resposta incluída no snapshot
 - Exercício MessageTrace: caminho feliz Out/In / só Out investiga servidor / estado no log / type ausente — resposta incluída no snapshot
+- Exercício CameraRig + enquadramento mesa (Perspective, FOV, Near/Far) — resposta incluída no snapshot
 
 ### Dúvidas e Dificuldades
 - 3.3 — Onde mora o loop de receive (socket vs sessão); como quebrar o loop; dúvida se await Receive é polling (esclarecido: não é)
+- 4.1 — Clear Flags não aparecia no Inspector URP (esclarecido: Environment → Background Type)
 
 ---
 
 ## Próximos Passos Recomendados
 
-1. **Imediatamente:** Começar Lição 4.1 (Câmeras 3D)
+1. **Imediatamente:** Começar Lição 4.2 (Modelos 3D: importação)
 2. **Configuração:** Manter Unity Editor e editor de código instalados
 3. **Repositório:** Versionar o projeto Unity com Git quando começar a montar cenas
 4. **Comunicação:** Manter alinhamento de contrato de eventos com o time de backend
@@ -273,4 +277,4 @@ Após completar este plano, explorar:
 
 ---
 
-**Última atualização:** 2026-07-31 (lição 3.8 concluída; Tópico 3 completo)
+**Última atualização:** 2026-08-08 (lição 4.1 concluída; próxima 4.2)
