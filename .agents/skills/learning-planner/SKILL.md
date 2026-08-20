@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.2.0
+  version: 1.3.0
 ---
 
 # Learning Planner
@@ -74,10 +74,10 @@ Create a curriculum divided into major topics.
 
 **Each topic must contain:**
 - Name
-- Short explanation (1-2 sentences)
+- Short explanation (1-2 sentences): what the topic covers, why it exists in the path, and how its lessons connect — this is the module orientation the professor will use, not a lesson
 - Estimated importance
 
-**Do NOT create lessons yet.**
+**Do NOT create lessons yet.** Do not teach the subject. The short explanation must be usable as a map, not as instruction.
 
 Ask for validation:
 - Should any topic be removed?
@@ -175,9 +175,9 @@ Ask (present options in Portuguese in chat):
 
 | Level | When to choose | Effect on the plan |
 |-------|----------------|--------------------|
-| **Overview** | Broad map of the subject; conceptual familiarity is enough | Prefer fewer, shorter lessons; keep objectives conceptual; exclude edge cases, advanced trade-offs, and optional deep dives; favor breadth over mastery |
-| **Core** (default) | Working competence; apply concepts in typical situations | Current default: one focused session per lesson (30–60 min); enough depth to use the skill, without exhaustive nuance |
-| **Deep** | Strong mastery; interviews, specialization, or production judgment | Split dense lessons; add lessons for edge cases, trade-offs, and failure modes; may drop lower-importance topics to keep total lessons manageable |
+| **Overview** | Broad map of the subject; conceptual familiarity is enough | Prefer fewer, shorter lessons; keep objectives conceptual; exclude edge cases, advanced trade-offs, and optional deep dives; favor breadth over mastery. Teaching delivery: the professor uses the short lesson variant (omits or shrinks Edge Cases, Common Mistakes, and Best Practices) |
+| **Core** (default) | Working competence; apply concepts in typical situations | Current default: one focused session per lesson (30–60 min); enough depth to use the skill, without exhaustive nuance. Teaching delivery: full lesson structure, with Edge Cases, Common Mistakes, and Best Practices kept short |
+| **Deep** | Strong mastery; interviews, specialization, or production judgment | Split dense lessons; add lessons for edge cases, trade-offs, and failure modes; may drop lower-importance topics to keep total lessons manageable. Teaching delivery: full lesson structure at full weight |
 
 **After the student chooses:**
 
@@ -229,8 +229,9 @@ If the course name is not explicit, derive it from the approved subject or ask t
 The curriculum and learning structure.
 
 - Subject and student information
-- Content depth level (Overview / Core / Deep)
+- Content depth level (Overview / Core / Deep) — also a teaching-delivery signal for the professor
 - Complete topic and lesson structure
+- Topic short explanations written as module orientation for teaching (map, not a lesson)
 - Learning path overview
 - Student preferences
 - Scope boundaries
@@ -280,8 +281,9 @@ This document is updated continuously by teaching agents. Only the Progress sect
 
 **study_plan.md** (Immutable after approval)
 - Curriculum structure
-- Content depth level
+- Content depth level (also a teaching-delivery signal)
 - All topics and lessons
+- Topic explanations as module orientation
 - Student preferences and scope
 
 **study_progress.md** (Mutable, updated by teaching agents)

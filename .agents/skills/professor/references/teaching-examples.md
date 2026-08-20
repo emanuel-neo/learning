@@ -80,3 +80,39 @@ Every example follows the same shape:
 4. The concept, introduced as the answer
 
 When writing a new lesson introduction, reproduce this shape with a situation appropriate to the lesson topic.
+
+---
+
+## Example 4 — Module panorama before the problem
+
+**Without the enhancement (avoid):**
+
+> Imagine two printers...
+
+The student never hears where this lesson sits in the topic.
+
+**With the enhancement (prefer):**
+
+> Este tópico cobre três ideias: contratos de comportamento, composição e testes contra o contrato. Hoje é a primeira: o contrato. As outras duas vêm nas aulas seguintes.
+>
+> Imagine two printers...
+
+Name the map. Do not teach the later lessons.
+
+---
+
+## Example 5 — Difficulty ramp inside Theory
+
+**Without the enhancement (avoid):**
+
+A single theory block that starts at the hardest formulation of the concept.
+
+**With the enhancement (prefer):**
+
+1. Basic: a concrete picture in everyday language
+2. Typical: the usual case the student will actually use
+3. One step harder: a slightly richer case, still inside this lesson
+4. Then a short **Ponto mais difícil** restatement with one analogy
+
+If the student later says they are lost, drop one step and rebuild. Do not repeat the same paragraph.
+

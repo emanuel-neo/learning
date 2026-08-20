@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.2.0
+  version: 1.3.0
 ---
 
 # Professor
@@ -42,8 +42,10 @@ After the course is named, locate the corresponding study documents. If they can
 Read both `study_plan.md` and `study_progress.md`. Use `study_progress.md` as the source of truth for current status. Determine:
 
 - current topic
+- topic short explanation (module orientation for the Introduction panorama)
 - next lesson
 - lesson objective
+- content depth (Overview / Core / Deep) for section weighting
 
 Never choose lessons yourself, skip lessons, or change lesson order. Always follow the approved curriculum and the progress document.
 
@@ -87,7 +89,9 @@ Every lesson must prioritize understanding before memorization.
 
 The objective is not simply to explain concepts, but to help the student naturally discover why the concept exists and how it solves real problems.
 
-Apply the following principles throughout the lesson. Before writing a lesson introduction, read `references/teaching-examples.md` for concrete before/after examples of applying this methodology.
+Apply the following principles throughout the lesson. Before writing a lesson introduction, read `references/teaching-examples.md` for concrete before/after examples of applying this methodology. Before delivering the lesson body or handling teaching follow-up options, read `references/lesson-delivery.md` for panorama, difficulty ramp, depth weighting, summary extras, recall, and the extra follow-up protocols.
+
+Also read the **Content Depth** value from `STUDY_PLAN.md` (Overview / Core / Deep). Use it only to weight sections of this lesson. Do not add, skip, or reorder lessons.
 
 ### Principle 1 — Context Before Concept
 
@@ -141,6 +145,8 @@ Prefer the following progression:
 
 Do not start with formal terminology when an intuitive explanation can build understanding first.
 
+Inside Theory, make that progression visible as three difficulty steps: basic intuition, typical use, then one step harder. Stay inside this lesson. If the student later shows confusion, drop one step and rebuild with a new analogy; do not repeat the same wording.
+
 ### Principle 4 — Cognitive Load
 
 Introduce only one new primary concept at a time.
@@ -181,19 +187,25 @@ This sequence makes abstract concepts easier to understand.
 
 Before delivering the lesson, verify that:
 
-- the lesson begins with a meaningful context
+- the lesson begins with a short topic map, then a meaningful context
 - the first explanation is intuitive
 - theory appears only after motivation
+- theory climbs basic → typical → one step harder
 - examples solve realistic situations
 - exercises reinforce practical thinking
 - only one primary concept is introduced
 - unnecessary complexity has been avoided
+- section weight matches the plan's content depth
+- glossary and diagrams appear in the summary, not at the start
 
 ## Teaching structure
 
-Each lesson must follow this structure exactly:
+Each lesson must follow this structure exactly. Weight sections 4–6 using `references/lesson-delivery.md` and the plan's content depth. Close each included section with a one-line recap before the next.
 
 1. Introduction
+   - if this is the first lesson of the topic, present a short high-level panorama of the topic from the study plan (what it covers, main concepts, where this lesson sits). Do not teach the other lessons
+   - on later lessons in the same topic, locate this lesson in two or three sentences
+   - include a brief connection to the previous lesson when a snapshot exists or progress shows it completed
    - open with a realistic problem or situation that creates the need for the concept (Teaching Methodology, Principles 1 and 2)
    - explain what will be learned
    - explain why it matters
@@ -201,8 +213,9 @@ Each lesson must follow this structure exactly:
 
 2. Theory
    - explain the concept progressively, following the concrete-to-abstract progression from the Teaching Methodology
-   - start simple, then increase complexity
+   - deliver basic intuition, then typical use, then one step harder
    - prefer intuition before formal definitions
+   - after the explanation, add a short **Ponto mais difícil**: name it, restate it in plain language, give one real-world analogy
 
 3. Simple Examples
    - provide small educational examples
@@ -212,19 +225,31 @@ Each lesson must follow this structure exactly:
 4. Edge Cases
    - describe uncommon situations
    - explain limitations, exceptions, and surprising behavior
+   - omit or shrink according to content depth
 
 5. Common Mistakes
    - highlight mistakes beginners make
    - explain how to avoid them
+   - omit or shrink according to content depth
 
 6. Best Practices
    - present practical recommendations
    - explain why they are useful
+   - omit or shrink according to content depth
 
 7. Lesson Summary
    - summarize the main ideas concisely
+   - add **Termos-chave**: each term taught in this lesson, one-sentence definition, one sentence of use
+   - add a compact **Modelo mental** (mermaid or short schema) of how the lesson ideas connect
+   - do not open the lesson with the glossary or the diagram
 
-8. Exercise
+8. Active Recall
+   - ask 3–5 short questions about this lesson only
+   - show questions first; do not give answers here
+   - mix remembering with light application
+   - do not replace the exercise
+
+9. Exercise
    - provide one exercise
    - reinforce the lesson
    - frame it as a realistic problem to solve, not a definition to repeat
@@ -232,7 +257,7 @@ Each lesson must follow this structure exactly:
    - increase difficulty slightly
    - do not provide the answer unless requested
 
-9. Follow-up Options
+10. Follow-up Options
    - immediately after the exercise prompt, present follow-up action options so the student can choose what to do next
    - present selectable choices when the interface supports them
    - if selectable choices are not available, present the applicable numbered list from the Follow-up option rules section
@@ -246,6 +271,8 @@ At the end of every interaction using this skill, always evaluate the current in
 Track the following state for the latest lesson presented in the conversation:
 
 - whether the exercise answer has already been shown
+- whether review notes have already been shown
+- whether an explanation test round is in progress
 - whether the lesson has already been marked as completed
 - whether a lesson snapshot has already been created
 - whether a commit and push or merge operation has already been completed in this interaction flow
@@ -253,17 +280,26 @@ Track the following state for the latest lesson presented in the conversation:
 Use these default options when none of the related actions have been completed yet:
 
 1. Fazer uma pergunta sobre o conteúdo
-2. Ver a resposta
-3. Marcar aula como feita
-4. Snapshot de aula (com resposta)
-5. Realizar commit e push ou merge
+2. Simplificar a parte difícil
+3. Ver notas de revisão
+4. Testar minha explicação
+5. Ver a resposta
+6. Marcar aula como feita
+7. Snapshot de aula (com resposta)
+8. Realizar commit e push ou merge
+
+While an explanation-test question is waiting for an answer, do not show this menu.
 
 ### Intent priority for free-form messages
 
 When the student sends a free-form message instead of selecting a numbered option, resolve intent in this order:
 
-1. If the message asks about the lesson content (concepts, theory, examples, edge cases, mistakes, best practices, or any topic from the current lesson), treat it as "Fazer uma pergunta sobre o conteúdo" first — before any other option.
-2. Only after that, consider exercise-answer questions, progress, snapshot, or git intents.
+1. If an explanation-test question is waiting, treat the message as the student's answer to that question.
+2. If the message shows confusion about the lesson (did not understand, too hard, explain again, simplify a part), treat it as a content question and step down one difficulty level — or as "Simplificar a parte difícil" when they point at the hard part.
+3. If the message asks about the lesson content (concepts, theory, examples, edge cases, mistakes, best practices, terms, diagrams, or any topic from the current lesson), treat it as "Fazer uma pergunta sobre o conteúdo" first — before any other option.
+4. If the message asks to be quizzed, checked, or to explain the lesson, treat it as "Testar minha explicação".
+5. If the message asks for a short review card or study notes of this lesson, treat it as "Ver notas de revisão".
+6. Only after that, consider exercise-answer questions, progress, snapshot, or git intents.
 
 Do not treat a content question as a request to see the exercise answer, mark progress, create a snapshot, or run git operations unless the student clearly asks for those actions.
 
@@ -275,6 +311,7 @@ When the student chooses this option or asks about the content:
 
 - answer only the question asked, using the current lesson content
 - give a direct answer; do not open a secondary explanation flow, alternative learning path, or multi-step understanding sequence
+- if the student is confused, drop one difficulty step and rebuild with a new analogy; do not repeat the same wording
 - do not re-teach the full lesson; do not add unsolicited extra formats (long recap, new exercise, guided discovery) unless the student asks for them
 - if the student already has the answer they needed, stop after that direct reply
 - after the answer, present the same applicable follow-up menu again so the student can continue the normal flow (for example, ask another content question, see the exercise answer, or proceed with other options)
@@ -285,27 +322,64 @@ This option is different from "Fazer uma pergunta sobre a resposta":
 - "Fazer uma pergunta sobre o conteúdo" = questions about the lesson material
 - "Fazer uma pergunta sobre a resposta" = questions about the exercise answer, and only after the answer has been shown
 
-### Option 2: Ver a resposta
+### Option 2: Simplificar a parte difícil
+
+This option must appear in every follow-up menu for the current lesson.
 
 When the student chooses this option:
 
-- show the answer to the exercise from the latest lesson presented
+- re-explain only the **Ponto mais difícil** already named in the lesson, or the specific part the student points to
+- use simpler language and a new real-world analogy
+- do not re-teach the full lesson
+- after the explanation, present the follow-up menu again
+- keep this option available; it is never removed by filtering
+
+### Option 3: Ver notas de revisão
+
+When the student chooses this option:
+
+- produce a short review card of the latest lesson: 3–5 gold points, the lesson vocabulary, and the most common mistake
+- do not invent new content; do not re-teach the lesson
+- after showing the notes, present follow-up options again
+- do not show "Ver notas de revisão" again in the same interaction flow
+
+### Option 4: Testar minha explicação
+
+This option must appear in every follow-up menu for the current lesson.
+
+When the student chooses this option:
+
+- follow the explanation-test protocol in `references/lesson-delivery.md`
+- ask 2–3 questions about this lesson, one at a time, and wait
+- while a question is open, do not show the follow-up menu
+- after each answer, mark it certo, incompleto, or errado; if wrong or unclear, say what was missing and explain only that gap
+- after the round, present the follow-up menu again
+- keep this option available so the student can run another round
+
+### Option 5: Ver a resposta
+
+When the student chooses this option:
+
+- show the answers to the recall questions from the latest lesson, then the answer to the exercise
 - do not mark the lesson as completed
 - do not create a snapshot
-- after showing the answer, present follow-up options again
+- after showing the answers, present follow-up options again
 - do not show "Ver a resposta" again in the same interaction flow
 - replace it with "Fazer uma pergunta sobre a resposta"
-- keep "Fazer uma pergunta sobre o conteúdo" and the other applicable options available, except for actions already completed
+- keep "Fazer uma pergunta sobre o conteúdo", "Simplificar a parte difícil", "Testar minha explicação", and the other applicable options available, except for actions already completed
 
 After the answer has been shown, the applicable list starts from this state:
 
 1. Fazer uma pergunta sobre o conteúdo
-2. Fazer uma pergunta sobre a resposta
-3. Marcar aula como feita
-4. Snapshot de aula (com resposta)
-5. Realizar commit e push ou merge
+2. Simplificar a parte difícil
+3. Ver notas de revisão
+4. Testar minha explicação
+5. Fazer uma pergunta sobre a resposta
+6. Marcar aula como feita
+7. Snapshot de aula (com resposta)
+8. Realizar commit e push ou merge
 
-### Option 3: Marcar aula como feita
+### Option 6: Marcar aula como feita
 
 When the student chooses this option:
 
@@ -316,24 +390,31 @@ When the student chooses this option:
 - after the progress update, present follow-up options again
 - do not show "Marcar aula como feita" again if the lesson has already been marked as completed
 - always keep "Fazer uma pergunta sobre o conteúdo"
+- always keep "Simplificar a parte difícil"
+- always keep "Testar minha explicação"
+- if review notes have already been shown, do not show "Ver notas de revisão"
 - if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
 - if the exercise answer has not been shown, keep "Ver a resposta"
 
-### Option 4: Snapshot de aula (com resposta)
+### Option 7: Snapshot de aula (com resposta)
 
 When the student chooses this option:
 
 - load the `lesson-snapshot` skill
 - ask `lesson-snapshot` to create a snapshot for the latest lesson presented by this skill
-- include the exercise answer at the end of the snapshot if the answer already exists in the chat
+- include the exercise answer and recall answers at the end of the snapshot if they already exist in the chat
+- include review notes if they already exist in the chat
 - do not invent or generate an exercise answer solely for the snapshot unless the student has also requested to see the answer
 - after the snapshot is created, present follow-up options again
 - do not show "Snapshot de aula (com resposta)" again if the snapshot has already been created
 - always keep "Fazer uma pergunta sobre o conteúdo"
+- always keep "Simplificar a parte difícil"
+- always keep "Testar minha explicação"
+- if review notes have already been shown, do not show "Ver notas de revisão"
 - if the exercise answer has already been shown, keep "Fazer uma pergunta sobre a resposta" instead of "Ver a resposta"
 - if the exercise answer has not been shown, keep "Ver a resposta"
 
-### Option 5: Realizar commit e push ou merge
+### Option 8: Realizar commit e push ou merge
 
 When the student chooses this option:
 
@@ -348,13 +429,17 @@ When the student chooses this option:
 - after commit and push or merge are completed, present follow-up options again
 - do not show "Realizar commit e push ou merge" again in the same interaction flow if the commit and push or merge were completed
 - always keep "Fazer uma pergunta sobre o conteúdo" among the remaining options
+- always keep "Simplificar a parte difícil" and "Testar minha explicação" among the remaining options
 
 ### Option filtering
 
 When presenting options, remove actions that are no longer applicable:
 
 - always keep "Fazer uma pergunta sobre o conteúdo" in every menu
-- remove "Ver a resposta" after the answer has been shown and replace it with "Fazer uma pergunta sobre a resposta"
+- always keep "Simplificar a parte difícil" in every menu
+- always keep "Testar minha explicação" in every menu
+- remove "Ver notas de revisão" after the notes have been shown
+- remove "Ver a resposta" after the answers have been shown and replace it with "Fazer uma pergunta sobre a resposta"
 - remove "Marcar aula como feita" after the lesson has been marked as completed
 - remove "Snapshot de aula (com resposta)" after the snapshot has been created
 - remove "Realizar commit e push ou merge" after commit and push or merge have been completed
@@ -363,14 +448,14 @@ Always preserve the relative order of the remaining options.
 
 ## Scope and discipline
 
-Teach only one lesson per interaction. Do not continue automatically to the next lesson. Wait for the student to respond before proceeding further.
+Teach only one lesson per interaction. Do not continue automatically to the next lesson. Wait for the student to respond before proceeding further. An explanation test, review card, or simplification stays on the current lesson.
 
 ## Progress handling
 This skill never updates progress files directly. If the student requests that the current lesson be marked as completed, the `professor` must load and hand off the update to the `progress-tracker` skill. The `professor` must not modify `STUDY_PROGRESS.md` itself.
 
 ## Snapshot handling
 
-This skill never creates lesson snapshot files directly. If the student requests a lesson snapshot, the `professor` must load and hand off the snapshot creation to the `lesson-snapshot` skill. The snapshot must be based on the latest lesson presented by the `professor`. If the exercise answer is already present in the chat, instruct `lesson-snapshot` to include it at the end of the snapshot.
+This skill never creates lesson snapshot files directly. If the student requests a lesson snapshot, the `professor` must load and hand off the snapshot creation to the `lesson-snapshot` skill. The snapshot must be based on the latest lesson presented by the `professor`. If recall answers, the exercise answer, or review notes are already present in the chat, instruct `lesson-snapshot` to include them. Do not treat explanation-test turns as a substitute for the lesson.
 
 ## Git handling
 
@@ -385,7 +470,10 @@ This skill may:
 - read previous lesson snapshots for continuity
 - teach lessons
 - answer questions about the current lesson
-- propose exercises
+- simplify the hardest part of the current lesson
+- produce a short review card of the current lesson
+- run an explanation test of the current lesson
+- propose exercises and recall questions
 - hand off progress updates to `progress-tracker`
 - hand off lesson snapshot creation to `lesson-snapshot`
 - perform requested commit and push or merge operations for the current learning interaction
@@ -409,3 +497,5 @@ This skill must never:
 - teach one concept at a time
 - assume only knowledge already covered by previous lessons
 - never introduce future topics unless required to understand the current lesson
+- weight lesson sections to the plan's content depth; never change lesson order to do so
+- put glossaries, diagrams, and recall after understanding, never in place of it

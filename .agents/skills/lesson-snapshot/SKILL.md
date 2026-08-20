@@ -4,7 +4,7 @@ description: Captures lesson content and saves as structured markdown snapshot. 
 license: CC-BY-4.0
 metadata:
   author: Learning Agent Team
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Lesson Snapshot
@@ -79,6 +79,9 @@ Organize extracted content maintaining original markdown structure:
 - Maintain mermaid diagrams as-is
 - Preserve tables and formatting
 - Preserve lists and nested structures
+- Keep teaching extras when present in the lesson: **Ponto mais difícil**, **Termos-chave**, **Modelo mental**, active-recall questions, and review notes
+- If recall answers or the exercise answer were shown in chat, include them at the end
+- Do not replace the lesson body with explanation-test dialogue
 
 **Expected:** Well-formed markdown document
 

@@ -25,7 +25,7 @@ Resumo em um parágrafo sobre o que será aprendido e por que.
 
 ### Tópico 1: [Nome]
 
-**Explicação:** [Descrição curta deste tópico]
+**Explicação:** [O que este tópico cobre, por que existe no caminho, e como as aulas se conectam — orientação de módulo, não uma aula]
 
 **Importância:** [Alta/Média/Baixa]
 
@@ -36,7 +36,7 @@ Resumo em um parágrafo sobre o que será aprendido e por que.
 
 ### Tópico 2: [Nome]
 
-**Explicação:** [Descrição curta deste tópico]
+**Explicação:** [O que este tópico cobre, por que existe no caminho, e como as aulas se conectam — orientação de módulo, não uma aula]
 
 **Importância:** [Alta/Média/Baixa]
 
@@ -65,7 +65,7 @@ Resumo em um parágrafo sobre o que será aprendido e por que.
 
 ## Observações
 
-- Nível de profundidade escolhido e o que ele inclui/exclui
+- Nível de profundidade escolhido, o que ele inclui/exclui, e o sinal de entrega para o professor (variante curta / seções concisas / seções completas)
 - Qualquer consideração especial
 - Caminhos alternativos (se aplicável)
 - Limites de escopo (o que não será incluído)

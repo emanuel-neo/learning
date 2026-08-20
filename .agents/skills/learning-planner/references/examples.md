@@ -167,6 +167,7 @@ Professional work + certification
 - Jumping from lessons straight to final approval
 - Ask: Overview, Core, or Deep?
 - Adjust merge/split before approval
+- Depth also controls how the professor delivers each lesson (short variant vs full sections)
 
 ### ❌ Not validating the plan
 - The student discovers missing topics during learning

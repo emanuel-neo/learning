@@ -153,6 +153,14 @@ Each snapshot should ideally contain:
 
 - **Headings:** 5-15 (reasonable section structure)
 - **Code blocks:** 0+ (as needed for examples)
-- **Diagrams:** 0+ (as needed for visualization)
+- **Diagrams:** 0+ (as needed for visualization, including the lesson mental model when present)
 - **Total words:** 500+ (substantive lesson content)
 - **Lists:** 2+ (structured information)
+
+When the delivered lesson included them, also preserve:
+
+- **Ponto mais difícil**
+- **Termos-chave**
+- **Modelo mental**
+- Active-recall questions (and answers if they were shown)
+- Review notes if they were shown

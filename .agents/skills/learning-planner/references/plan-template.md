@@ -17,7 +17,7 @@ One-paragraph summary of what will be learned and why.
 
 ### Topic 1: [Name]
 
-**Explanation:** [Short description of this topic]
+**Explanation:** [What this topic covers, why it exists in the path, and how its lessons connect — module orientation, not a lesson]
 
 **Importance:** [High/Medium/Low]
 
@@ -28,7 +28,7 @@ One-paragraph summary of what will be learned and why.
 
 ### Topic 2: [Name]
 
-**Explanation:** [Short description of this topic]
+**Explanation:** [What this topic covers, why it exists in the path, and how its lessons connect — module orientation, not a lesson]
 
 **Importance:** [High/Medium/Low]
 

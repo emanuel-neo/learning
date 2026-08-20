@@ -48,9 +48,9 @@
 
 | Choice | Typical adjustment |
 |--------|--------------------|
-| Overview | Merge small lessons; drop optional/advanced lessons; keep objectives conceptual |
-| Core | Keep the validated lesson list; only fix clear gaps |
-| Deep | Split dense lessons; add edge-case / trade-off lessons; drop Low-importance topics if over ~20 lessons |
+| Overview | Merge small lessons; drop optional/advanced lessons; keep objectives conceptual. The professor will deliver the short lesson variant |
+| Core | Keep the validated lesson list; only fix clear gaps. The professor will keep all lesson sections, with Edge Cases / Mistakes / Best Practices short |
+| Deep | Split dense lessons; add edge-case / trade-off lessons; drop Low-importance topics if over ~20 lessons. The professor will deliver all lesson sections at full weight |
 
 **Do not skip Step 5.** Depth changes the plan shape — confirm adjustments before Final Approval.
 

@@ -25,7 +25,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ### Topic 1: Fundamentals
 
-**Explanation:** Understand the language, ecosystem and project structure.
+**Explanation:** Maps how Go is organized and why it exists, so later lessons can move from language → workspace → first program → types without teaching those lessons here.
 
 **Importance:** High
 
@@ -40,7 +40,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ### Topic 2: Control Flow
 
-**Explanation:** Learn how programs make decisions and repeat actions.
+**Explanation:** Connects conditionals and loops as the decision-and-repetition layer that sits on Fundamentals and feeds Functions.
 
 **Importance:** High
 
@@ -52,7 +52,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ### Topic 3: Functions
 
-**Explanation:** Learn reusable code and function design.
+**Explanation:** Groups reusable behavior after control flow: declare, return, vary arguments, then closures.
 
 **Importance:** High
 
@@ -65,7 +65,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ### Topic 4: Structs
 
-**Explanation:** Learn object modeling in Go.
+**Explanation:** Moves from functions to data-with-behavior: structs, methods, receivers, then constructors.
 
 **Importance:** High
 
@@ -77,7 +77,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ### Topic 5: Interfaces
 
-**Explanation:** Learn abstraction and polymorphism.
+**Explanation:** Closes the path by treating structs as implementations of contracts: basics, composition, then dependency inversion.
 
 **Importance:** Medium
 
@@ -112,7 +112,7 @@ This plan guides a beginner from zero to backend service development with Go. It
 
 ## Notes
 
-- Content depth: Core — working competence for typical backend tasks, not exhaustive language mastery
+- Content depth: Core — working competence for typical backend tasks, not exhaustive language mastery. Teaching delivery: full lesson structure, with Edge Cases, Common Mistakes, and Best Practices kept short
 - No concurrency or HTTP topics in this plan (advanced follow-up)
 - Focus on language fundamentals only
 - Projects: Build a CLI calculator (Phase 2), Todo manager (Phase 4)

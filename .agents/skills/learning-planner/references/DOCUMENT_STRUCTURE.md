@@ -16,8 +16,8 @@ The Learning Planner generates **two separate documents** for each study plan:
 
 **Contents:**
 - Subject name and student information
-- Content depth level (Overview / Core / Deep)
-- Complete topic structure
+- Content depth level (Overview / Core / Deep) — also a teaching-delivery signal for the professor
+- Complete topic structure, with each topic explanation usable as a module orientation
 - All lessons per topic
 - Learning path overview
 - Student preferences
