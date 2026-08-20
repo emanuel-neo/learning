@@ -10,11 +10,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso geral** | 3% (1/39 aulas) |
+| **Progresso geral** | 5% (2/39 aulas) |
 | **Fase atual** | Fase 1 — Fundação da frase |
 | **Tópico atual** | Tópico 1: Bases da frase em inglês |
-| **Aula atual** | 1.2 — Negativas com do/does/did e be |
-| **Última atualização** | 2026-07-19 |
+| **Aula atual** | 1.3 — Perguntas yes/no e Wh- |
+| **Última atualização** | 2026-08-20 |
 
 ---
 
@@ -23,11 +23,11 @@
 ### Tópico 1: Bases da frase em inglês
 
 - [x] Aula 1.1 — Ordem SVO e frases afirmativas
-- [ ] Aula 1.2 — Negativas com do/does/did e be
+- [x] Aula 1.2 — Negativas com do/does/did e be
 - [ ] Aula 1.3 — Perguntas yes/no e Wh-
 - [ ] Aula 1.4 — There is/are e have/has
 
-**Status:** 25% (1/4 aulas)
+**Status:** 50% (2/4 aulas)
 
 ### Tópico 2: Tempos verbais do presente
 
@@ -122,7 +122,7 @@
 |------|--------|------|--------|-------|
 | 2026-07-18 | — | — | ✅ Plano aprovado | Plano de gramática aprovado e pronto para começar |
 | 2026-07-19 | Tópico 1: Bases da frase em inglês | 1.1 — Ordem SVO e frases afirmativas | ✅ Concluída | Ordem SVO em contextos de viagem e trabalho |
-| | | | | |
+| 2026-08-20 | Tópico 1: Bases da frase em inglês | 1.2 — Negativas com do/does/did e be | ✅ Concluída | Negativas com do/does/did e be em viagem e trabalho |
 
 ---
 
@@ -131,9 +131,9 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Tópico** | Tópico 1: Bases da frase em inglês |
-| **Aula** | 1.2 — Negativas com do/does/did e be |
+| **Aula** | 1.3 — Perguntas yes/no e Wh- |
 | **Duração estimada** | 40–50 minutos |
-| **Pré-requisitos** | Aula 1.1 |
+| **Pré-requisitos** | Aula 1.2 |
 
 ---
 
@@ -143,18 +143,20 @@
 - Base de vocabulário e leitura já existente (~1000+ palavras; ~60% das frases)
 - Escuta, escrita e fala ainda muito limitadas
 - Aula 1.1 concluída: ordem SVO e frases afirmativas
+- Aula 1.2 concluída: negativas com do/does/did e be
 
 ### Experiência Prática
 - Duolingo nível 52
 - Programa com escrita em inglês e lê documentações
 - Praticou produção de frases afirmativas SVO na aula 1.1
+- Praticou negativas com do/does/did e be na aula 1.2
 
 ---
 
 ## Próximos Passos Recomendados
 
-1. Concluir a aula 1.2 — Negativas com do/does/did e be
-2. Seguir para 1.3 — Perguntas yes/no e Wh-
+1. Concluir a aula 1.3 — Perguntas yes/no e Wh-
+2. Seguir para 1.4 — There is/are e have/has
 3. Manter exemplos sempre em viagem + trabalho como dev
 
 ---
