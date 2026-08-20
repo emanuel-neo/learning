@@ -89,9 +89,10 @@ Prepare both while composing the lesson. Deliver each in its own later turn, nev
 - Mix remembering with light application.
 - Do not replace the exercise.
 
-**Ver as respostas do recall desta aula** (only after the questions are on screen)
+**Ver as respostas do recall desta aula** (only after the questions are on screen and answers are not yet shown)
 
-- Show recall answers only.
+- Show recall answers only when the student picks this option.
+- If the student submits their own answers while the questions are on screen, grade each one (certo / incompleto / errado), show the official answers in the same turn, and mark recall answers as shown so this menu option disappears.
 
 **Fazer o exercício desta aula**
 
@@ -136,6 +137,8 @@ Re-explain only the point already named as **Ponto mais difícil** (or the speci
 - a new real-world analogy
 - no full re-teach
 
+After showing the simplification once in this flow, remove this option from the menu.
+
 ### Ver notas de revisão
 
 Produce a short review card, not a second lesson:
@@ -160,7 +163,7 @@ Run a short oral check of the current lesson:
 4. If the answer is wrong or unclear, say what was missing and explain only that gap.
 5. After the round, show the follow-up menu again.
 
-Do not re-teach the full lesson. The student may run another round later; keep the option available.
+Do not re-teach the full lesson. The student may run another round later; keep the option available. After at least one round has been completed in this flow, print the label as **Testar minha explicação desta aula (nova rodada)**.
 
 ---
 

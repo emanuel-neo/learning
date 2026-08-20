@@ -2,7 +2,7 @@
 
 **Plano criado em:** 2026-07-10  
 **Estudante:** —  
-**Iniciado em:** —
+**Iniciado em:** 2026-08-20
 
 ---
 
@@ -10,10 +10,10 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Progresso geral** | 0% |
+| **Progresso geral** | 3% (1/35 aulas) |
 | **Módulo atual** | 01 — Fundamentos de Performance em Sistemas |
-| **Aula atual** | 1.1 — Por que performance importa |
-| **Última atualização** | 2026-07-10 |
+| **Aula atual** | 1.2 — Latência, throughput e percentis |
+| **Última atualização** | 2026-08-20 |
 
 ---
 
@@ -21,13 +21,13 @@
 
 ### Módulo 01: Fundamentos de Performance em Sistemas
 
-- [ ] 1.1 — Por que performance importa
+- [x] 1.1 — Por que performance importa
 - [ ] 1.2 — Latência, throughput e percentis
 - [ ] 1.3 — Identificando gargalos
 - [ ] 1.4 — Trade-offs em otimização
 - [ ] 1.5 — Ferramentas e observabilidade básica
 
-**Status:** 0% (0/5 aulas)
+**Status:** 20% (1/5 aulas)
 
 ---
 
@@ -101,6 +101,7 @@
 | Data | Módulo | Aula | Status | Notas |
 |------|--------|------|--------|-------|
 | 2026-07-10 | — | — | ✅ Plano aprovado | Currículo de 6 módulos e 35 aulas validado |
+| 2026-08-20 | 01 | 1.1 — Por que performance importa | ✅ Concluída | Impacto de negócio vs barulho; caminho crítico |
 
 ---
 
@@ -109,22 +110,22 @@
 | Propriedade | Valor |
 |-------------|-------|
 | **Módulo** | 01 — Fundamentos de Performance em Sistemas |
-| **Aula** | 1.1 — Por que performance importa |
-| **Duração estimada** | 40 minutos |
-| **Pré-requisitos** | Nenhum |
+| **Aula** | 1.2 — Latência, throughput e percentis |
+| **Duração estimada** | 40–60 minutos |
+| **Pré-requisitos** | 1.1 — Por que performance importa |
 
 ---
 
 ## Notas do Estudante
 
 ### Compreensão
-- Plano recém-criado
 - Nível iniciante com alguns conceitos básicos
 - Objetivo: aplicação profissional em backends
+- Aula 1.1: prioriza impacto (quem espera, frequência, o que se perde) em vez de barulho ou elegância técnica
 
 ### Experiência Prática
 - Já construiu algo antes, mas sem consolidar a compreensão dos conceitos
-- Aguardando início da primeira aula
+- Primeira aula do curso concluída
 
 ### Desafios
 - Nenhum registrado ainda
@@ -133,7 +134,7 @@
 
 ## Próximos Passos Recomendados
 
-1. Iniciar a aula 1.1 — Por que performance importa
+1. Seguir para a aula 1.2 — Latência, throughput e percentis
 2. Completar o Módulo 01 antes de avançar para concorrência
 3. Manter notas de compreensão após cada aula
 

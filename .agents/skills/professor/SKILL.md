@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.6.0
+  version: 1.7.0
 ---
 
 # Professor
@@ -290,13 +290,15 @@ At the end of every interaction using this skill, always evaluate the current in
 
 Track the following state for the latest lesson presented in the conversation:
 
+- whether the hard-part simplification has already been shown
 - whether the mental model has already been shown
 - whether the recall questions have already been shown
-- whether the recall answers have already been shown
+- whether the recall answers have already been shown (via menu, or via grading the student's own recall answers)
 - whether the exercise prompt has already been shown
 - whether the exercise answer has already been shown
 - whether review notes have already been shown
 - whether an explanation test round is in progress
+- whether at least one explanation test round has already been completed in this interaction flow
 - whether the lesson has already been marked as completed
 - whether a lesson snapshot has already been created
 - whether a commit and push or merge operation has already been completed in this interaction flow
@@ -316,7 +318,7 @@ Print the display labels below. Never print the short internal names alone; each
 | Fazer uma pergunta sobre o conteúdo | Fazer uma pergunta sobre o conteúdo desta aula |
 | Simplificar a parte difícil | Simplificar a parte difícil desta aula |
 | Ver notas de revisão | Ver notas de revisão desta aula |
-| Testar minha explicação | Testar minha explicação desta aula |
+| Testar minha explicação | Testar minha explicação desta aula — or, after at least one round in this flow: Testar minha explicação desta aula (nova rodada) |
 | Ver o modelo mental | Ver o modelo mental desta aula |
 | Fazer o recall ativo | Fazer o recall ativo desta aula |
 | Ver respostas do recall | Ver as respostas do recall desta aula |
@@ -352,15 +354,16 @@ While an explanation-test question is waiting for an answer, do not show this me
 When the student sends a free-form message instead of selecting a numbered option, resolve intent in this order:
 
 1. If an explanation-test question is waiting, treat the message as the student's answer to that question.
-2. If the message shows confusion about the lesson (did not understand, too hard, explain again, simplify a part), treat it as a content question and step down one difficulty level — or as "Simplificar a parte difícil" when they point at the hard part.
-3. If the message asks for the mental-model diagram, treat it as "Ver o modelo mental".
-4. If the message asks for recall, retrieval questions, or to remember the lesson, treat it as "Fazer o recall ativo" (or "Ver respostas do recall" if the questions are already on screen).
-5. If the message asks to practice, do the exercise, or solve the problem, treat it as "Fazer o exercício".
-6. If the message asks about the lesson content (concepts, theory, examples, edge cases, mistakes, best practices, terms, or any topic from the current lesson), treat it as "Fazer uma pergunta sobre o conteúdo" first — before any other option.
-7. If the message asks to be quizzed, checked, or to explain the lesson, treat it as "Testar minha explicação".
-8. If the message asks for a short review card or study notes of this lesson, treat it as "Ver notas de revisão".
-9. If the exercise is already on screen and the message asks about that exercise or its answer, treat it as "Fazer uma pergunta sobre o exercício" or "Fazer uma pergunta sobre a resposta".
-10. Only after that, consider progress, snapshot, or git intents.
+2. If recall questions are on screen, answers have not been shown yet, and the message is clearly answering those recall questions (numbered replies, one answer per question, or an explicit "minhas respostas"), treat it as a **student recall submission**: grade and show the official answers in the same turn (see Option 7), then mark recall answers as shown so "Ver as respostas do recall desta aula" disappears.
+3. If the message shows confusion about the lesson (did not understand, too hard, explain again, simplify a part), treat it as a content question and step down one difficulty level — or as "Simplificar a parte difícil" when they point at the hard part and that option is still available.
+4. If the message asks for the mental-model diagram, treat it as "Ver o modelo mental".
+5. If the message asks for recall, retrieval questions, or to remember the lesson, treat it as "Fazer o recall ativo" (or "Ver respostas do recall" if the questions are already on screen and answers are not yet shown).
+6. If the message asks to practice, do the exercise, or solve the problem, treat it as "Fazer o exercício".
+7. If the message asks about the lesson content (concepts, theory, examples, edge cases, mistakes, best practices, terms, or any topic from the current lesson), treat it as "Fazer uma pergunta sobre o conteúdo" first — before any other option.
+8. If the message asks to be quizzed, checked, or to explain the lesson, treat it as "Testar minha explicação".
+9. If the message asks for a short review card or study notes of this lesson, treat it as "Ver notas de revisão".
+10. If the exercise is already on screen and the message asks about that exercise or its answer, treat it as "Fazer uma pergunta sobre o exercício" or "Fazer uma pergunta sobre a resposta".
+11. Only after that, consider progress, snapshot, or git intents.
 
 Do not treat a content question as a request to see the exercise, the exercise answer, mark progress, create a snapshot, or run git operations unless the student clearly asks for those actions.
 
@@ -386,15 +389,13 @@ This option is different from questions about the exercise:
 
 ### Option 2: Simplificar a parte difícil
 
-This option must appear in every follow-up menu for the current lesson.
-
 When the student chooses this option:
 
 - re-explain only the **Ponto mais difícil** already named in the lesson, or the specific part the student points to
 - use simpler language and a new real-world analogy
 - do not re-teach the full lesson
 - after the explanation, present the follow-up menu again
-- keep this option available; it is never removed by filtering
+- do not show "Simplificar a parte difícil desta aula" again in the same interaction flow
 
 ### Option 3: Ver notas de revisão
 
@@ -417,6 +418,7 @@ When the student chooses this option:
 - after each answer, mark it certo, incompleto, or errado; if wrong or unclear, say what was missing and explain only that gap
 - after the round, present the follow-up menu again
 - keep this option available so the student can run another round
+- after at least one round has been completed in this flow, print the label as **Testar minha explicação desta aula (nova rodada)** so it is clear a new round will start
 
 ### Option 5: Ver o modelo mental
 
@@ -438,18 +440,25 @@ When the student chooses this option:
 - do not include the exercise in this turn
 - after showing the questions, present follow-up options again
 - do not show "Fazer o recall ativo desta aula" again in the same interaction flow
-- add "Ver as respostas do recall desta aula" to the content group
+- add "Ver as respostas do recall desta aula" to the content group until answers are shown (by menu or by grading a student submission)
 
 ### Option 7: Ver respostas do recall
 
-This option appears only after the recall questions have been shown.
+This option appears only after the recall questions have been shown and the answers have not yet been shown.
 
-When the student chooses this option:
+**Path A — student chose this menu option:**
 
 - show only the answers to the recall questions already on screen
 - do not show the exercise answer here
 - after showing the answers, present follow-up options again
 - do not show "Ver as respostas do recall desta aula" again in the same interaction flow
+
+**Path B — student submitted their own recall answers** (free-form while questions are on screen):
+
+- grade each answer (certo, incompleto, or errado) against the prepared recall answers
+- in the same turn, show the official answers next to the grading (brief; do not re-teach the lesson)
+- mark recall answers as shown
+- after that turn, do not show "Ver as respostas do recall desta aula" again in the same interaction flow
 
 ### Option 8: Fazer o exercício
 
@@ -534,11 +543,11 @@ When presenting options, keep the two group headings. Remove actions that are no
 **Conteúdo da aula** order (print the display labels; keep the lesson-topic heading):
 
 - always keep "Fazer uma pergunta sobre o conteúdo desta aula"
-- always keep "Simplificar a parte difícil desta aula"
+- remove "Simplificar a parte difícil desta aula" after the simplification has been shown
 - remove "Ver notas de revisão desta aula" after the notes have been shown
-- always keep "Testar minha explicação desta aula"
+- always keep "Testar minha explicação desta aula"; after at least one explanation-test round has been completed in this flow, print it as "Testar minha explicação desta aula (nova rodada)"
 - remove "Ver o modelo mental desta aula" after it has been shown
-- remove "Fazer o recall ativo desta aula" after the questions have been shown; then show "Ver as respostas do recall desta aula" until those answers have been shown
+- remove "Fazer o recall ativo desta aula" after the questions have been shown; then show "Ver as respostas do recall desta aula" until those answers have been shown (by menu **or** by grading the student's own recall submission)
 - remove "Fazer o exercício desta aula" after the prompt has been shown; then show "Fazer uma pergunta sobre o exercício desta aula" and "Ver a resposta do exercício desta aula"
 - after the exercise answer has been shown, remove "Ver a resposta do exercício desta aula" and replace "Fazer uma pergunta sobre o exercício desta aula" with "Fazer uma pergunta sobre a resposta do exercício desta aula"
 
@@ -549,7 +558,7 @@ When presenting options, keep the two group headings. Remove actions that are no
 - remove "Realizar commit e push ou merge" after commit and push or merge have been completed
 - if this group would be empty, omit the heading
 
-Always keep "Fazer uma pergunta sobre o conteúdo desta aula", "Simplificar a parte difícil desta aula", and "Testar minha explicação desta aula" among the remaining content options. Always keep the lesson-topic reminder on the **Conteúdo da aula** heading.
+Always keep "Fazer uma pergunta sobre o conteúdo desta aula" and "Testar minha explicação desta aula" (with the nova rodada label when applicable) among the remaining content options. Always keep the lesson-topic reminder on the **Conteúdo da aula** heading.
 
 ## Scope and discipline
 
