@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.0.1
+  version: 1.0.2
 ---
 
 # Learning Conductor
@@ -66,7 +66,7 @@ This skill must never:
 - Modify `STUDY_PROGRESS.md`
 - Write files under `lessons/`
 - Reimplement a delegated skill instead of loading it
-- Send a questionnaire or choice-collection UI in place of the delegated skill's content. Confirmation menus come after the course/lesson announcement in the same message; professor follow-up menus come after the lesson body.
+- Send a questionnaire or choice-collection UI in place of the delegated skill's content. Confirmation menus come after the course/lesson announcement in the same message; professor follow-up menus come after the lesson body. The initial lesson body must not include recall or the exercise; those are professor content-menu options.
 
 ## Skill locations
 
@@ -147,7 +147,7 @@ Use when a course already exists and the user wants to study, continue, or open 
    2. Voltar para uma aula anterior
    3. Ir para uma aula específica
 
-4. **Confirm next:** load `professor` for that next lesson. That skill must put the full lesson in the chat message **before** any follow-up questionnaire. Do not send a menu-only turn in place of the lesson.
+4. **Confirm next:** load `professor` for that next lesson. That skill must put the lesson body (through the summary) in the chat message **before** any follow-up questionnaire. Do not send a menu-only turn in place of the lesson. Do not expect recall or the exercise in that first teaching message.
 5. **Review a previous lesson:** list completed lessons from `STUDY_PROGRESS.md`, wait for the choice, then load `professor` for that lesson as a review. Do not ask `progress-tracker` to mark it complete unless the user later asks.
 6. **Jump to a specific lesson:** list lessons from `STUDY_PLAN.md`, wait for the choice, then load `professor` for that lesson. If the lesson is ahead of current progress, warn that `progress-tracker` will not mark it complete until previous lessons are done. Teaching is still allowed after that warning and a second confirmation.
 7. After `professor` is loaded, that skill owns the lesson and its follow-up menu. When the student chooses "Marcar aula como feita" or "Snapshot de aula", those handoffs stay as defined in `professor` (`progress-tracker` and `lesson-snapshot`). Before `lesson-snapshot` writes a file, still apply the overwrite gate from **Snapshot flow**.

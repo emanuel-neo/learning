@@ -2,6 +2,7 @@
 
 **Criado em:** 2026-07-10  
 **Nível do estudante:** Iniciante (com alguns conceitos básicos)  
+**Content Depth:** Deep  
 **Meta final:** Trabalho profissional — aplicar técnicas de otimização e performance em sistemas backend
 
 ---
@@ -138,11 +139,21 @@ Este plano guia um estudante iniciante — que já conhece conceitos básicos e 
 - Já construiu algo antes, mas sem consolidar a compreensão dos conceitos
 - Objetivo profissional: aplicar técnicas de performance em backends reais
 - Foco em padrões e decisões arquiteturais, não em uma linguagem específica
-- Aulas curtas (30–60 minutos cada), adequadas para sessões individuais de estudo
+- Sessões individuais de estudo; profundidade Deep pode ultrapassar 60 minutos quando o conceito exigir julgamento (trade-off, exceção, modo de falha)
 
 ---
 
 ## Observações
+
+### Content depth (Deep)
+
+This plan is **Deep**: each lesson should teach the concept until the student can apply it and judge a messy case, not summarize the topic. Teaching delivery uses the full lesson weight (edge cases, common mistakes, and best practices at full length). Typical examples live inside Theory.
+
+This pass does **not** split the approved 35 lessons. Depth is in how each lesson is taught. A later planner pass may split a lesson if a session becomes unworkable.
+
+**Includes:** mechanism of the idea, typical cases, trade-offs, exceptions, and failure modes inside the current lesson.
+
+**Excludes:** turning a lesson into a map or recap of the module; the scope limits below still apply.
 
 ### Ordem pedagógica
 

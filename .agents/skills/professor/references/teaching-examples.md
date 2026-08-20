@@ -116,3 +116,15 @@ A single theory block that starts at the hardest formulation of the concept.
 
 If the student later says they are lost, drop one step and rebuild. Do not repeat the same paragraph.
 
+---
+
+## Example 6 — Lesson close without recall and exercise
+
+**Without the enhancement (avoid):**
+
+The lesson message includes theory, then recall questions, then the exercise, then a flat list of eight follow-up options.
+
+**With the enhancement (prefer):**
+
+The lesson message ends at the Summary and Termos-chave. The follow-up menu has two groups. The student picks **Fazer o exercício** (or recall, or the mental model) when they want that step.
+

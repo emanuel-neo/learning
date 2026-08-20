@@ -161,6 +161,7 @@ When the delivered lesson included them, also preserve:
 
 - **Ponto mais difícil**
 - **Termos-chave**
-- **Modelo mental**
+- **Modelo mental** (only if it was shown)
 - Active-recall questions (and answers if they were shown)
+- The exercise (and its answer if it was shown)
 - Review notes if they were shown

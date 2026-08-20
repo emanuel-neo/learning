@@ -1,6 +1,6 @@
 # Lesson Delivery Enhancements
 
-Read this file before delivering a new lesson, and again when handling the teaching follow-up options (simplify, review notes, explanation test). Chat content remains Brazilian Portuguese (pt-BR); this reference is in English because it is a repository artifact.
+Read this file before delivering a new lesson, and again when handling the teaching follow-up options (simplify, review notes, explanation test, mental model, recall, exercise). Chat content remains Brazilian Portuguese (pt-BR); this reference is in English because it is a repository artifact.
 
 These rules improve the existing lesson. They do not create a parallel course, accept external study material, or change the approved curriculum.
 
@@ -29,8 +29,8 @@ Then continue with the existing Introduction (realistic problem, what will be le
 Make the existing simple-to-complex path visible inside Theory:
 
 1. **Basic** — intuition in everyday language
-2. **Typical** — the usual case the student will meet
-3. **One step harder** — a slightly richer case, still inside this lesson
+2. **Typical** — the usual case the student will meet, shown with two or three small realistic examples of this concept. This step replaces a separate Simple Examples section.
+3. **One step harder** — a slightly richer case, still inside this lesson. At **Deep**, this case should force a judgment (trade-off, exception, or failure mode), not only a second illustration of the same slogan.
 
 If the student later says they are lost, do not repeat the same wording. Drop one step (harder → typical → basic) and rebuild with a new analogy.
 
@@ -40,27 +40,31 @@ After Theory, add a short **Ponto mais difícil** block:
 - restate it in plain language
 - give one real-world analogy
 
-Do not turn this block into a second theory section.
+Do not turn this block into a second theory section. Do not add a Simple Examples section after Theory.
 
 ---
 
 ## 3. Section weight by content depth
 
-Read **Content Depth** from `STUDY_PLAN.md` and weight the fixed lesson sections. Do not add, skip, or reorder lessons.
+Read **Content Depth** from `STUDY_PLAN.md` and weight the fixed lesson sections. Do not add, skip, or reorder curriculum lessons. If the field is missing, ask Overview / Core / Deep before teaching.
 
-| Depth | Intro, Theory, Examples, Summary, Recall, Exercise | Edge Cases, Common Mistakes, Best Practices |
-|-------|-----------------------------------------------------|---------------------------------------------|
-| Overview | Full | Omit, or one sentence if a warning is safety-critical |
-| Core | Full | Keep, but keep them short |
-| Deep | Full | Full weight |
+Depth also controls **how** Theory is written, not only which later sections appear.
+
+| Depth | Intro, Theory, Summary | Edge Cases, Common Mistakes, Best Practices | Mental model, Recall, Exercise (on demand) |
+|-------|------------------------|---------------------------------------------|--------------------------------------------|
+| Overview | Shorter Theory; conceptual map | Omit, or one sentence if a warning is safety-critical | Prepare; deliver only from the content menu |
+| Core | Teach to typical application; not a survey | Keep, but keep them short | Prepare; deliver only from the content menu |
+| Deep | Teach to judgment; mechanism + messy case | Full weight | Prepare; deliver only from the content menu |
 
 Treat each included section as a mini-chapter: one idea, then a one-line close before the next section.
+
+The initial lesson message ends at the Summary. Do not print the mental model, recall questions, or the exercise in that message. Simple examples belong in Theory (Typical step), not in a later section.
 
 ---
 
 ## 4. Summary extras (after understanding)
 
-After the usual concise recap, add two small blocks. Never open the lesson with them.
+After the usual concise recap, add **Termos-chave** only. Never open the lesson with this block.
 
 **Termos-chave** (only terms taught in this lesson):
 
@@ -70,30 +74,59 @@ After the usual concise recap, add two small blocks. Never open the lesson with 
 
 Understanding still comes before memorization. This block is a study aid, not the teaching method.
 
-**Modelo mental:** one compact schema of how the lesson ideas connect (mermaid or a short structured list). Keep it small. Do not replace the verbal explanation.
+Prepare a compact **Modelo mental** (mermaid or a short schema) while composing the lesson, but show it only when the student chooses **Ver o modelo mental**. Keep it small. Do not replace the verbal explanation.
 
 ---
 
-## 5. Active recall (before the exercise)
+## 5. On-demand recall and exercise
 
-Ask 3–5 short questions about this lesson only.
+Prepare both while composing the lesson. Deliver each in its own later turn, never together with the initial lesson body, and never in the same turn as each other unless the student asked for both.
 
+**Fazer o recall ativo desta aula**
+
+- Ask 3–5 short questions about this lesson only.
 - Show questions first. Do not give answers here.
 - Mix remembering with light application.
-- Do not replace the main exercise.
+- Do not replace the exercise.
 
-When the student chooses **Ver a resposta**, show:
+**Ver as respostas do recall desta aula** (only after the questions are on screen)
 
-1. answers to the recall questions
-2. then the exercise answer
+- Show recall answers only.
+
+**Fazer o exercício desta aula**
+
+- One realistic problem, slightly harder than recall, solvable with only this lesson.
+- Do not give the answer here.
+
+**Ver a resposta do exercício desta aula** (only after the exercise is on screen)
+
+- Show the exercise answer only. Do not bundle recall answers here.
 
 ---
 
-## 6. Follow-up teaching options
+## 6. Grouped follow-up menu
 
 These options apply to the latest lesson in the conversation. They do not start the next lesson.
 
-**Content before questionnaire:** write this turn's payload in the chat message first (lesson, answer, notes, or simplification). Append the numbered follow-up list in that same message. Do not send a questionnaire-only turn. Do not call a choice-collection tool until the content is already in the message. If the tool would hide the message, skip the tool.
+**Content before questionnaire:** write this turn's payload in the chat message first (lesson, answer, notes, mental model, recall, exercise, or simplification). Append the grouped follow-up list in that same message. Do not send a questionnaire-only turn. Do not call a choice-collection tool until the content is already in the message. If the tool would hide the message, skip the tool.
+
+Always use two headings, in Portuguese. The content heading must include the current lesson id and title:
+
+```
+**Conteúdo da aula** — 1.1 Por que performance importa
+1. Fazer uma pergunta sobre o conteúdo desta aula
+2. Simplificar a parte difícil desta aula
+3. Ver notas de revisão desta aula
+4. Testar minha explicação desta aula
+...
+
+**Ações de fluxo**
+n. Marcar aula como feita
+n. Snapshot de aula (com resposta)
+n. Realizar commit e push ou merge
+```
+
+Number continuously across groups. Keep flow actions in the second group even when the student is doing content work. Print the display labels from the professor skill (each content option says "desta aula"). Never print a vague label such as "Simplificar a parte difícil" or "Ver a resposta" without saying it is about this lesson.
 
 ### Simplificar a parte difícil
 
@@ -112,6 +145,10 @@ Produce a short review card, not a second lesson:
 - the most common mistake from the lesson
 
 Do not invent new content. After showing the notes once in this flow, remove this option from the menu.
+
+### Ver o modelo mental
+
+Show only the prepared diagram or short schema. After showing it once in this flow, remove this option from the menu.
 
 ### Testar minha explicação
 
@@ -139,7 +176,13 @@ Prefer: "Este tópico cobre X, Y e Z. Hoje é X. Y e Z vêm depois. O problema q
 
 Avoid: one dense theory block at the final level of difficulty.
 
-Prefer: everyday picture → usual professional case → one tighter case, then **Ponto mais difícil**.
+Prefer: everyday picture → usual professional cases (the simple examples) → one tighter case, then **Ponto mais difícil**. Do not add a Simple Examples section after Theory.
+
+### Lesson close
+
+Avoid: ending the lesson message with recall questions, the exercise, the mental-model diagram, and a flat eight-item menu.
+
+Prefer: Summary + Termos-chave, then the two grouped menus. Recall, exercise, and the diagram wait for a content-menu choice.
 
 ### Review notes
 
