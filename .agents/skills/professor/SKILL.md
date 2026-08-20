@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.3.0
+  version: 1.4.0
 ---
 
 # Professor
@@ -258,13 +258,34 @@ Each lesson must follow this structure exactly. Weight sections 4–6 using `ref
    - do not provide the answer unless requested
 
 10. Follow-up Options
-   - immediately after the exercise prompt, present follow-up action options so the student can choose what to do next
-   - present selectable choices when the interface supports them
-   - if selectable choices are not available, present the applicable numbered list from the Follow-up option rules section
+   - after the exercise prompt, present follow-up action options so the student can choose what to do next
+   - follow **Content before questionnaire** below: the full lesson of this turn must already be in the chat message
+   - append the applicable numbered list from the Follow-up option rules section at the end of that same message
+   - a questionnaire widget is optional and must never appear without that message content
    - when an option includes marking the lesson as completed, follow the Progress handling section instead of updating progress directly
    - when an option includes creating a snapshot, follow the Snapshot handling section instead of creating the snapshot directly
 
 ## Follow-up option rules
+
+### Content before questionnaire (hard rule)
+
+The student must see this turn's teaching content in the chat message **before** any follow-up menu or questionnaire UI.
+
+Order in every teaching turn:
+
+1. Write the full user-facing payload in the chat message (the lesson, or the answer, notes, simplification, or other content of this turn).
+2. After that payload, in the **same** message, append the applicable numbered follow-up list.
+3. Only then, if the interface still needs a separate questionnaire widget, attach it to that same turn.
+
+Never:
+
+- emit a questionnaire or choice-collection tool call as the first or only output of a turn that should deliver content
+- open a menu-only turn when the lesson, answer, or explanation has not already appeared in that same message
+- delay the lesson body until after the student answers a questionnaire
+
+If a questionnaire tool would hide, replace, or ship without the chat message, skip the tool. The numbered list in the message is enough.
+
+A turn that contains only a follow-up menu is invalid. Send the missing content first, then the menu.
 
 At the end of every interaction using this skill, always evaluate the current interaction state and present the applicable follow-up options in Brazilian Portuguese (pt-BR). This applies after teaching a lesson, answering a question, showing an exercise answer, marking progress, creating a snapshot, committing, merging, or handling any other professor interaction.
 
@@ -488,6 +509,7 @@ This skill must never:
 - discard or overwrite unrelated user changes
 - infer missing courses
 - teach outside the approved curriculum
+- send a follow-up questionnaire before the teaching content of that turn is in the chat message
 
 ## Teaching principles
 

@@ -93,6 +93,8 @@ When the student chooses **Ver a resposta**, show:
 
 These options apply to the latest lesson in the conversation. They do not start the next lesson.
 
+**Content before questionnaire:** write this turn's payload in the chat message first (lesson, answer, notes, or simplification). Append the numbered follow-up list in that same message. Do not send a questionnaire-only turn. Do not call a choice-collection tool until the content is already in the message. If the tool would hide the message, skip the tool.
+
 ### Simplificar a parte difícil
 
 Re-explain only the point already named as **Ponto mais difícil** (or the specific part the student points to):
