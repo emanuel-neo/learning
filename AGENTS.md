@@ -1,24 +1,62 @@
-# Agentes
+# Agents
 
-## Estrutura de Arquivos
+## Source of truth
 
-### Skills e Rules
-As **skills** e **rules** devem ficar na pasta `.agents/`:
+`.agents/` is the **only** source of rules, skills, and workflows for agents in this repository.
+
+If `.cursor/` (or a Cursor path such as `.cursor/skills/` or `.cursor/rules/`) does not exist, resolve those files from `.agents/` instead. Do not require a `.cursor/` copy. Do not invent a second catalog.
+
+| If this path is missing | Read from |
+|-------------------------|-----------|
+| `.cursor/skills/` | `.agents/skills/` |
+| `.cursor/rules/` | `.agents/rules/` |
+| `.cursor/workflows/` | `.agents/workflows/` |
+
+Workflows have no Cursor equivalent. Always load them from `.agents/workflows/`.
+
+## Directory structure
+
+Skills, workflows, and rules live under `.agents/`:
 
 ```
 .agents/
 ├── skills/
 │   └── [skill-name]/
 │       └── SKILL.md
+├── workflows/
+│   └── [workflow-name]/
+│       └── SKILL.md
 └── rules/
     └── [rule-name].md
 ```
 
-- **Skills**: Conhecimento especializado reutilizável para automação de tarefas
-- **Rules**: Regras e instruções para comportamento consistente dos agentes. Arquivos em `.agents/rules/` são sempre aplicados.
+### skills/
 
-## Convenções
+Reusable specialized knowledge for a single task. A skill does one job and does not orchestrate other skills.
 
-- Organize skills por domínio ou funcionalidade
-- Use nomes descritivos para as pastas e arquivos
-- Mantenha a documentação atualizada em SKILL.md
+Path: `.agents/skills/[skill-name]/SKILL.md`
+
+Examples in this repository: `learning-planner`, `professor`, `progress-tracker`, `lesson-snapshot`.
+
+### workflows/
+
+Multi-skill orchestration. A workflow decides which skill to load, in which order, and which confirmations to ask. It does not replace the delegated skill: it reads that skill's `SKILL.md` and follows it.
+
+Path: `.agents/workflows/[workflow-name]/SKILL.md`
+
+Example in this repository: `learning-conductor`.
+
+### rules/
+
+Rules and instructions for consistent agent behavior. Files in `.agents/rules/` are always applied.
+
+Path: `.agents/rules/[rule-name].md`
+
+## Conventions
+
+- Organize skills and workflows by domain or capability
+- Use descriptive folder and file names
+- Keep `SKILL.md` up to date
+- Do not put workflows in `.agents/skills/`
+- Do not put skills in `.agents/workflows/`
+- Treat `.agents/` as the only catalog; a missing `.cursor/` folder is not an error

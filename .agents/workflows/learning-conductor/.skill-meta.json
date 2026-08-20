@@ -1,0 +1,32 @@
+{
+  "id": "learning-conductor",
+  "name": "learning-conductor",
+  "version": "1.0.0",
+  "category": "Workflow Automation",
+  "author": "Emerson Andrey",
+  "license": "CC-BY-4.0",
+  "triggers": [
+    "vamos estudar",
+    "continuar o curso",
+    "proxima aula",
+    "próxima aula",
+    "planejar curso",
+    "workflow de estudo",
+    "iniciar aula",
+    "salvar aula",
+    "ver progresso",
+    "learning conductor",
+    "start course",
+    "continue course"
+  ],
+  "dependencies": [
+    "learning-planner",
+    "professor",
+    "progress-tracker",
+    "lesson-snapshot"
+  ],
+  "files": {
+    "core": "SKILL.md"
+  },
+  "alwaysApply": false
+}
