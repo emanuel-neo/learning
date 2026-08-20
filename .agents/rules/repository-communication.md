@@ -1,11 +1,6 @@
 ---
-name: repository-communication
 description: Default repository communication and artifact standards for this workspace. Always active.
-license: CC-BY-4.0
 alwaysApply: true
-metadata:
-  author: unknown
-  version: 1.0.0
 ---
 
 # Repository Communication

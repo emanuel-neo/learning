@@ -15,7 +15,7 @@ As **skills** e **rules** devem ficar na pasta `.agents/`:
 ```
 
 - **Skills**: Conhecimento especializado reutilizável para automação de tarefas
-- **Rules**: Regras e instruções para comportamento consistente dos agentes
+- **Rules**: Regras e instruções para comportamento consistente dos agentes. Arquivos em `.agents/rules/` são sempre aplicados.
 
 ## Convenções
 

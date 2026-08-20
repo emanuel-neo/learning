@@ -20,7 +20,7 @@ It never changes the curriculum.
 
 ## Communication and language
 
-This skill must follow the guidance from the repository-communication skill. All user-facing responses in chat must be written in Brazilian Portuguese (pt-BR), including confirmations, summaries, questions, and progress updates. Avoid presenting English titles or headings in chat responses when the content is meant for the learner. If the source material uses English terms, translate them into Portuguese in the conversation.
+This skill must follow the repository-communication rule. All user-facing responses in chat must be written in Brazilian Portuguese (pt-BR), including confirmations, summaries, questions, and progress updates. Avoid presenting English titles or headings in chat responses when the content is meant for the learner. If the source material uses English terms, translate them into Portuguese in the conversation.
 
 When updating study progress documents, preserve the language already used by the existing artifact. For this repository, keep the content of `STUDY_PROGRESS.md` and related progress notes in Brazilian Portuguese (pt-BR) unless the user explicitly requests another language.
 
