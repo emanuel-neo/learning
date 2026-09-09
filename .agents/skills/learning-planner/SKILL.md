@@ -5,7 +5,7 @@ alwaysApply: false
 license: CC-BY-4.0
 metadata:
   author: Emerson Andrey
-  version: 1.3.0
+  version: 1.3.1
 ---
 
 # Learning Planner
@@ -20,7 +20,7 @@ This skill is responsible **only for planning**. It must never teach the subject
 
 This skill must follow the repository-communication rule. All content presented in chat must be written in Brazilian Portuguese (pt-BR), including questions, confirmations, summaries, and planning feedback. Avoid presenting English titles or headings in chat responses when the content is meant for the user. If the source material or generated artifacts use English terms, translate the conversational presentation into Portuguese.
 
-When generating planning artifacts, write the body of the documents in Brazilian Portuguese (pt-BR) as well. The filenames remain `STUDY_PLAN.md` and `STUDY_PROGRESS.md`, but the headings, descriptions, labels, and lesson content inside those files should be written in Portuguese unless the user explicitly requests another language.
+When generating planning artifacts, follow the repository-communication rule: repository artifacts must be written in English. The filenames remain `STUDY_PLAN.md` and `STUDY_PROGRESS.md`, and their headings, descriptions, labels, and lesson content must be written in English unless the user explicitly requests another language.
 
 ---
 

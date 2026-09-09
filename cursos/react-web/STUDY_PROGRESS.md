@@ -1,170 +1,170 @@
-# Progresso do Estudo: React Web com TypeScript
+# Study Progress: React Web with TypeScript
 
-**Plano criado em:** 2026-09-09  
-**Estudante:** Andrey  
-**Iniciado em:** Ainda não iniciado
-
----
-
-## Status Atual
-
-| Métrica | Valor |
-|---------|-------|
-| **Progresso geral** | 0% |
-| **Tópico atual** | Tópico 1 — Fundamentos e fluxo de dados |
-| **Aula atual** | 1.1 — Estrutura e execução de uma aplicação React |
-| **Última atualização** | 2026-09-09 |
+**Plan Created:** 2026-09-09  
+**Student:** Andrey  
+**Started:** Not started
 
 ---
 
-## Progresso por Tópico
+## Current Status
 
-### Tópico 1: Fundamentos e fluxo de dados
-
-- [ ] Aula 1.1 — Estrutura e execução de uma aplicação React
-- [ ] Aula 1.2 — Componentes, JSX e composição
-- [ ] Aula 1.3 — Props, eventos e comunicação entre componentes
-- [ ] Aula 1.4 — Renderização condicional, coleções e chaves
-
-**Status:** 0% (0/4 aulas)
-
-### Tópico 2: Estado, Hooks e formulários
-
-- [ ] Aula 2.1 — Estado local e ciclo de renderização
-- [ ] Aula 2.2 — Modelagem e posicionamento do estado
-- [ ] Aula 2.3 — Regras dos Hooks e referências
-- [ ] Aula 2.4 — Formulários controlados e validação
-
-**Status:** 0% (0/4 aulas)
-
-### Tópico 3: APIs e efeitos
-
-- [ ] Aula 3.1 — Fluxo assíncrono e consumo de API
-- [ ] Aula 3.2 — Efeitos e sincronização externa
-- [ ] Aula 3.3 — Dependências, limpeza e efeitos desnecessários
-- [ ] Aula 3.4 — Carregamento, falhas, cancelamento e concorrência
-
-**Status:** 0% (0/4 aulas)
-
-### Tópico 4: Navegação e composição da aplicação
-
-- [ ] Aula 4.1 — Rotas, páginas e layouts
-- [ ] Aula 4.2 — Hierarquia e responsabilidade dos componentes
-
-**Status:** 0% (0/2 aulas)
-
-### Tópico 5: Design de componentes, estado e responsabilidades
-
-- [ ] Aula 5.1 — Separação entre interface, estado, domínio e API
-- [ ] Aula 5.2 — Hooks personalizados e reutilização de lógica
-- [ ] Aula 5.3 — Reducers e transições complexas de estado
-- [ ] Aula 5.4 — Context API e compartilhamento de estado
-
-**Status:** 0% (0/4 aulas)
-
-### Tópico 6: Qualidade e entrega profissional
-
-- [ ] Aula 6.1 — Testes, depuração e diagnóstico de renderizações
-- [ ] Aula 6.2 — Configuração, build e entrega da aplicação
-
-**Status:** 0% (0/2 aulas)
-
-### Tópico 7: Formulários profissionais
-
-- [ ] Aula 7.1 — Formulários com React Hook Form
-- [ ] Aula 7.2 — Schemas, validação e contratos tipados
-
-**Status:** 0% (0/2 aulas)
-
-### Tópico 8: Estado remoto e cache
-
-- [ ] Aula 8.1 — Consultas e cache com TanStack Query
-- [ ] Aula 8.2 — Mutações, invalidação e sincronização
-
-**Status:** 0% (0/2 aulas)
-
-### Tópico 9: Estado global
-
-- [ ] Aula 9.1 — Critérios para estado global
-- [ ] Aula 9.2 — Estado global com Redux Toolkit
-- [ ] Aula 9.3 — Estado global com Zustand
-
-**Status:** 0% (0/3 aulas)
-
-### Tópico 10: Qualidade avançada
-
-- [ ] Aula 10.1 — Testes de integração e simulação de APIs
-- [ ] Aula 10.2 — Desempenho e análise de renderizações
-- [ ] Aula 10.3 — Acessibilidade em interfaces React
-
-**Status:** 0% (0/3 aulas)
-
-### Tópico 11: Ecossistema e arquitetura avançada
-
-- [ ] Aula 11.1 — Estratégias de renderização
-- [ ] Aula 11.2 — Frameworks React
-- [ ] Aula 11.3 — Evolução arquitetural de aplicações maiores
-
-**Status:** 0% (0/3 aulas)
+| Metric | Value |
+|--------|-------|
+| **Overall Progress** | 0% |
+| **Current Topic** | Topic 1 — Fundamentals and Data Flow |
+| **Current Lesson** | 1.1 — React Application Structure and Execution |
+| **Last Update** | 2026-09-09 |
 
 ---
 
-## Linha do Tempo de Progresso
+## Progress by Topic
 
-| Data | Tópico | Aula | Status | Notas |
-|------|--------|------|--------|-------|
-| 2026-09-09 | — | — | Plano aprovado | Currículo profundo aprovado e pronto para começar |
+### Topic 1: Fundamentals and Data Flow
+
+- [ ] Lesson 1.1 — React Application Structure and Execution
+- [ ] Lesson 1.2 — Components, JSX, and Composition
+- [ ] Lesson 1.3 — Props, Events, and Component Communication
+- [ ] Lesson 1.4 — Conditional Rendering, Collections, and Keys
+
+**Status:** 0% (0/4 lessons)
+
+### Topic 2: State, Hooks, and Forms
+
+- [ ] Lesson 2.1 — Local State and the Render Cycle
+- [ ] Lesson 2.2 — State Modeling and Ownership
+- [ ] Lesson 2.3 — Hook Rules and References
+- [ ] Lesson 2.4 — Controlled Forms and Validation
+
+**Status:** 0% (0/4 lessons)
+
+### Topic 3: APIs and Effects
+
+- [ ] Lesson 3.1 — Asynchronous Flow and API Consumption
+- [ ] Lesson 3.2 — Effects and External Synchronization
+- [ ] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
+- [ ] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
+
+**Status:** 0% (0/4 lessons)
+
+### Topic 4: Navigation and Application Composition
+
+- [ ] Lesson 4.1 — Routes, Pages, and Layouts
+- [ ] Lesson 4.2 — Component Hierarchy and Responsibility
+
+**Status:** 0% (0/2 lessons)
+
+### Topic 5: Component, State, and Responsibility Design
+
+- [ ] Lesson 5.1 — Separating Interface, State, Domain, and API
+- [ ] Lesson 5.2 — Custom Hooks and Logic Reuse
+- [ ] Lesson 5.3 — Reducers and Complex State Transitions
+- [ ] Lesson 5.4 — Context API and Shared State
+
+**Status:** 0% (0/4 lessons)
+
+### Topic 6: Professional Quality and Delivery
+
+- [ ] Lesson 6.1 — Testing, Debugging, and Render Diagnosis
+- [ ] Lesson 6.2 — Configuration, Build, and Delivery
+
+**Status:** 0% (0/2 lessons)
+
+### Topic 7: Professional Forms
+
+- [ ] Lesson 7.1 — Forms with React Hook Form
+- [ ] Lesson 7.2 — Schemas, Validation, and Typed Contracts
+
+**Status:** 0% (0/2 lessons)
+
+### Topic 8: Remote State and Cache
+
+- [ ] Lesson 8.1 — Queries and Cache with TanStack Query
+- [ ] Lesson 8.2 — Mutations, Invalidation, and Synchronization
+
+**Status:** 0% (0/2 lessons)
+
+### Topic 9: Global State
+
+- [ ] Lesson 9.1 — Criteria for Global State
+- [ ] Lesson 9.2 — Global State with Redux Toolkit
+- [ ] Lesson 9.3 — Global State with Zustand
+
+**Status:** 0% (0/3 lessons)
+
+### Topic 10: Advanced Quality
+
+- [ ] Lesson 10.1 — Integration Testing and API Simulation
+- [ ] Lesson 10.2 — Performance and Render Analysis
+- [ ] Lesson 10.3 — Accessibility in React Interfaces
+
+**Status:** 0% (0/3 lessons)
+
+### Topic 11: Advanced Ecosystem and Architecture
+
+- [ ] Lesson 11.1 — Rendering Strategies
+- [ ] Lesson 11.2 — React Frameworks
+- [ ] Lesson 11.3 — Architectural Evolution of Larger Applications
+
+**Status:** 0% (0/3 lessons)
+
+---
+
+## Progress Timeline
+
+| Date | Topic | Lesson | Status | Notes |
+|------|-------|--------|--------|-------|
+| 2026-09-09 | — | — | Plan approved | Deep curriculum approved and ready to begin |
 | | | | | |
 
 ---
 
-## Próxima Aula
+## Next Lesson
 
-| Propriedade | Valor |
-|-------------|-------|
-| **Tópico** | Tópico 1 — Fundamentos e fluxo de dados |
-| **Aula** | 1.1 — Estrutura e execução de uma aplicação React |
-| **Duração estimada** | 45–60 minutos |
-| **Pré-requisitos** | Node.js LTS, editor de código e terminal disponíveis |
-
----
-
-## Notas do Estudante
-
-### Compreensão inicial
-
-- Já estudou React brevemente e criou alguns componentes.
-- Possui conhecimento limitado sobre propriedades.
-- Conhece Context API apenas pelo nome.
-- Ainda não trabalhou com estado global.
-- Deseja compreender melhor Hooks, formulários, APIs e organização de responsabilidades.
-
-### Experiência prática inicial
-
-- Ainda não construiu uma aplicação React completa.
-- Nunca executou o processo de build de uma aplicação React.
-- Possui experiência profissional prévia com desenvolvimento web e backend.
-- O objetivo é adquirir segurança para utilizar React profissionalmente.
+| Property | Value |
+|----------|-------|
+| **Topic** | Topic 1 — Fundamentals and Data Flow |
+| **Lesson** | 1.1 — React Application Structure and Execution |
+| **Estimated Duration** | 45–60 minutes |
+| **Prerequisites** | Node.js LTS, code editor, and terminal available |
 
 ---
 
-## Próximos Passos Recomendados
+## Student Notes
 
-1. Iniciar a aula 1.1 e preparar o ambiente da aplicação evolutiva.
-2. Registrar dúvidas e dificuldades após cada aula.
-3. Atualizar este documento somente após a conclusão validada de cada aula.
-4. Concluir o núcleo de 20 aulas antes de iniciar os tópicos de continuação.
+### Initial Understanding
+
+- Previously studied React briefly and created some components.
+- Has limited knowledge of props.
+- Knows Context API only by name.
+- Has not used global state.
+- Wants to understand Hooks, forms, APIs, and responsibility organization.
+
+### Initial Practical Experience
+
+- Has not built a complete React application.
+- Has never built a React application for production.
+- Has prior professional web and backend development experience.
+- The goal is to gain confidence using React professionally.
 
 ---
 
-## Melhorias Futuras
+## Recommended Next Steps
 
-Após concluir as 33 aulas deste plano, considerar:
+1. Start lesson 1.1 and prepare the evolving application environment.
+2. Record questions and difficulties after each lesson.
+3. Update this document only after each lesson is validated as complete.
+4. Complete the 20-lesson core before starting the follow-up topics.
 
-- Testes end-to-end
-- Integração e entrega contínuas para aplicações front-end
-- Autenticação e autorização no cliente
-- Design systems e documentação de componentes
-- Observabilidade de aplicações web
-- Estratégias avançadas de segurança no front-end
-- Implementação aprofundada com um framework React
+---
+
+## Future Enhancements
+
+After completing all 33 lessons, consider:
+
+- End-to-end testing
+- Continuous integration and delivery for front-end applications
+- Client-side authentication and authorization
+- Design systems and component documentation
+- Web application observability
+- Advanced front-end security strategies
+- Deep implementation with a React framework

@@ -1,220 +1,220 @@
-# Plano de Estudo: React Web com TypeScript
+# Study Plan: React Web with TypeScript
 
-**Criado em:** 2026-09-09  
-**Nível do estudante:** Básico, avançando para intermediário  
-**Profundidade do conteúdo:** Aprofundado  
-**Meta final:** Desenvolver competência prática para trabalhar profissionalmente com React
-
----
-
-## Visão Geral
-
-Este plano conduz uma revisão intensiva de React Web, dos fundamentos à organização profissional de uma aplicação. O núcleo possui 20 aulas distribuídas em cinco dias e evolui uma única aplicação com TypeScript, componentes, formulários, API, rotas, estado compartilhado, testes e build. Após o núcleo, 13 aulas extras aprofundam bibliotecas e decisões comuns em aplicações maiores.
+**Created:** 2026-09-09  
+**Student Level:** Basic, progressing toward intermediate  
+**Content Depth:** Deep  
+**Final Goal:** Develop practical competence to work professionally with React
 
 ---
 
-## Capacidade Final e Evidência
+## Overview
 
-Ao concluir o núcleo, o estudante deverá ser capaz de estruturar, implementar, testar e gerar o build de uma aplicação React tipada, justificando a divisão de componentes, a localização dos estados, o uso de efeitos e a separação entre interface, regras de negócio e acesso a dados.
-
-A evidência será uma aplicação evolutiva contendo:
-
-- Componentes reutilizáveis e tipados
-- Formulário controlado e validado
-- Consumo de API com estados de carregamento e erro
-- Navegação entre páginas
-- Estado local e compartilhado
-- Lógica extraída para Hooks personalizados
-- Testes dos comportamentos principais
-- Configuração por ambiente e build validado
+This plan provides an intensive review of React Web, progressing from fundamentals to the professional organization of an application. The core contains 20 lessons across five days and evolves a single TypeScript application through components, forms, API integration, routing, shared state, testing, and production build. Thirteen follow-up lessons deepen common libraries and decisions used in larger applications.
 
 ---
 
-## Pré-requisitos
+## Final Capability and Evidence
 
-- Conhecimento básico de HTML e CSS
-- Conhecimento de JavaScript e noções de TypeScript
-- Familiaridade básica com terminal e gerenciador de pacotes
-- Node.js LTS instalado
-- Editor de código, preferencialmente VS Code
-- Navegador com ferramentas de desenvolvimento
-- Ambiente Windows considerado nas instruções de execução
+After completing the core, the student should be able to structure, implement, test, and build a typed React application while justifying component boundaries, state ownership, effect usage, and the separation between interface, business rules, and data access.
 
----
+Evidence of this capability will be an evolving application containing:
 
-## Estrutura dos Tópicos
-
-### Tópico 1: Fundamentos e fluxo de dados
-
-**Explicação:** Reestabelece o modelo mental do React a partir da estrutura do projeto, da composição de componentes e do fluxo explícito de dados. As aulas formam a base necessária para compreender estado, formulários e arquitetura nas etapas seguintes.
-
-**Importância:** Essencial
-
-**Aulas:**
-
-1. **1.1 Estrutura e execução de uma aplicação React** — Reconhecer a estrutura de uma aplicação React e executá-la localmente.
-2. **1.2 Componentes, JSX e composição** — Decompor uma interface em componentes com responsabilidades claras.
-3. **1.3 Props, eventos e comunicação entre componentes** — Construir componentes que recebam dados e comuniquem ações ao componente responsável.
-4. **1.4 Renderização condicional, coleções e chaves** — Representar variações da interface e coleções mantendo identidade consistente entre renderizações.
-
-### Tópico 2: Estado, Hooks e formulários
-
-**Explicação:** Introduz a memória da interface e organiza as interações do usuário, partindo do estado local até formulários controlados. A sequência enfatiza o estado mínimo, as regras dos Hooks e a tipagem aplicada durante todo o módulo.
-
-**Importância:** Essencial
-
-**Aulas:**
-
-1. **2.1 Estado local e ciclo de renderização** — Controlar interações locais utilizando estado e atualizações coerentes.
-2. **2.2 Modelagem e posicionamento do estado** — Modelar o estado sem duplicações e posicioná-lo no componente responsável.
-3. **2.3 Regras dos Hooks e referências** — Selecionar e utilizar Hooks básicos respeitando seu ciclo de execução.
-4. **2.4 Formulários controlados e validação** — Construir um formulário tipado, interativo e validável.
-
-### Tópico 3: APIs e efeitos
-
-**Explicação:** Conecta a aplicação a sistemas externos e diferencia cálculo de interface de sincronização externa. As aulas avançam do consumo básico de dados para efeitos, limpeza, cancelamento, concorrência e tratamento explícito dos estados da requisição.
-
-**Importância:** Essencial
-
-**Aulas:**
-
-1. **3.1 Fluxo assíncrono e consumo de API** — Consumir uma API e representar seus dados em componentes.
-2. **3.2 Efeitos e sincronização externa** — Decidir quando utilizar efeitos para sincronizar a aplicação com recursos externos.
-3. **3.3 Dependências, limpeza e efeitos desnecessários** — Implementar o ciclo de um efeito e reconhecer lógica que deve permanecer fora dele.
-4. **3.4 Carregamento, falhas, cancelamento e concorrência** — Construir um fluxo de API resistente a falhas, respostas obsoletas e mudanças rápidas de contexto.
-
-### Tópico 4: Navegação e composição da aplicação
-
-**Explicação:** Transforma componentes isolados em uma aplicação composta por páginas e layouts. A hierarquia visual passa a considerar navegação, limites de responsabilidade e crescimento da interface.
-
-**Importância:** Alta
-
-**Aulas:**
-
-1. **4.1 Rotas, páginas e layouts** — Organizar a navegação de uma aplicação com múltiplas telas.
-2. **4.2 Hierarquia e responsabilidade dos componentes** — Analisar uma interface e definir uma hierarquia sustentável de componentes.
-
-### Tópico 5: Design de componentes, estado e responsabilidades
-
-**Explicação:** Organiza a aplicação sem impor ao React uma arquitetura de camadas rígida. A sequência separa responsabilidades de interface, coordenação, domínio e infraestrutura, evoluindo para reutilização de lógica e compartilhamento controlado de estado.
-
-**Importância:** Essencial
-
-**Aulas:**
-
-1. **5.1 Separação entre interface, estado, domínio e API** — Organizar uma funcionalidade distinguindo apresentação, coordenação, regras de negócio e acesso a dados.
-2. **5.2 Hooks personalizados e reutilização de lógica** — Extrair comportamento reutilizável preservando componentes focados na interface.
-3. **5.3 Reducers e transições complexas de estado** — Modelar transições relacionadas de maneira explícita e previsível.
-4. **5.4 Context API e compartilhamento de estado** — Decidir quando compartilhar estado por contexto e delimitar seu alcance.
-
-### Tópico 6: Qualidade e entrega profissional
-
-**Explicação:** Fecha o núcleo com evidências de funcionamento e preparação da aplicação para distribuição. As aulas combinam testes, depuração, configuração e build para validar o resultado acumulado nos cinco dias.
-
-**Importância:** Essencial
-
-**Aulas:**
-
-1. **6.1 Testes, depuração e diagnóstico de renderizações** — Validar comportamentos e localizar falhas funcionais ou renderizações inesperadas.
-2. **6.2 Configuração, build e entrega da aplicação** — Produzir e verificar uma aplicação React pronta para publicação.
-
-### Tópico 7: Formulários profissionais
-
-**Explicação:** Amplia o módulo de formulários para cenários com mais campos, regras e mensagens. As aulas comparam o controle manual com ferramentas especializadas e centralizam a validação em contratos tipados.
-
-**Importância:** Alta
-
-**Aulas:**
-
-1. **7.1 Formulários com React Hook Form** — Estruturar formulários maiores reduzindo a coordenação manual de campos e erros.
-2. **7.2 Schemas, validação e contratos tipados** — Centralizar regras e integrar validação, mensagens e tipos.
-
-### Tópico 8: Estado remoto e cache
-
-**Explicação:** Separa dados mantidos pelo servidor do estado de interface e introduz um fluxo especializado para consultas e mutações. O módulo prepara decisões sobre cache, atualização e sincronização após alterações remotas.
-
-**Importância:** Alta
-
-**Aulas:**
-
-1. **8.1 Consultas e cache com TanStack Query** — Organizar carregamento, cache e atualização de dados remotos.
-2. **8.2 Mutações, invalidação e sincronização** — Manter a interface coerente após inclusões, alterações e exclusões.
-
-### Tópico 9: Estado global
-
-**Explicação:** Estabelece critérios antes de introduzir bibliotecas globais e compara alternativas conforme complexidade e governança. Context, Redux Toolkit e Zustand são tratados como escolhas situacionais, não como requisitos universais.
-
-**Importância:** Alta
-
-**Aulas:**
-
-1. **9.1 Critérios para estado global** — Diferenciar estado local, compartilhado, remoto e verdadeiramente global.
-2. **9.2 Estado global com Redux Toolkit** — Avaliar e aplicar um fluxo estruturado para estados globais complexos.
-3. **9.3 Estado global com Zustand** — Avaliar uma alternativa menor para compartilhamento de estado.
-
-### Tópico 10: Qualidade avançada
-
-**Explicação:** Aprofunda a confiança, a eficiência e a inclusão da aplicação. As aulas conectam testes de integração, análise de desempenho e acessibilidade como atributos verificáveis do produto.
-
-**Importância:** Alta
-
-**Aulas:**
-
-1. **10.1 Testes de integração e simulação de APIs** — Validar fluxos completos entre componentes e fronteiras externas.
-2. **10.2 Desempenho e análise de renderizações** — Medir gargalos e justificar otimizações antes de aplicá-las.
-3. **10.3 Acessibilidade em interfaces React** — Verificar semântica, navegação e interação inclusivas.
-
-### Tópico 11: Ecossistema e arquitetura avançada
-
-**Explicação:** Posiciona React dentro de arquiteturas de renderização e aplicações de maior escala. O módulo final compara estratégias e fornece critérios para escolher frameworks e organizar a evolução do projeto.
-
-**Importância:** Média
-
-**Aulas:**
-
-1. **11.1 Estratégias de renderização** — Comparar renderização no cliente, no servidor e geração estática conforme as necessidades da aplicação.
-2. **11.2 Frameworks React** — Identificar quando um projeto se beneficia de um framework React completo.
-3. **11.3 Evolução arquitetural de aplicações maiores** — Planejar limites, dependências e organização por funcionalidades à medida que a aplicação cresce.
+- Typed, reusable components
+- A controlled and validated form
+- API consumption with loading and error states
+- Navigation between pages
+- Local and shared state
+- Logic extracted into custom Hooks
+- Tests for critical behavior
+- Environment configuration and a validated production build
 
 ---
 
-## Caminho de Aprendizado
+## Prerequisites
 
-| Fase | Tópicos | Quantidade de aulas | Duração estimada |
-|------|---------|---------------------|------------------|
-| Dia 1 | Fundamentos e fluxo de dados | 4 | 3–4 horas |
-| Dia 2 | Estado, Hooks e formulários | 4 | 3–4 horas |
-| Dia 3 | APIs e efeitos | 4 | 3–4 horas |
-| Dia 4 | Navegação e design de responsabilidades | 4 | 3–4 horas |
-| Dia 5 | Estado compartilhado, qualidade e entrega | 4 | 3–4 horas |
-| Continuação 1 | Formulários profissionais e estado remoto | 4 | 3–4 horas |
-| Continuação 2 | Estado global | 3 | 2–3 horas |
-| Continuação 3 | Qualidade avançada | 3 | 2–3 horas |
-| Continuação 4 | Ecossistema e arquitetura avançada | 3 | 2–3 horas |
-| **Total** | **11 tópicos** | **33 aulas** | **24–32 horas** |
+- Basic HTML and CSS knowledge
+- JavaScript knowledge and basic TypeScript familiarity
+- Basic familiarity with a terminal and package manager
+- Node.js LTS installed
+- A code editor, preferably VS Code
+- A browser with development tools
+- A Windows-compatible development workflow
 
 ---
 
-## Preferências do Estudante
+## Topic Structure
 
-- Revisão progressiva do básico ao avançado
-- Foco no trabalho profissional e em situações práticas do dia a dia
-- Núcleo intensivo limitado a cinco dias
-- Aulas pequenas, com duração aproximada de 30 a 60 minutos
-- Uma aplicação prática evolutiva como fio condutor
-- TypeScript aplicado desde o início
-- Atenção especial a Hooks, formulários, APIs e organização de responsabilidades
-- Instruções de ambiente compatíveis com Windows
+### Topic 1: Fundamentals and Data Flow
+
+**Explanation:** Rebuilds the React mental model through project structure, component composition, and explicit data flow. These lessons establish the prerequisites for state, forms, and architecture.
+
+**Importance:** Essential
+
+**Lessons:**
+
+1. **1.1 React Application Structure and Execution** — Recognize a React application structure and run it locally.
+2. **1.2 Components, JSX, and Composition** — Decompose an interface into components with clear responsibilities.
+3. **1.3 Props, Events, and Component Communication** — Build components that receive data and report actions to the responsible owner.
+4. **1.4 Conditional Rendering, Collections, and Keys** — Represent interface variations and collections while preserving stable identity.
+
+### Topic 2: State, Hooks, and Forms
+
+**Explanation:** Introduces interface memory and organizes user interaction, progressing from local state to controlled forms. The sequence emphasizes minimal state, Hook rules, and TypeScript throughout.
+
+**Importance:** Essential
+
+**Lessons:**
+
+1. **2.1 Local State and the Render Cycle** — Control local interactions with coherent state updates.
+2. **2.2 State Modeling and Ownership** — Model state without duplication and place it in the responsible component.
+3. **2.3 Hook Rules and References** — Select and use basic Hooks while respecting their execution model.
+4. **2.4 Controlled Forms and Validation** — Build a typed, interactive, and validatable form.
+
+### Topic 3: APIs and Effects
+
+**Explanation:** Connects the application to external systems and distinguishes interface calculation from external synchronization. The lessons progress from basic data fetching to effects, cleanup, cancellation, concurrency, and explicit request states.
+
+**Importance:** Essential
+
+**Lessons:**
+
+1. **3.1 Asynchronous Flow and API Consumption** — Consume an API and represent its data in components.
+2. **3.2 Effects and External Synchronization** — Decide when effects are appropriate for synchronizing with external resources.
+3. **3.3 Dependencies, Cleanup, and Unnecessary Effects** — Implement an effect lifecycle and recognize logic that should remain outside effects.
+4. **3.4 Loading, Failure, Cancellation, and Concurrency** — Build an API flow resilient to failures, stale responses, and rapid context changes.
+
+### Topic 4: Navigation and Application Composition
+
+**Explanation:** Turns isolated components into an application composed of pages and layouts. The visual hierarchy expands to account for navigation, responsibility boundaries, and interface growth.
+
+**Importance:** High
+
+**Lessons:**
+
+1. **4.1 Routes, Pages, and Layouts** — Organize navigation for a multi-screen application.
+2. **4.2 Component Hierarchy and Responsibility** — Analyze an interface and define a sustainable component hierarchy.
+
+### Topic 5: Component, State, and Responsibility Design
+
+**Explanation:** Organizes the application without forcing React into a rigid layered architecture. The sequence separates interface, orchestration, domain, and infrastructure responsibilities before progressing to reusable logic and controlled state sharing.
+
+**Importance:** Essential
+
+**Lessons:**
+
+1. **5.1 Separating Interface, State, Domain, and API** — Organize a feature by distinguishing presentation, orchestration, business rules, and data access.
+2. **5.2 Custom Hooks and Logic Reuse** — Extract reusable behavior while keeping components focused on presentation.
+3. **5.3 Reducers and Complex State Transitions** — Model related transitions explicitly and predictably.
+4. **5.4 Context API and Shared State** — Decide when to share state through context and define its scope.
+
+### Topic 6: Professional Quality and Delivery
+
+**Explanation:** Closes the core with evidence of correct behavior and preparation for distribution. The lessons combine testing, debugging, configuration, and build validation.
+
+**Importance:** Essential
+
+**Lessons:**
+
+1. **6.1 Testing, Debugging, and Render Diagnosis** — Validate behavior and locate functional failures or unexpected renders.
+2. **6.2 Configuration, Build, and Delivery** — Produce and verify a React application ready for deployment.
+
+### Topic 7: Professional Forms
+
+**Explanation:** Extends form handling to scenarios with more fields, rules, and messages. The lessons compare manual control with specialized tools and centralize validation in typed contracts.
+
+**Importance:** High
+
+**Lessons:**
+
+1. **7.1 Forms with React Hook Form** — Structure larger forms while reducing manual field and error coordination.
+2. **7.2 Schemas, Validation, and Typed Contracts** — Centralize rules and integrate validation, messages, and types.
+
+### Topic 8: Remote State and Cache
+
+**Explanation:** Separates server-owned data from interface state and introduces a specialized flow for queries and mutations. The module supports decisions about caching, updates, and synchronization after remote changes.
+
+**Importance:** High
+
+**Lessons:**
+
+1. **8.1 Queries and Cache with TanStack Query** — Organize remote loading, caching, and refresh behavior.
+2. **8.2 Mutations, Invalidation, and Synchronization** — Keep the interface coherent after creates, updates, and deletions.
+
+### Topic 9: Global State
+
+**Explanation:** Establishes selection criteria before introducing global stores and compares alternatives by complexity and governance needs. Context, Redux Toolkit, and Zustand are treated as situational choices rather than universal requirements.
+
+**Importance:** High
+
+**Lessons:**
+
+1. **9.1 Criteria for Global State** — Distinguish local, shared, remote, and truly global state.
+2. **9.2 Global State with Redux Toolkit** — Evaluate and apply a structured flow for complex global state.
+3. **9.3 Global State with Zustand** — Evaluate a smaller alternative for shared state.
+
+### Topic 10: Advanced Quality
+
+**Explanation:** Deepens application confidence, efficiency, and inclusion. The lessons connect integration testing, performance analysis, and accessibility as verifiable product qualities.
+
+**Importance:** High
+
+**Lessons:**
+
+1. **10.1 Integration Testing and API Simulation** — Validate complete flows across components and external boundaries.
+2. **10.2 Performance and Render Analysis** — Measure bottlenecks and justify optimizations before applying them.
+3. **10.3 Accessibility in React Interfaces** — Verify semantics, navigation, and inclusive interaction.
+
+### Topic 11: Advanced Ecosystem and Architecture
+
+**Explanation:** Positions React within rendering architectures and larger applications. The final module compares strategies and provides criteria for selecting frameworks and organizing project evolution.
+
+**Importance:** Medium
+
+**Lessons:**
+
+1. **11.1 Rendering Strategies** — Compare client rendering, server rendering, and static generation based on application needs.
+2. **11.2 React Frameworks** — Identify when a project benefits from a complete React framework.
+3. **11.3 Architectural Evolution of Larger Applications** — Plan boundaries, dependencies, and feature organization as the application grows.
 
 ---
 
-## Observações e Limites de Escopo
+## Learning Path
 
-- A profundidade escolhida é **Aprofundado**. O professor deve usar a estrutura completa de aula, incluindo casos-limite, erros frequentes, boas práticas, alternativas e justificativas de decisão.
-- O núcleo prioriza os recursos nativos do React antes de bibliotecas externas.
-- TypeScript é transversal e deve aparecer em exemplos, contratos, propriedades, estado, formulários e respostas de API.
-- O React não será apresentado como uma implementação obrigatória de MVC. A organização será orientada por responsabilidades e fluxo de dados.
-- O núcleo não inclui implementação aprofundada de Redux Toolkit, Zustand, TanStack Query, React Hook Form ou frameworks; esses assuntos pertencem à continuação.
-- React Native, criação de design systems completos, testes end-to-end, CI/CD e configuração detalhada de uma plataforma de hospedagem não fazem parte deste plano.
-- A aplicação prática serve como evidência de aprendizagem e não deve se transformar em um projeto de produção extenso.
-- O documento STUDY_PLAN.md é a fonte imutável do currículo após sua criação.
+| Phase | Topics | Lesson Count | Estimated Duration |
+|-------|--------|--------------|--------------------|
+| Day 1 | Fundamentals and data flow | 4 | 3–4 hours |
+| Day 2 | State, Hooks, and forms | 4 | 3–4 hours |
+| Day 3 | APIs and effects | 4 | 3–4 hours |
+| Day 4 | Navigation and responsibility design | 4 | 3–4 hours |
+| Day 5 | Shared state, quality, and delivery | 4 | 3–4 hours |
+| Follow-up 1 | Professional forms and remote state | 4 | 3–4 hours |
+| Follow-up 2 | Global state | 3 | 2–3 hours |
+| Follow-up 3 | Advanced quality | 3 | 2–3 hours |
+| Follow-up 4 | Advanced ecosystem and architecture | 3 | 2–3 hours |
+| **Total** | **11 topics** | **33 lessons** | **24–32 hours** |
+
+---
+
+## Student Preferences
+
+- Progressive review from basic to advanced
+- Focus on professional work and practical daily situations
+- Five-day intensive core
+- Small lessons lasting approximately 30 to 60 minutes
+- One evolving practical application as the learning thread
+- TypeScript applied from the beginning
+- Special attention to Hooks, forms, APIs, and responsibility organization
+- Windows-compatible environment instructions
+
+---
+
+## Notes and Scope Boundaries
+
+- The selected depth is **Deep**. Teaching should use the full lesson structure, including edge cases, common mistakes, best practices, alternatives, and decision rationale.
+- The core prioritizes native React capabilities before external libraries.
+- TypeScript is cross-cutting and should appear in examples, contracts, props, state, forms, and API responses.
+- React must not be presented as a mandatory MVC implementation. Organization is guided by responsibilities and data flow.
+- The core excludes deep implementation of Redux Toolkit, Zustand, TanStack Query, React Hook Form, and React frameworks; these belong to the follow-up path.
+- React Native, complete design systems, end-to-end testing, CI/CD, and detailed hosting-platform configuration are outside this plan.
+- The practical application is learning evidence and must not expand into a large production project.
+- STUDY_PLAN.md is the immutable source of truth after creation.

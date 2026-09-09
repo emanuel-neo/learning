@@ -1,71 +1,80 @@
-# Plano de Estudo: [Nome do assunto]
+# Study Plan: [Subject Name]
 
-**Criado em:** [Data]  
-**Nível do estudante:** [Iniciante/Básico/Intermediário/Avançado]  
-**Profundidade do conteúdo:** [Visão geral / Núcleo / Aprofundado]  
-**Meta final:** [Trabalho profissional / Hobby / Universidade / Entrevista / Certificação / Construir um projeto]
-
----
-
-## Visão Geral
-
-Resumo em um parágrafo sobre o que será aprendido e por que.
+**Created:** [Date]  
+**Student Level:** [Beginner/Basic/Intermediate/Advanced]  
+**Content Depth:** [Overview/Core/Deep]  
+**Final Goal:** [Professional work/Hobby/University/Interview/Certification/Build a project]
 
 ---
 
-## Pré-requisitos
+## Overview
 
-- Conhecimentos prévios necessários
-- Ferramentas ou software necessários
-- Recursos recomendados
+Summarize what will be learned and why in one paragraph.
 
 ---
 
-## Estrutura dos Tópicos
+## Final Capability and Evidence
 
-### Tópico 1: [Nome]
-
-**Explicação:** [O que este tópico cobre, por que existe no caminho, e como as aulas se conectam — orientação de módulo, não uma aula]
-
-**Importância:** [Alta/Média/Baixa]
-
-**Aulas:**
-1. [Título da aula] — [Objetivo de aprendizagem]
-2. [Título da aula] — [Objetivo de aprendizagem]
-3. [Título da aula] — [Objetivo de aprendizagem]
-
-### Tópico 2: [Nome]
-
-**Explicação:** [O que este tópico cobre, por que existe no caminho, e como as aulas se conectam — orientação de módulo, não uma aula]
-
-**Importância:** [Alta/Média/Baixa]
-
-**Aulas:**
-1. [Título da aula] — [Objetivo de aprendizagem]
-2. [Título da aula] — [Objetivo de aprendizagem]
+- State the concrete capability expected at the end of the plan.
+- Describe the observable evidence that will demonstrate this capability.
 
 ---
 
-## Caminho de Aprendizado
+## Prerequisites
 
-| Fase | Tópicos | Quantidade de aulas | Duração estimada |
-|------|---------|---------------------|------------------|
-| Fase 1 | [Tópicos] | N | [Tempo estimado] |
-| Fase 2 | [Tópicos] | N | [Tempo estimado] |
-
----
-
-## Preferências do Estudante
-
-- [Preferência 1]
-- [Preferência 2]
-- [Preferência 3]
+- Required prior knowledge
+- Required tools or software
+- Recommended resources
 
 ---
 
-## Observações
+## Topic Structure
 
-- Nível de profundidade escolhido, o que ele inclui/exclui, e o sinal de entrega para o professor (variante curta / seções concisas / seções completas)
-- Qualquer consideração especial
-- Caminhos alternativos (se aplicável)
-- Limites de escopo (o que não será incluído)
+### Topic 1: [Name]
+
+**Explanation:** [What this topic covers, why it exists in the path, and how its lessons connect. This is module orientation, not a lesson.]
+
+**Importance:** [High/Medium/Low]
+
+**Lessons:**
+
+1. [Lesson title] — [Learning objective]
+2. [Lesson title] — [Learning objective]
+3. [Lesson title] — [Learning objective]
+
+### Topic 2: [Name]
+
+**Explanation:** [What this topic covers, why it exists in the path, and how its lessons connect. This is module orientation, not a lesson.]
+
+**Importance:** [High/Medium/Low]
+
+**Lessons:**
+
+1. [Lesson title] — [Learning objective]
+2. [Lesson title] — [Learning objective]
+
+---
+
+## Learning Path
+
+| Phase | Topics | Lesson Count | Estimated Duration |
+|-------|--------|--------------|--------------------|
+| Phase 1 | [Topics] | N | [Estimated time] |
+| Phase 2 | [Topics] | N | [Estimated time] |
+
+---
+
+## Student Preferences
+
+- [Preference 1]
+- [Preference 2]
+- [Preference 3]
+
+---
+
+## Notes and Scope Boundaries
+
+- Explain the selected depth, what it includes and excludes, and the teaching-delivery signal.
+- Record special considerations.
+- Record alternative paths when applicable.
+- State what is outside the plan.
