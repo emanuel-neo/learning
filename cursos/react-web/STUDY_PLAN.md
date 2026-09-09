@@ -9,7 +9,7 @@
 
 ## Overview
 
-This plan provides an intensive review of React Web, progressing from fundamentals to the professional organization of an application. The core contains 20 lessons across five days and evolves a single TypeScript application through components, forms, API integration, routing, shared state, testing, and production build. Thirteen follow-up lessons deepen common libraries and decisions used in larger applications.
+This plan provides an intensive review of React Web, progressing from fundamentals to the professional organization of an application. The core contains 20 lessons across five days and evolves a single TypeScript Learning Management System (LMS) application through components, forms, API integration, routing, shared state, testing, and production build. Thirteen follow-up lessons deepen common libraries and decisions used in larger applications while preserving the same LMS domain.
 
 ---
 
@@ -17,7 +17,7 @@ This plan provides an intensive review of React Web, progressing from fundamenta
 
 After completing the core, the student should be able to structure, implement, test, and build a typed React application while justifying component boundaries, state ownership, effect usage, and the separation between interface, business rules, and data access.
 
-Evidence of this capability will be an evolving application containing:
+Evidence of this capability will be an evolving LMS application containing a course catalog, course details, enrollment flows, and learning-progress views, supported by:
 
 - Typed, reusable components
 - A controlled and validated form
@@ -201,7 +201,8 @@ Evidence of this capability will be an evolving application containing:
 - Focus on professional work and practical daily situations
 - Five-day intensive core
 - Small lessons lasting approximately 30 to 60 minutes
-- One evolving practical application as the learning thread
+- One evolving LMS application as the learning thread
+- Course catalog, enrollment, and learning-progress scenarios for practical examples
 - TypeScript applied from the beginning
 - Special attention to Hooks, forms, APIs, and responsibility organization
 - Windows-compatible environment instructions
@@ -216,5 +217,6 @@ Evidence of this capability will be an evolving application containing:
 - React must not be presented as a mandatory MVC implementation. Organization is guided by responsibilities and data flow.
 - The core excludes deep implementation of Redux Toolkit, Zustand, TanStack Query, React Hook Form, and React frameworks; these belong to the follow-up path.
 - React Native, complete design systems, end-to-end testing, CI/CD, and detailed hosting-platform configuration are outside this plan.
-- The practical application is learning evidence and must not expand into a large production project.
-- STUDY_PLAN.md is the immutable source of truth after creation.
+- All practical examples and exercises should use the LMS domain whenever the concept can be represented naturally, avoiding unrelated example domains.
+- The practical application is learning evidence and must not expand into a large production project or a complete LMS product.
+- STUDY_PLAN.md is the immutable source of truth after this approved pre-course revision.

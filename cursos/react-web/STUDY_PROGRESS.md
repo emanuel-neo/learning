@@ -114,6 +114,7 @@
 | Date | Topic | Lesson | Status | Notes |
 |------|-------|--------|--------|-------|
 | 2026-09-09 | — | — | Plan approved | Deep curriculum approved and ready to begin |
+| 2026-09-09 | — | — | Domain selected | LMS selected as the shared domain for examples and the evolving application |
 | | | | | |
 
 ---
@@ -145,12 +146,13 @@
 - Has never built a React application for production.
 - Has prior professional web and backend development experience.
 - The goal is to gain confidence using React professionally.
+- The planned examples and evolving application use the LMS domain.
 
 ---
 
 ## Recommended Next Steps
 
-1. Start lesson 1.1 and prepare the evolving application environment.
+1. Start lesson 1.1 and prepare the evolving LMS application environment.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
