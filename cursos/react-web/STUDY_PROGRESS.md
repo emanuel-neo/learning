@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 3% |
+| **Overall Progress** | 6% |
 | **Current Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Current Lesson** | 1.2 — Components, JSX, and Composition |
+| **Current Lesson** | 1.3 — Props, Events, and Component Communication |
 | **Last Update** | 2026-09-17 |
 
 ---
@@ -22,11 +22,11 @@
 ### Topic 1: Fundamentals and Data Flow
 
 - [x] Lesson 1.1 — React Application Structure and Execution
-- [ ] Lesson 1.2 — Components, JSX, and Composition
+- [x] Lesson 1.2 — Components, JSX, and Composition
 - [ ] Lesson 1.3 — Props, Events, and Component Communication
 - [ ] Lesson 1.4 — Conditional Rendering, Collections, and Keys
 
-**Status:** 25% (1/4 lessons)
+**Status:** 50% (2/4 lessons)
 
 ### Topic 2: State, Hooks, and Forms
 
@@ -116,6 +116,7 @@
 | 2026-09-09 | — | — | Plan approved | Deep curriculum approved and ready to begin |
 | 2026-09-09 | — | — | Domain selected | LMS selected as the shared domain for examples and the evolving application |
 | 2026-09-17 | Topic 1 | 1.1 — React Application Structure and Execution | Completed | Learned the project structure, runtime boundaries, development flow, and production build flow |
+| 2026-09-17 | Topic 1 | 1.2 — Components, JSX, and Composition | Completed | Learned to decompose interfaces into components, write JSX, compose component trees, and preserve pure rendering |
 | | | | | |
 
 ---
@@ -125,9 +126,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Lesson** | 1.2 — Components, JSX, and Composition |
+| **Lesson** | 1.3 — Props, Events, and Component Communication |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 1.1 completed |
+| **Prerequisites** | Lessons 1.1 and 1.2 completed |
 
 ---
 
@@ -153,7 +154,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 1.2 and decompose the LMS interface into components with clear responsibilities.
+1. Continue to lesson 1.3 and build components that receive data and report user actions to the responsible owner.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
