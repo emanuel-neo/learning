@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 6% |
+| **Overall Progress** | 9% |
 | **Current Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Current Lesson** | 1.3 — Props, Events, and Component Communication |
-| **Last Update** | 2026-09-17 |
+| **Current Lesson** | 1.4 — Conditional Rendering, Collections, and Keys |
+| **Last Update** | 2026-09-18 |
 
 ---
 
@@ -23,10 +23,10 @@
 
 - [x] Lesson 1.1 — React Application Structure and Execution
 - [x] Lesson 1.2 — Components, JSX, and Composition
-- [ ] Lesson 1.3 — Props, Events, and Component Communication
+- [x] Lesson 1.3 — Props, Events, and Component Communication
 - [ ] Lesson 1.4 — Conditional Rendering, Collections, and Keys
 
-**Status:** 50% (2/4 lessons)
+**Status:** 75% (3/4 lessons)
 
 ### Topic 2: State, Hooks, and Forms
 
@@ -117,6 +117,7 @@
 | 2026-09-09 | — | — | Domain selected | LMS selected as the shared domain for examples and the evolving application |
 | 2026-09-17 | Topic 1 | 1.1 — React Application Structure and Execution | Completed | Learned the project structure, runtime boundaries, development flow, and production build flow |
 | 2026-09-17 | Topic 1 | 1.2 — Components, JSX, and Composition | Completed | Learned to decompose interfaces into components, write JSX, compose component trees, and preserve pure rendering |
+| 2026-09-18 | Topic 1 | 1.3 — Props, Events, and Component Communication | Completed | Learned to type component inputs, pass data through props, handle events, and report child actions through callbacks |
 | | | | | |
 
 ---
@@ -126,9 +127,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Lesson** | 1.3 — Props, Events, and Component Communication |
+| **Lesson** | 1.4 — Conditional Rendering, Collections, and Keys |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lessons 1.1 and 1.2 completed |
+| **Prerequisites** | Lessons 1.1, 1.2, and 1.3 completed |
 
 ---
 
@@ -154,7 +155,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 1.3 and build components that receive data and report user actions to the responsible owner.
+1. Continue to lesson 1.4 and represent interface variations and course collections while preserving stable identity.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
