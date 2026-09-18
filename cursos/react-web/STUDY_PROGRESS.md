@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 9% |
-| **Current Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Current Lesson** | 1.4 — Conditional Rendering, Collections, and Keys |
+| **Overall Progress** | 12% |
+| **Current Topic** | Topic 2 — State, Hooks, and Forms |
+| **Current Lesson** | 2.1 — Local State and the Render Cycle |
 | **Last Update** | 2026-09-18 |
 
 ---
@@ -24,9 +24,9 @@
 - [x] Lesson 1.1 — React Application Structure and Execution
 - [x] Lesson 1.2 — Components, JSX, and Composition
 - [x] Lesson 1.3 — Props, Events, and Component Communication
-- [ ] Lesson 1.4 — Conditional Rendering, Collections, and Keys
+- [x] Lesson 1.4 — Conditional Rendering, Collections, and Keys
 
-**Status:** 75% (3/4 lessons)
+**Status:** 100% (4/4 lessons)
 
 ### Topic 2: State, Hooks, and Forms
 
@@ -118,6 +118,7 @@
 | 2026-09-17 | Topic 1 | 1.1 — React Application Structure and Execution | Completed | Learned the project structure, runtime boundaries, development flow, and production build flow |
 | 2026-09-17 | Topic 1 | 1.2 — Components, JSX, and Composition | Completed | Learned to decompose interfaces into components, write JSX, compose component trees, and preserve pure rendering |
 | 2026-09-18 | Topic 1 | 1.3 — Props, Events, and Component Communication | Completed | Learned to type component inputs, pass data through props, handle events, and report child actions through callbacks |
+| 2026-09-18 | Topic 1 | 1.4 — Conditional Rendering, Collections, and Keys | Completed | Learned to render interface variations, transform collections into JSX, represent empty states, and preserve stable item identity with keys |
 | | | | | |
 
 ---
@@ -126,10 +127,10 @@
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Topic 1 — Fundamentals and Data Flow |
-| **Lesson** | 1.4 — Conditional Rendering, Collections, and Keys |
+| **Topic** | Topic 2 — State, Hooks, and Forms |
+| **Lesson** | 2.1 — Local State and the Render Cycle |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lessons 1.1, 1.2, and 1.3 completed |
+| **Prerequisites** | Topic 1 completed |
 
 ---
 
@@ -155,7 +156,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 1.4 and represent interface variations and course collections while preserving stable identity.
+1. Continue to lesson 2.1 and control local interactions through coherent state updates while understanding the render cycle.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
