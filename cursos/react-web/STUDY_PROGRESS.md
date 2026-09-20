@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 15% |
+| **Overall Progress** | 18% |
 | **Current Topic** | Topic 2 — State, Hooks, and Forms |
-| **Current Lesson** | 2.2 — State Modeling and Ownership |
+| **Current Lesson** | 2.3 — Hook Rules and References |
 | **Last Update** | 2026-09-19 |
 
 ---
@@ -31,11 +31,11 @@
 ### Topic 2: State, Hooks, and Forms
 
 - [x] Lesson 2.1 — Local State and the Render Cycle
-- [ ] Lesson 2.2 — State Modeling and Ownership
+- [x] Lesson 2.2 — State Modeling and Ownership
 - [ ] Lesson 2.3 — Hook Rules and References
 - [ ] Lesson 2.4 — Controlled Forms and Validation
 
-**Status:** 25% (1/4 lessons)
+**Status:** 50% (2/4 lessons)
 
 ### Topic 3: APIs and Effects
 
@@ -120,6 +120,7 @@
 | 2026-09-18 | Topic 1 | 1.3 — Props, Events, and Component Communication | Completed | Learned to type component inputs, pass data through props, handle events, and report child actions through callbacks |
 | 2026-09-18 | Topic 1 | 1.4 — Conditional Rendering, Collections, and Keys | Completed | Learned to render interface variations, transform collections into JSX, represent empty states, and preserve stable item identity with keys |
 | 2026-09-19 | Topic 2 | 2.1 — Local State and the Render Cycle | Completed | Learned local state with useState, render snapshots, batching, functional updates, component identity, and render versus DOM commit |
+| 2026-09-19 | Topic 2 | 2.2 — State Modeling and Ownership | Completed | Learned minimal state, derived values, single source of truth, lifting state, and state ownership based on coordination needs |
 | | | | | |
 
 ---
@@ -129,9 +130,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 2 — State, Hooks, and Forms |
-| **Lesson** | 2.2 — State Modeling and Ownership |
+| **Lesson** | 2.3 — Hook Rules and References |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 2.1 completed |
+| **Prerequisites** | Lesson 2.2 completed |
 
 ---
 
@@ -157,7 +158,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 2.2 and model minimal state in the responsible component.
+1. Continue to lesson 2.3 and learn Hook rules and references.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
