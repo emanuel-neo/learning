@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 24% |
+| **Overall Progress** | 27% |
 | **Current Topic** | Topic 3 — APIs and Effects |
-| **Current Lesson** | 3.1 — Asynchronous Flow and API Consumption |
-| **Last Update** | 2026-09-20 |
+| **Current Lesson** | 3.2 — Effects and External Synchronization |
+| **Last Update** | 2026-09-21 |
 
 ---
 
@@ -39,12 +39,12 @@
 
 ### Topic 3: APIs and Effects
 
-- [ ] Lesson 3.1 — Asynchronous Flow and API Consumption
+- [x] Lesson 3.1 — Asynchronous Flow and API Consumption
 - [ ] Lesson 3.2 — Effects and External Synchronization
 - [ ] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
 - [ ] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
 
-**Status:** 0% (0/4 lessons)
+**Status:** 25% (1/4 lessons)
 
 ### Topic 4: Navigation and Application Composition
 
@@ -123,6 +123,7 @@
 | 2026-09-19 | Topic 2 | 2.2 — State Modeling and Ownership | Completed | Learned minimal state, derived values, single source of truth, lifting state, and state ownership based on coordination needs |
 | 2026-09-20 | Topic 2 | 2.3 — Hook Rules and References | Completed | Learned stable Hook call order, component-level state versus Hooks in map, useRef for DOM and auxiliary values, and state versus uncontrolled form inputs |
 | 2026-09-20 | Topic 2 | 2.4 — Controlled Forms and Validation | Completed | Learned controlled form state, typed inputs, submit handling, validation rules, error display, and frontend versus backend validation |
+| 2026-09-21 | Topic 3 | 3.1 — Asynchronous Flow and API Consumption | Completed | Learned Promises, async/await, fetch, HTTP status handling, JSON parsing, typed API contracts, and runtime validation |
 | | | | | |
 
 ---
@@ -132,9 +133,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 3 — APIs and Effects |
-| **Lesson** | 3.1 — Asynchronous Flow and API Consumption |
+| **Lesson** | 3.2 — Effects and External Synchronization |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 2.4 completed |
+| **Prerequisites** | Lesson 3.1 completed |
 
 ---
 
@@ -160,7 +161,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 3.1 and study asynchronous flow and API consumption.
+1. Continue to lesson 3.2 and study effects and external synchronization.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
