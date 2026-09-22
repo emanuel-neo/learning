@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 27% |
+| **Overall Progress** | 30% |
 | **Current Topic** | Topic 3 — APIs and Effects |
-| **Current Lesson** | 3.2 — Effects and External Synchronization |
-| **Last Update** | 2026-09-21 |
+| **Current Lesson** | 3.3 — Dependencies, Cleanup, and Unnecessary Effects |
+| **Last Update** | 2026-09-22 |
 
 ---
 
@@ -40,11 +40,11 @@
 ### Topic 3: APIs and Effects
 
 - [x] Lesson 3.1 — Asynchronous Flow and API Consumption
-- [ ] Lesson 3.2 — Effects and External Synchronization
+- [x] Lesson 3.2 — Effects and External Synchronization
 - [ ] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
 - [ ] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
 
-**Status:** 25% (1/4 lessons)
+**Status:** 50% (2/4 lessons)
 
 ### Topic 4: Navigation and Application Composition
 
@@ -124,6 +124,7 @@
 | 2026-09-20 | Topic 2 | 2.3 — Hook Rules and References | Completed | Learned stable Hook call order, component-level state versus Hooks in map, useRef for DOM and auxiliary values, and state versus uncontrolled form inputs |
 | 2026-09-20 | Topic 2 | 2.4 — Controlled Forms and Validation | Completed | Learned controlled form state, typed inputs, submit handling, validation rules, error display, and frontend versus backend validation |
 | 2026-09-21 | Topic 3 | 3.1 — Asynchronous Flow and API Consumption | Completed | Learned Promises, async/await, fetch, HTTP status handling, JSON parsing, typed API contracts, and runtime validation |
+| 2026-09-22 | Topic 3 | 3.2 — Effects and External Synchronization | Completed | Learned synchronization with useEffect, reactive dependencies, event handlers versus effects, manual refresh, and SSR distinction |
 | | | | | |
 
 ---
@@ -133,9 +134,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 3 — APIs and Effects |
-| **Lesson** | 3.2 — Effects and External Synchronization |
+| **Lesson** | 3.3 — Dependencies, Cleanup, and Unnecessary Effects |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 3.1 completed |
+| **Prerequisites** | Lesson 3.2 completed |
 
 ---
 
@@ -161,7 +162,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 3.2 and study effects and external synchronization.
+1. Continue to lesson 3.3 and study dependencies, cleanup, and unnecessary effects.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
