@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 30% |
+| **Overall Progress** | 33% |
 | **Current Topic** | Topic 3 — APIs and Effects |
-| **Current Lesson** | 3.3 — Dependencies, Cleanup, and Unnecessary Effects |
-| **Last Update** | 2026-09-22 |
+| **Current Lesson** | 3.4 — Loading, Failure, Cancellation, and Concurrency |
+| **Last Update** | 2026-09-24 |
 
 ---
 
@@ -41,10 +41,10 @@
 
 - [x] Lesson 3.1 — Asynchronous Flow and API Consumption
 - [x] Lesson 3.2 — Effects and External Synchronization
-- [ ] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
+- [x] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
 - [ ] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
 
-**Status:** 50% (2/4 lessons)
+**Status:** 75% (3/4 lessons)
 
 ### Topic 4: Navigation and Application Composition
 
@@ -125,6 +125,7 @@
 | 2026-09-20 | Topic 2 | 2.4 — Controlled Forms and Validation | Completed | Learned controlled form state, typed inputs, submit handling, validation rules, error display, and frontend versus backend validation |
 | 2026-09-21 | Topic 3 | 3.1 — Asynchronous Flow and API Consumption | Completed | Learned Promises, async/await, fetch, HTTP status handling, JSON parsing, typed API contracts, and runtime validation |
 | 2026-09-22 | Topic 3 | 3.2 — Effects and External Synchronization | Completed | Learned synchronization with useEffect, reactive dependencies, event handlers versus effects, manual refresh, and SSR distinction |
+| 2026-09-24 | Topic 3 | 3.3 — Dependencies, Cleanup, and Unnecessary Effects | Completed | Learned effect setup and cleanup, reactive dependencies, subscription and interval teardown, stale-result invalidation, and avoiding unnecessary effects |
 | | | | | |
 
 ---
@@ -134,9 +135,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 3 — APIs and Effects |
-| **Lesson** | 3.3 — Dependencies, Cleanup, and Unnecessary Effects |
+| **Lesson** | 3.4 — Loading, Failure, Cancellation, and Concurrency |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 3.2 completed |
+| **Prerequisites** | Lesson 3.3 completed |
 
 ---
 
@@ -162,7 +163,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 3.3 and study dependencies, cleanup, and unnecessary effects.
+1. Continue to lesson 3.4 and study loading, failure, cancellation, and concurrency.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
