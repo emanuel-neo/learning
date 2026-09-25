@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 33% |
-| **Current Topic** | Topic 3 — APIs and Effects |
-| **Current Lesson** | 3.4 — Loading, Failure, Cancellation, and Concurrency |
-| **Last Update** | 2026-09-24 |
+| **Overall Progress** | 36% |
+| **Current Topic** | Topic 4 — Navigation and Application Composition |
+| **Current Lesson** | 4.1 — Routes, Pages, and Layouts |
+| **Last Update** | 2026-09-25 |
 
 ---
 
@@ -42,9 +42,9 @@
 - [x] Lesson 3.1 — Asynchronous Flow and API Consumption
 - [x] Lesson 3.2 — Effects and External Synchronization
 - [x] Lesson 3.3 — Dependencies, Cleanup, and Unnecessary Effects
-- [ ] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
+- [x] Lesson 3.4 — Loading, Failure, Cancellation, and Concurrency
 
-**Status:** 75% (3/4 lessons)
+**Status:** 100% (4/4 lessons)
 
 ### Topic 4: Navigation and Application Composition
 
@@ -126,6 +126,7 @@
 | 2026-09-21 | Topic 3 | 3.1 — Asynchronous Flow and API Consumption | Completed | Learned Promises, async/await, fetch, HTTP status handling, JSON parsing, typed API contracts, and runtime validation |
 | 2026-09-22 | Topic 3 | 3.2 — Effects and External Synchronization | Completed | Learned synchronization with useEffect, reactive dependencies, event handlers versus effects, manual refresh, and SSR distinction |
 | 2026-09-24 | Topic 3 | 3.3 — Dependencies, Cleanup, and Unnecessary Effects | Completed | Learned effect setup and cleanup, reactive dependencies, subscription and interval teardown, stale-result invalidation, and avoiding unnecessary effects |
+| 2026-09-25 | Topic 3 | 3.4 — Loading, Failure, Cancellation, and Concurrency | Completed | Learned request states, HTTP failure handling, cancellation support, and stale-response protection across concurrent requests |
 | | | | | |
 
 ---
@@ -134,10 +135,10 @@
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Topic 3 — APIs and Effects |
-| **Lesson** | 3.4 — Loading, Failure, Cancellation, and Concurrency |
+| **Topic** | Topic 4 — Navigation and Application Composition |
+| **Lesson** | 4.1 — Routes, Pages, and Layouts |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 3.3 completed |
+| **Prerequisites** | Lesson 3.4 completed |
 
 ---
 
@@ -163,7 +164,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 3.4 and study loading, failure, cancellation, and concurrency.
+1. Continue to lesson 4.1 and study routes, pages, and layouts.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
