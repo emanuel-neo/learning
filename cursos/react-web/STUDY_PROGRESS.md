@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 36% |
+| **Overall Progress** | 39% |
 | **Current Topic** | Topic 4 — Navigation and Application Composition |
-| **Current Lesson** | 4.1 — Routes, Pages, and Layouts |
-| **Last Update** | 2026-09-25 |
+| **Current Lesson** | 4.2 — Component Hierarchy and Responsibility |
+| **Last Update** | 2026-09-29 |
 
 ---
 
@@ -48,10 +48,10 @@
 
 ### Topic 4: Navigation and Application Composition
 
-- [ ] Lesson 4.1 — Routes, Pages, and Layouts
+- [x] Lesson 4.1 — Routes, Pages, and Layouts
 - [ ] Lesson 4.2 — Component Hierarchy and Responsibility
 
-**Status:** 0% (0/2 lessons)
+**Status:** 50% (1/2 lessons)
 
 ### Topic 5: Component, State, and Responsibility Design
 
@@ -127,6 +127,7 @@
 | 2026-09-22 | Topic 3 | 3.2 — Effects and External Synchronization | Completed | Learned synchronization with useEffect, reactive dependencies, event handlers versus effects, manual refresh, and SSR distinction |
 | 2026-09-24 | Topic 3 | 3.3 — Dependencies, Cleanup, and Unnecessary Effects | Completed | Learned effect setup and cleanup, reactive dependencies, subscription and interval teardown, stale-result invalidation, and avoiding unnecessary effects |
 | 2026-09-25 | Topic 3 | 3.4 — Loading, Failure, Cancellation, and Concurrency | Completed | Learned request states, HTTP failure handling, cancellation support, and stale-response protection across concurrent requests |
+| 2026-09-29 | Topic 4 | 4.1 — Routes, Pages, and Layouts | Completed | Learned URL-to-page routing, shared layouts and Outlet, dynamic course IDs, direct navigation, and route-data consistency |
 | | | | | |
 
 ---
@@ -136,9 +137,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 4 — Navigation and Application Composition |
-| **Lesson** | 4.1 — Routes, Pages, and Layouts |
+| **Lesson** | 4.2 — Component Hierarchy and Responsibility |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 3.4 completed |
+| **Prerequisites** | Lesson 4.1 completed |
 
 ---
 
@@ -164,7 +165,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 4.1 and study routes, pages, and layouts.
+1. Continue to lesson 4.2 and study component hierarchy and responsibility.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
