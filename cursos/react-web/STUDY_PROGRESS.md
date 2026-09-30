@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 39% |
-| **Current Topic** | Topic 4 — Navigation and Application Composition |
-| **Current Lesson** | 4.2 — Component Hierarchy and Responsibility |
-| **Last Update** | 2026-09-29 |
+| **Overall Progress** | 42% |
+| **Current Topic** | Topic 5 — Component, State, and Responsibility Design |
+| **Current Lesson** | 5.1 — Separating Interface, State, Domain, and API |
+| **Last Update** | 2026-09-30 |
 
 ---
 
@@ -49,9 +49,9 @@
 ### Topic 4: Navigation and Application Composition
 
 - [x] Lesson 4.1 — Routes, Pages, and Layouts
-- [ ] Lesson 4.2 — Component Hierarchy and Responsibility
+- [x] Lesson 4.2 — Component Hierarchy and Responsibility
 
-**Status:** 50% (1/2 lessons)
+**Status:** 100% (2/2 lessons)
 
 ### Topic 5: Component, State, and Responsibility Design
 
@@ -128,6 +128,7 @@
 | 2026-09-24 | Topic 3 | 3.3 — Dependencies, Cleanup, and Unnecessary Effects | Completed | Learned effect setup and cleanup, reactive dependencies, subscription and interval teardown, stale-result invalidation, and avoiding unnecessary effects |
 | 2026-09-25 | Topic 3 | 3.4 — Loading, Failure, Cancellation, and Concurrency | Completed | Learned request states, HTTP failure handling, cancellation support, and stale-response protection across concurrent requests |
 | 2026-09-29 | Topic 4 | 4.1 — Routes, Pages, and Layouts | Completed | Learned URL-to-page routing, shared layouts and Outlet, dynamic course IDs, direct navigation, and route-data consistency |
+| 2026-09-30 | Topic 4 | 4.2 — Component Hierarchy and Responsibility | Completed | Learned component boundaries, page coordination, props and callbacks, composition, state ownership, and stable component definitions; reviewed the mental model and nested-definition state reset examples |
 | | | | | |
 
 ---
@@ -136,10 +137,10 @@
 
 | Property | Value |
 |----------|-------|
-| **Topic** | Topic 4 — Navigation and Application Composition |
-| **Lesson** | 4.2 — Component Hierarchy and Responsibility |
+| **Topic** | Topic 5 — Component, State, and Responsibility Design |
+| **Lesson** | 5.1 — Separating Interface, State, Domain, and API |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 4.1 completed |
+| **Prerequisites** | Lesson 4.2 completed |
 
 ---
 
@@ -165,7 +166,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 4.2 and study component hierarchy and responsibility.
+1. Continue to lesson 5.1 and study the separation of interface, state, domain, and API responsibilities.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
