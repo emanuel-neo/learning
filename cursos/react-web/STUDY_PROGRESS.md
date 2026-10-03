@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Overall Progress** | 42% |
+| **Overall Progress** | 45% |
 | **Current Topic** | Topic 5 — Component, State, and Responsibility Design |
-| **Current Lesson** | 5.1 — Separating Interface, State, Domain, and API |
-| **Last Update** | 2026-09-30 |
+| **Current Lesson** | 5.2 — Custom Hooks and Logic Reuse |
+| **Last Update** | 2026-10-03 |
 
 ---
 
@@ -55,12 +55,12 @@
 
 ### Topic 5: Component, State, and Responsibility Design
 
-- [ ] Lesson 5.1 — Separating Interface, State, Domain, and API
+- [x] Lesson 5.1 — Separating Interface, State, Domain, and API
 - [ ] Lesson 5.2 — Custom Hooks and Logic Reuse
 - [ ] Lesson 5.3 — Reducers and Complex State Transitions
 - [ ] Lesson 5.4 — Context API and Shared State
 
-**Status:** 0% (0/4 lessons)
+**Status:** 25% (1/4 lessons)
 
 ### Topic 6: Professional Quality and Delivery
 
@@ -129,6 +129,7 @@
 | 2026-09-25 | Topic 3 | 3.4 — Loading, Failure, Cancellation, and Concurrency | Completed | Learned request states, HTTP failure handling, cancellation support, and stale-response protection across concurrent requests |
 | 2026-09-29 | Topic 4 | 4.1 — Routes, Pages, and Layouts | Completed | Learned URL-to-page routing, shared layouts and Outlet, dynamic course IDs, direct navigation, and route-data consistency |
 | 2026-09-30 | Topic 4 | 4.2 — Component Hierarchy and Responsibility | Completed | Learned component boundaries, page coordination, props and callbacks, composition, state ownership, and stable component definitions; reviewed the mental model and nested-definition state reset examples |
+| 2026-10-03 | Topic 5 | 5.1 — Separating Interface, State, Domain, and API | Completed | Learned boundaries among interface, state coordination, domain rules, and HTTP access through an enrollment flow; reviewed a complete TypeScript example |
 | | | | | |
 
 ---
@@ -138,9 +139,9 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 5 — Component, State, and Responsibility Design |
-| **Lesson** | 5.1 — Separating Interface, State, Domain, and API |
+| **Lesson** | 5.2 — Custom Hooks and Logic Reuse |
 | **Estimated Duration** | 45–60 minutes |
-| **Prerequisites** | Lesson 4.2 completed |
+| **Prerequisites** | Lesson 5.1 completed |
 
 ---
 
@@ -166,7 +167,7 @@
 
 ## Recommended Next Steps
 
-1. Continue to lesson 5.1 and study the separation of interface, state, domain, and API responsibilities.
+1. Continue to lesson 5.2 and study custom Hooks and logic reuse.
 2. Record questions and difficulties after each lesson.
 3. Update this document only after each lesson is validated as complete.
 4. Complete the 20-lesson core before starting the follow-up topics.
