@@ -2,7 +2,7 @@
 
 **Plan Created:** 2026-12-09  
 **Student:** Not specified  
-**Started:** Not started
+**Started:** 2026-12-09
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Course Status** | Not started |
+| **Course Status** | In progress |
 | **Content Depth** | Core |
-| **Overall Progress** | 0% (0/45 lessons) |
+| **Overall Progress** | 2% (1/45 lessons) |
 | **Current Topic** | Topic 1 — Digital Marketing and Paid Traffic Fundamentals |
-| **Current Lesson** | 1.1 — Digital Marketing and the Advertising Ecosystem |
+| **Current Lesson** | 1.2 — Organic Traffic vs. Paid Traffic |
 | **Last Update** | 2026-12-09 |
 
 ---
@@ -23,11 +23,11 @@
 
 ### Topic 1: Digital Marketing and Paid Traffic Fundamentals
 
-- [ ] 1.1 — Digital Marketing and the Advertising Ecosystem
+- [x] 1.1 — Digital Marketing and the Advertising Ecosystem
 - [ ] 1.2 — Organic Traffic vs. Paid Traffic
 - [ ] 1.3 — How Digital Ads and Ad Auctions Work
 
-**Status:** 0% (0/3 lessons)
+**Status:** 33% (1/3 lessons)
 
 ### Topic 2: Commercial Strategy and Campaign Planning
 
@@ -148,6 +148,7 @@
 | Date | Topic | Lesson | Status | Notes |
 |------|-------|--------|--------|-------|
 | 2026-12-09 | — | — | Plan approved | The 15-topic, 45-lesson Core curriculum was approved. Progress initialized at 0%. |
+| 2026-12-09 | Topic 1 — Digital Marketing and Paid Traffic Fundamentals | 1.1 — Digital Marketing and the Advertising Ecosystem | Completed | Lesson delivered and recorded in a lesson snapshot. |
 
 ---
 
@@ -156,7 +157,7 @@
 | Property | Value |
 |----------|-------|
 | **Topic** | Topic 1 — Digital Marketing and Paid Traffic Fundamentals |
-| **Lesson** | 1.1 — Digital Marketing and the Advertising Ecosystem |
+| **Lesson** | 1.2 — Organic Traffic vs. Paid Traffic |
 | **Estimated Duration** | 45 minutes |
 | **Prerequisites** | None |
 
@@ -185,8 +186,8 @@
 
 ## Recommended Next Steps
 
-1. Begin Lesson 1.1 — Digital Marketing and the Advertising Ecosystem.
-2. Complete the lesson's practical activity or reflection before moving on.
+1. Begin Lesson 1.2 — Organic Traffic vs. Paid Traffic.
+2. Compare the role of organic and paid distribution in a realistic business scenario.
 3. Record questions and real business examples that could be used in later exercises.
 
 ---
